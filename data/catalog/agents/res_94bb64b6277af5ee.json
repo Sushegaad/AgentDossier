@@ -1,0 +1,195 @@
+{
+"canonical_url": "rakazo.com/sandboxes/docker.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"cybersecurity": [
+"security"
+],
+"technology": [
+"docker",
+"terminal"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "How Rakazo runs each AI agent's computer as a locked-down Docker container on your own machine: a desktop and browser you can watch, a terminal, and files that survive restarts. Server sizing and monthly cost, security limits and setup.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"cybersecurity": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.55,
+"governance_credited": {},
+"profile": "security",
+"rank": null,
+"score": 31.3,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+},
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 29.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:sandbox:docker"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_94bb64b6277af5ee",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Docker",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-10-07T00:00:00+00:00",
+"headline": "How to self-host an AI agent with Docker",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "rakazo.com (vendor)",
+"summary": "Install Rakazo with the published Docker images, create an account, connect a model, and keep the database on your machine. Image pulls vary, and a public server takes longer.",
+"tag": "news",
+"url": "https://rakazo.com/blog/self-host-an-ai-agent/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:sandbox:docker",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"signals": {},
+"slug": "rakazo-com-docker",
+"sources": [
+{
+"payload_hash": "e9480ed66f961cef3b900e759b28be08c0c096a74e2c6b3d32802ed4fb7cedbb",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_94bb64b6277af5ee_5b57707f",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_94bb64b6277af5ee_5b57707f",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:a695bcfcaa9b3f23e91109d1819d51b12bf4d674c49f87aa5f2358443c87d9fc",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Docker's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_94bb64b6277af5ee_5b57707f/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": null,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/sandboxes/docker.md",
+"vendor": "rakazo.com"
+}

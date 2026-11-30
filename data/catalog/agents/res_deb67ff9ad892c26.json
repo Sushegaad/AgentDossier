@@ -14,7 +14,7 @@
 "external_ids": {
 "github": "nesquena/hermes-webui"
 },
-"first_seen": "2026-11-23T17:17:57Z",
+"first_seen": "2026-11-30T18:17:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -49,47 +49,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:57Z",
+"last_seen": "2026-11-30T18:17:36Z",
 "license": "MIT",
 "name": "hermes-webui",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-23T16:43:29Z",
-"headline": "hermes-webui release exp-v0.52.743",
+"date": "2026-11-29T21:02:57Z",
+"headline": "hermes-webui release v0.52.753",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Release exp-v0.52.743: send: keep a switched-away start on its issuing chat (#9284) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9319\n* fix(send): keep a pending turn on the chat that issued it wh",
+"summary": "## What's Changed\n* docs(changelog): stamp v0.52.732 by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9311\n* Release exp-v0.52.742: Saving a default model from a pinned model group no longer breaks every later chat (#930",
 "tag": "product_update",
-"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.743"
+"url": "https://github.com/nesquena/hermes-webui/releases/tag/v0.52.753"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-23T13:16:31Z",
-"headline": "hermes-webui release exp-v0.52.742",
+"date": "2026-11-28T20:47:18Z",
+"headline": "hermes-webui release exp-v0.52.763",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Release exp-v0.52.733: streaming: retry a failed compressor rebind on the next turn (#9215) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9270\n* fix(streaming): harden the cached-agent compressor r",
+"summary": "## What's Changed\n* Release exp-v0.52.763: delegation poller releases the lease when a session file is swapped mid-wake (#9236) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9415\n* fix(delegation): release the lease w",
 "tag": "product_update",
-"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.742"
+"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.763"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:28:16Z",
+"checked_at": "2026-11-30T18:28:46Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:28:15Z",
+"checked_at": "2026-11-30T18:28:45Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:28:16Z",
+"checked_at": "2026-11-30T18:28:47Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -99,7 +99,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:14Z",
+"checked_at": "2026-11-30T18:44:26Z",
 "cves": 2,
 "source": "nvd",
 "tier": 1
@@ -107,19 +107,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-30T21:50:12Z",
-"github_forks": 2859,
+"github_forks": 2873,
 "github_language": "Python",
-"github_open_issues": 1027,
-"github_pushed_at": "2026-11-23T16:43:14Z",
-"github_stars": 19619,
+"github_open_issues": 1121,
+"github_pushed_at": "2026-11-30T11:01:34Z",
+"github_stars": 19678,
 "github_topic": "ai-agents",
 "homepage": "https://get-hermes.ai/setup"
 },
 "slug": "nesquena-hermes-webui",
 "sources": [
 {
-"payload_hash": "bae6e998b85a33287b7ab41e1646f304bbde3c74c3f21bc0fd80b49fb5d1ec98",
-"retrieved_at": "2026-11-23T17:17:57Z",
+"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
+"retrieved_at": "2026-11-30T18:17:36Z",
 "system": "github",
 "url": "https://github.com/nesquena/hermes-webui"
 }

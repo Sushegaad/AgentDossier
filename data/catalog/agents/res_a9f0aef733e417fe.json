@@ -1,0 +1,124 @@
+{
+"canonical_url": "rakazo.com/sandboxes/e2b.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "E2B sandbox pricing explained: the free tier, the $150 Pro plan, per-second rates and what an AI agent's desktop really costs a month. Plus E2B vs Daytona, Modal and Vercel, and how Rakazo runs bots on E2B.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:sandbox:e2b"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_a9f0aef733e417fe",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "E2B",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:sandbox:e2b",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"signals": {},
+"slug": "rakazo-com-e2b",
+"sources": [
+{
+"payload_hash": "c3d8d779b47f94697eebfe08afd06c5839abe275cebdc26a66ab56f2d469c925",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_a9f0aef733e417fe_f2130a0c",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_a9f0aef733e417fe_f2130a0c",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:6290166fff9524d99e4beb490ab3a5f81765c910a8847ec8f35bab3c7b3d6609",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of E2B's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_a9f0aef733e417fe_f2130a0c/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": null,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/sandboxes/e2b.md",
+"vendor": "rakazo.com"
+}

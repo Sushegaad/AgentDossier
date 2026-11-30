@@ -1,0 +1,22 @@
+{
+ "agent": "res_c13381537f515863",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_c13381537f515863_a7425c23",
+ "kind": "self_test",
+ "name": "Account and billing",
+ "protocols": {
+  "ard": {
+   "identifier": "urn:air:rakazo.com:doc:account",
+   "manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+   "media_type": "text/markdown",
+   "parser_version": "ard-0.91",
+   "status": "verified",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "rakazo-com-account-and-billing"
+}

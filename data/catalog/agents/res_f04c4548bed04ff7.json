@@ -29,7 +29,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 24.26,
+"adoption": 24.27,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -52,7 +52,7 @@
 },
 "cybersecurity": {
 "components": {
-"adoption": 24.26,
+"adoption": 24.27,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -75,7 +75,7 @@
 },
 "data": {
 "components": {
-"adoption": 24.26,
+"adoption": 24.27,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -98,7 +98,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.26,
+"adoption": 24.27,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -123,7 +123,7 @@
 "external_ids": {
 "github": "yusufkaraaslan/Skill_Seekers"
 },
-"first_seen": "2026-11-23T17:23:10Z",
+"first_seen": "2026-11-30T18:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -145,10 +145,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:23:10Z",
+"last_seen": "2026-11-30T18:23:44Z",
 "license": "MIT",
 "name": "Skill_Seekers",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-11-27T11:35:06Z",
+"headline": "Skill_Seekers release v3.11.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## [3.11.0] - 2026-11-27\n\nOpenAI uploads now return a vector store ID for Responses API file search. Applications that passed the previous assistant ID to a thread or run should use the new ID with the Responses API. Existing OpenAI ZIP pac",
+"tag": "product_update",
+"url": "https://github.com/yusufkaraaslan/Skill_Seekers/releases/tag/v3.11.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-09-30T18:53:11Z",
@@ -164,12 +175,12 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:29:15Z",
+"checked_at": "2026-11-30T18:29:50Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:29:14Z",
+"checked_at": "2026-11-30T18:29:49Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -177,7 +188,7 @@
 "evidence_url": "https://skillseekersweb.com/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:29:15Z",
+"checked_at": "2026-11-30T18:29:50Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -189,7 +200,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:28Z",
+"checked_at": "2026-11-30T18:44:42Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -197,19 +208,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-10-17T14:43:48Z",
-"github_forks": 1568,
+"github_forks": 1575,
 "github_language": "Python",
-"github_open_issues": 51,
-"github_pushed_at": "2026-11-16T12:58:52Z",
-"github_stars": 15361,
+"github_open_issues": 58,
+"github_pushed_at": "2026-11-27T11:31:40Z",
+"github_stars": 15395,
 "github_topic": "mcp-server",
 "homepage": "https://skillseekersweb.com/"
 },
 "slug": "yusufkaraaslan-skill-seekers",
 "sources": [
 {
-"payload_hash": "21ccb4a24b81da53ffdcedf96e8707a4d7aa966fc44f622b35c472d945ac4b55",
-"retrieved_at": "2026-11-23T17:23:10Z",
+"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
+"retrieved_at": "2026-11-30T18:23:44Z",
 "system": "github",
 "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
 }

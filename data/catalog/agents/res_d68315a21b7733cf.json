@@ -1,0 +1,225 @@
+{
+"canonical_url": "rakazo.com/integration-platforms/composio.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"technology": [
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "What Composio is, what it costs per tool call in 2026, what a team of bots really spends, how it compares with Pipedream, Arcade and Zapier MCP, and how Rakazo bots use it.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 31.3,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:integration-platform:composio"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_d68315a21b7733cf",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 12,
+"incidents": 0,
+"links": [
+{
+"date": "2024-09-15",
+"kind": "cve",
+"title": "CVE-2024-8864",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8864"
+},
+{
+"date": "2024-09-15",
+"kind": "cve",
+"title": "CVE-2024-8865",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8865"
+},
+{
+"date": "2025-01-08",
+"kind": "cve",
+"title": "CVE-2024-53526",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-53526"
+},
+{
+"date": "2025-03-20",
+"kind": "cve",
+"title": "CVE-2024-8952",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8952"
+},
+{
+"date": "2025-03-20",
+"kind": "cve",
+"title": "CVE-2024-8953",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8953"
+},
+{
+"date": "2025-03-20",
+"kind": "cve",
+"title": "CVE-2024-8954",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8954"
+},
+{
+"date": "2025-03-20",
+"kind": "cve",
+"title": "CVE-2024-8955",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8955"
+},
+{
+"date": "2025-03-20",
+"kind": "cve",
+"title": "CVE-2024-8958",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8958"
+},
+{
+"date": "2025-12-04",
+"kind": "cve",
+"title": "CVE-2025-56427",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-56427"
+},
+{
+"date": "2026-07-08",
+"kind": "cve",
+"title": "CVE-2026-59807",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59807"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Composio",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:integration-platform:composio",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"evidence_url": "https://rakazo.com/integration-platforms/composio.md",
+"note": "named in the resource's own description",
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:02:37Z",
+"cves": 12,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-composio",
+"sources": [
+{
+"payload_hash": "3df3f715971e2f417089a382b74564f330093bee8cdadcbb92038579f770ad1b",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_d68315a21b7733cf_5d62cdb3",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_d68315a21b7733cf_5d62cdb3",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:ca968fc8d516ae31e901b0f4600a64c6b485173d9db834ce66d4877da579b3b8",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Composio's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_d68315a21b7733cf_5d62cdb3/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/integration-platforms/composio.md",
+"vendor": "rakazo.com"
+}

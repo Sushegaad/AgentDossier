@@ -1,0 +1,25 @@
+{
+ "agent": "res_31b25ce9d24b23bf",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_31b25ce9d24b23bf_150554a4",
+ "kind": "self_test",
+ "name": "aitmpl",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "missing required term 'displayName'"
+   ],
+   "identifier": "urn:air:aitmpl.com:mcp:aitmpl",
+   "manifest_url": "https://www.aitmpl.com/.well-known/ai-catalog.json",
+   "media_type": "application/mcp-server-card+json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "aitmpl-com-aitmpl"
+}

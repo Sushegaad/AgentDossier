@@ -1,0 +1,25 @@
+{
+ "agent": "res_eaddd4c2e6a9a81e",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_eaddd4c2e6a9a81e_583398df",
+ "kind": "self_test",
+ "name": "MRK Real Estate — Dubai property data",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:server:dubai-property"
+   ],
+   "identifier": "urn:ai:mrk.ae:server:dubai-property",
+   "manifest_url": "https://mrk.ae/.well-known/ard.json",
+   "media_type": "application/mcp-server-card+json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "mrk-real-estate-dubai-property-data"
+}

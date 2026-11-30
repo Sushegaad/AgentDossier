@@ -1,18 +1,17 @@
 {
  "version": "cves-1.0",
- "built_at": "2026-11-23",
+ "built_at": "2026-11-30",
  "config_version": "cve-products-1.0",
  "counts": {
-  "total": 2016,
+  "total": 2066,
   "included": 0,
-  "candidate": 2016,
+  "candidate": 2066,
   "excluded": 0,
   "kev": 11,
-  "unscored": 1
+  "unscored": 4
  },
  "products_matched": [
   "aider",
-  "amazon-q",
   "anythingllm",
   "autogen",
   "claude-code",
@@ -25,6 +24,7 @@
   "langchain",
   "langflow",
   "langgraph",
+  "letta",
   "litellm",
   "llamaindex",
   "lmcache",
@@ -33,6 +33,7 @@
   "ollama",
   "open-webui",
   "openai-agents-sdk",
+  "openhands",
   "pydantic-ai",
   "semantic-kernel",
   "smolagents",
@@ -41,10 +42,3444 @@
  ],
  "records": [
   {
+   "id": "CVE-2026-102735",
+   "description": "mcp-server-kubernetes is a Model Context Protocol server for Kubernetes cluster management. Prior to version 4.0.8, the SSE transport of mcp-server-kubernetes does not validate the Host header of incoming requests, which makes it vulnerable to DNS rebinding. This issue has been patched in version 4.0.8.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-346"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Flux159/mcp-server-kubernetes/commit/5620675c4fa16a2759aaa324c4046ae85b7b6e6d",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Flux159/mcp-server-kubernetes/releases/tag/v4.0.8",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Flux159/mcp-server-kubernetes/security/advisories/GHSA-9j3p-gvw3-h8r8",
+     "source": "security-advisories@github.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "model context protocol"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138386",
+   "description": "A security flaw has been discovered in Aider-AI Aider up to 0.86.2. The impacted element is the function confirm_ask of the file aider/io.py of the component Shell Command Confirmation Handler. The manipulation results in protection mechanism failure. The attack needs to be approached locally. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits acceptance.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 0.9,
+    "severity": "LOW",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-693"
+   ],
+   "products": [
+    {
+     "vendor": "Aider",
+     "product": "Aider",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "aider"
+    }
+   ],
+   "category": "product",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Aider-AI/aider/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Aider-AI/aider/issues/5955",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Aider-AI/aider/pull/5957",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-138386",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1077442",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445189",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445189/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "aider-ai-aider"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "aider:Aider"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138389",
+   "description": "A vulnerability was detected in agent0ai agent-zero up to 2.16. Affected is the function requires_auth of the file helpers/api.py of the component Authentication middleware. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The exploit is now public and may be used. The pull request to fix this issue awaits acceptance.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-287",
+    "CWE-306"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/agent0ai/agent-zero/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/agent0ai/agent-zero/issues/2019",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/agent0ai/agent-zero/pull/2079",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-138389",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1077445",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445192",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445192/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138390",
+   "description": "A flaw has been found in agent0ai agent-zero up to 2.16. Affected by this vulnerability is the function InfectionChecker.gate of the file plugins/_infection_check/helpers/checker.py. Executing a manipulation can lead to protection mechanism failure. The attack can be launched remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 2.0,
+    "severity": "LOW",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-693"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/agent0ai/agent-zero/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/agent0ai/agent-zero/issues/2020",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/agent0ai/agent-zero/pull/2078",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-138390",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1077453",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445193",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445193/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-139111",
+   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-iocost: publish hweights as one atomic value\n\ncurrent_hweight() publishes the cache generation and both weights with\nseparate stores.  Refreshers running on different CPUs can interleave\ntheir stores and leave a new generation paired with weights from an older\ncalculation.  The compiler can also reorder the generation store before\nthe weight stores, so a reader that sees the new generation can accept\nstale weights.\n\nA stale weight is not only a reporting artifact.  It feeds the cost\ncalculation and the donation logic, where an inconsistent combination can\nlead to a zero divisor in transfer_surpluses().\n\nIn addition, the slow path rereads iocg->hweight_active/inuse after\npublishing them, so the value it returns can be the one written by another\nrefresher instead of the locally computed one.\n\nPack the generation and both weights into a single atomic64_t and publish\nthem with one atomic write.  Readers take one atomic snapshot and return\nthe local values.  Weights are in [1, WEIGHT_ONE]; storing each minus one\npreserves the full range in 16 bits and leaves 32 bits for the generation.\n\nThe two weight fields remain as the donation workspace used under\nioc->lock.  Tracepoints decode the packed cache without refreshing it and\niocost_monitor.py is updated accordingly.\n\nDeveloped with assistance from Claude Code (Anthropic): the assistant\ndrafted the packed representation, the helpers and the tracepoint/monitor\nchanges, and ran the checks listed below.  The author reviewed the result\nand remains responsible for it.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+   "cvss": null,
+   "cwe": [],
+   "products": [
+    {
+     "vendor": "Anthropic",
+     "product": "Claude Code",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "claude-code"
+    }
+   ],
+   "category": "product",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://git.kernel.org/stable/c/0150554a3f38e1850d5964102eb89a720c5fe789",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/b837673eaaf820481843901b8505968c31157189",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/da227c9773756e829388a1740f311d2f2d8b0ede",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/eaa12d1932546a26816865df96afa2dcdc26d3bf",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "anthropic-claude-code"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "claude-code:Claude Code"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-139902",
+   "description": "The jpmorgan-payments/ai Documentation-Search MCP server before commit cc72482 contains a server-side request forgery vulnerability in the related() tool that skips domain validation of the url argument. Attackers influencing tool arguments through prompt injection can force GET requests to loopback services, internal hosts, and cloud metadata endpoints for internal reachability probing.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 2.3,
+    "severity": "LOW",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "prompt_injection",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/jpmorgan-payments/ai/blob/e47b538f6534e350f45aebd8bc8aac86fb31ab4b/mcp/mcp-for-api-documentation/jpmc/mcp_for_api_documentation/server.py#L260-L300",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/jpmorgan-payments/ai/commit/cc72482c957151b74ce9d012ba6b3072b88e3afb",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/jpmorgan-payments/ai/pull/19",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/jpmorgan-documentation-search-mcp-server-before-commit-cc72482-ssrf-via-related-tool",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server",
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-99842",
+   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-iocost: abort weight transfer on invalid donation weights\n\ntransfer_surpluses() warns and then keeps going when the donation\ncalculation produced invalid weights.  The following propagation can then\ndivide by a zero hweight_inuse, so the warning is immediately followed by a\ndivide error.\n\nWhen the check trips, abandon this period's donation transfer and release\nthe walk lists.  This trades one period without donation for not crashing;\nthe invalid state is not expected on the normal path.\n\nDeveloped with assistance from Claude Code (Anthropic): the assistant\nanalysed the failure path, drafted the change and ran the checks listed\nbelow.  The author reviewed the result and remains responsible for it.",
+   "published": "2026-11-30",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+   "cvss": null,
+   "cwe": [],
+   "products": [
+    {
+     "vendor": "Anthropic",
+     "product": "Claude Code",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "claude-code"
+    }
+   ],
+   "category": "product",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://git.kernel.org/stable/c/4c24ed7a2653db137297fe8120daab7a84854290",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/4cb4db33ccea29a9fc5fffff7d2cc9497266c72c",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/5eaf8d58dfc08274e0bf62b04e25c418ce624113",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/735bacfe7238f465e602c73cc3c0acf08bb65b1b",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/a3db8d7c21e432764c5fd6fd0d52c688258f1b90",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/bf04f8bdd6f0065afe6997a4a2affeece2090d57",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/c810ee88cdab27f443c32270dc7c0eaad2cca3f8",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    },
+    {
+     "url": "https://git.kernel.org/stable/c/eaf8b5f9cd5222f9ae02b43fd968e331aa8195cb",
+     "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "anthropic-claude-code"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "claude-code:Claude Code"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138167",
+   "description": "A vulnerability was found in OpenHands software-agent-sdk up to 1.64.1. Affected by this issue is the function FileSettingsStore.load of the file openhands/agent_server/persistence/store.py of the component agent_server. The manipulation results in incorrect authorization. Attacking locally is a requirement. The exploit has been made public and could be used.",
+   "published": "2026-11-29",
+   "last_modified": "2026-11-29",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 1.9,
+    "severity": "LOW",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-285",
+    "CWE-863"
+   ],
+   "products": [
+    {
+     "vendor": "All Hands AI",
+     "product": "OpenHands",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "openhands"
+    }
+   ],
+   "category": "product",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/OpenHands/software-agent-sdk/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/OpenHands/software-agent-sdk/issues/6370",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/OpenHands/software-agent-sdk/pull/6435",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-138167",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1069877",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445051",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445051/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "all-hands-ai-openhands"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "openhands:OpenHands"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138207",
+   "description": "A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component Permission Loader. This manipulation causes incorrect control flow scoping. The attack needs to be launched locally. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
+   "published": "2026-11-29",
+   "last_modified": "2026-11-29",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 1.9,
+    "severity": "LOW",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-705"
+   ],
+   "products": [
+    {
+     "vendor": "Letta",
+     "product": "Letta",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "letta"
+    }
+   ],
+   "category": "framework",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/letta-ai/letta-code/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/letta-ai/letta-code/issues/5462",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/letta-ai/letta-code/pull/5489",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-138207",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1070489",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445076",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/445076/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "letta-letta"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "letta:Letta"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137681",
+   "description": "A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.2. Impacted is the function _react_agent_stream_impl of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Agentic Data API React Agent. The manipulation of the argument database_name results in authorization bypass. The attack can be executed remotely. The exploit has been made public and could be used. Upgrading to version 0.8.3 is recommended to address this issue. The patch is identified as 61a0460e363552e2e9722905605c86622a216d40. The affected component should be upgraded.",
+   "published": "2026-11-27",
+   "last_modified": "2026-11-27",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-285",
+    "CWE-639"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/commit/61a0460e363552e2e9722905605c86622a216d40",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/issues/3335",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3278",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/releases/tag/v0.8.3",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-137681",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1064542",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/444637",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/444637/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "agentic"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138026",
+   "description": "Crypto APIs MCP server packages (@cryptoapis-io/mcp-*) before 0.4.0, mcp-blockchain-events, mcp-blockchain-fees, mcp-broadcast and mcp-prepare-transactions before 0.5.0, and mcp-aml before 0.2.0 contain a missing authentication vulnerability that allows unauthenticated network attackers to invoke tools using the operator's API key. When started with Streamable HTTP transport and --api-key, the server binds 0.0.0.0 and exposes /mcp, letting attackers consume paid credits, read account data, redirect event subscriptions, and delete HD wallet xPubs.",
+   "published": "2026-11-27",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-306"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "tool_execution",
+    "credential_access",
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-history/blob/41bc11b5d629132ec3aec722eef1bbc023e56a27/src/cli.ts#L22",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-history/blob/41bc11b5d629132ec3aec722eef1bbc023e56a27/src/server.ts#L70-L96",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-history/commit/6bf985f13d162fe584b4545f60e12705420a540f",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-history/releases/tag/v0.4.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-latest/commit/4a63f3b836b13048e38b8126b680b637176736be",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-aml/commit/206063f50f88b6cc443a68a0ccfc84a5fefe1b33",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-block-data/commit/9941952a15469327adf9d34229ad79049788697d",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-blockchain-events/commit/9403302b094741bad23aea8a34f04507a98fb2da",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-blockchain-fees/commit/8b90a5548678fb812bbee438456b2b10692d9559",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-broadcast/commit/0bfced52525a41be74d31fddc5b79e87e36b69f9",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-contracts/commit/635ba383bcadec49125b6fb9c9e959e5c9f02fdf",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-hd-wallet/commit/a200c3f04b873b31473ed7188eaa795e56b7c283",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-hub/security/advisories/GHSA-mhj6-wq83-cqf5",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-market-data/commit/248d71deb64be8a0d25a4372fe01bea81bc56d94",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-prepare-transactions/commit/d756a838f89872955dce9e630397026d7bad7cde",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-simulate/commit/a49e1ad823fffdd466684044a976215fae68bea4",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-transactions-data/commit/3b14117e44e94199c581e496c421b55f0ce6c421",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-utils/commit/76350614394932a1c4f5dded5f1e0c6e865fc6c7",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/crypto-apis-mcp-servers-cryptoapis-io-mcp-missing-authentication-via-streamable-http-transport",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138032",
+   "description": "WhoDB from 0.88.0 before 0.132.0 contains an access control bypass in the MCP whodb_query tool, letting callers run file-writing statements without approval because the sqlguard keyword classifier omits INTO, OUTFILE and DUMPFILE. MCP clients or prompt-injected models can execute PostgreSQL lo_export or MySQL SELECT INTO OUTFILE to create files on the database host and create tables, bypassing confirmation and read-only modes.",
+   "published": "2026-11-27",
+   "last_modified": "2026-11-27",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 6.0,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-863"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/clidey/whodb/blob/0.131.0/cli/pkg/mcp/tools.go#L585-L620",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/clidey/whodb/blob/0.131.0/cli/pkg/mcp/validation.go#L115-L145",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/clidey/whodb/blob/0.131.0/core/src/sqlguard/classify.go#L81-L97",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/clidey/whodb/commit/9de47fb365dda639aded842ec332cdc399b9939b",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/clidey/whodb/releases/tag/0.132.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/clidey/whodb/security/advisories/GHSA-6mr5-wx6p-65fg",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/clidey/whodb/security/advisories/GHSA-pvf2-6h4x-r24j",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/whodb-0.88.0-before-0.132.0-mcp-read-only-bypass-via-server-side-file-writes",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp client"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138033",
+   "description": "mcp-video-analyzer 0.2.0 before 0.10.1 contains a server-side request forgery vulnerability that allows attackers to reach internal addresses by supplying any http(s) URL ending in a video extension. Attackers can use prompt injection to make tools like get_frames fetch loopback, private, or cloud metadata addresses directly or via redirects, writing responses to disk or returning rendered screenshots.",
+   "published": "2026-11-27",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "prompt_injection",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/guimatheus92/mcp-video-analyzer/blob/v0.10.0/src/utils/url-detector.ts#L54-L84",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/guimatheus92/mcp-video-analyzer/blob/v0.10.0/src/utils/video-download.ts#L29-L41",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/guimatheus92/mcp-video-analyzer/commit/e684edf16a2860e73d138653c0c3cf7a4cf2d6fd",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/guimatheus92/mcp-video-analyzer/releases/tag/v0.10.1",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/guimatheus92/mcp-video-analyzer/security/advisories/GHSA-hpmc-4g74-v53v",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/mcp-video-analyzer-0.2.0-before-0.10.1-ssrf-via-direct-video-urls",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/guimatheus92/mcp-video-analyzer/security/advisories/GHSA-hpmc-4g74-v53v",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-138034",
+   "description": "bigcommerce-api-mcp before 1.0.1 contains a missing authentication vulnerability that allows remote unauthenticated attackers to invoke MCP tools because the /sse and /messages routes skip the authenticateRequest middleware. Attackers can open /sse to obtain a session id and POST JSON-RPC tool calls to /messages to retrieve store product, order and customer records using the operator's BigCommerce API key.",
+   "published": "2026-11-27",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-306"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "tool_execution",
+    "credential_access",
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/isaacgounton/bigcommerce-api-mcp/blob/091efc6b69f3651516fa0e0a3b6db8e6c4e3d227/mcpServer.js#L269-L306",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/isaacgounton/bigcommerce-api-mcp/commit/6680235dbcbf1a57cb81f0981caf519c4a38e413",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/isaacgounton/bigcommerce-api-mcp/releases/tag/v1.0.1",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/isaacgounton/bigcommerce-api-mcp/security/advisories/GHSA-q9p3-23c9-686x",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/bigcommerce-api-mcp-before-1.0.1-missing-authentication-via-sse-transport-routes",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "tool call"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-114507",
+   "description": "LightRAG provides simple and fast retrieval-augmented generation. Prior to 1.5.5, query responses are cached under a key that omits conversation_history, so an unauthenticated attacker can poison the cached answers returned to other users who send the same query. This issue is fixed in version 1.5.5.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-27",
+   "vuln_status": "Deferred",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-349"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/HKUDS/LightRAG/releases/tag/v1.5.5",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/HKUDS/LightRAG/security/advisories/GHSA-597m-w632-p8qv",
+     "source": "security-advisories@github.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "retrieval-augmented"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-115576",
+   "description": "NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From versions 0.5.0 through 0.75.1, the client daemon exposes its gRPC control interface to any local process without authentication. On Linux, macOS, and FreeBSD, the interface is a Unix domain socket that is accessible to all local users, allowing any of them to control the daemon. An attacker with a low-privilege account can read or modify privileged VPN and daemon settings, disconnect or hijack the NetBird peer, and gain an unauthenticated root shell via the built-in SSH server. This issue is fixed in version 0.76.0.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-269"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "auth_bypass",
+    "privilege_escalation"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/netbirdio/netbird/commit/0f5d2d91fb3d969e30cb13396e5b6917a8f6617b",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/netbirdio/netbird/pull/6967",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/netbirdio/netbird/releases/tag/v0.76.0",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/netbirdio/netbird/security/advisories/GHSA-qcpp-8vwj-hhwr",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/netbirdio/netbird/security/advisories/GHSA-qcpp-8vwj-hhwr",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent",
+     "ai agents"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-131589",
+   "description": "The AI Engine – MCP Server & AI Chatbot for WordPress, with Claude, ChatGPT & Gemini plugin for WordPress is vulnerable to Limited Arbitrary File Upload in all versions up to, and including, 3.9.4 via the `url` parameter of the `/mwai/v1/helpers/create_image` REST API endpoint. The vulnerability exists because the `add_image_from_url()` function applies the `get_allowed_mime_types()` extension allow-list only on the custom-filename branch; when the request omits a `filename` value, the empty-filename branch derives the stored file's extension directly from the URL basename via `sanitize_file_name()` without any MIME or extension validation, then writes the downloaded response body verbatim to the WordPress uploads directory via `file_put_contents()`. This makes it possible for authenticated attackers with Editor-level access and above to place attacker-controlled HTML, SVG, or JavaScript files into `wp-content/uploads/YYYY/MM/` under an attacker-chosen extension, enabling stored cross-site scripting against any administrator who opens the resulting attachment URL. The download routine accepts any HTTP response whose `Content-Type` header begins with `image/`, a value freely controlled by the attacker-owned origin server, meaning the written content need not be a valid image.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-26",
+   "vuln_status": "Deferred",
+   "cna": "security@wordfence.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "source": "security@wordfence.com"
+   },
+   "cwe": [
+    "CWE-434"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ai-engine/tags/3.9.4/classes/rest.php#L1210",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ai-engine/tags/3.9.4/classes/rest.php#L326",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ai-engine/tags/3.9.4/classes/services/image.php#L140",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ai-engine/tags/3.9.4/classes/services/image.php#L203",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ai-engine/tags/3.9.4/classes/services/image.php#L233",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?old_path=/ai-engine/tags/3.9.4/classes/services/image.php&new_path=/ai-engine/tags/3.9.5/classes/services/image.php",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/02f6619b-eb5e-42ba-b804-9ac2b2dee482?source=cve",
+     "source": "security@wordfence.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "chatbot",
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-131688",
+   "description": "The Secure MCP Server for Claude, ChatGPT, Gemini, Cursor and other AI Agents plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.5.8 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for attackers (with access to a valid MCP bearer token) to escalate privileges to the token owner's Administrator role — bypassing NHI ability allow-list and scope restrictions entirely — by submitting any valid MCP bearer token (including scope-restricted connection-test tokens) to arbitrary WordPress endpoints such as admin-ajax.php. This requires possession of a valid MCP bearer token, which is routinely issued to any administrator who connects an MCP client to the site. Successful exploitation causes the attacker's own account to receive the complete Administrator role.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Deferred",
+   "cna": "security@wordfence.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "source": "security@wordfence.com"
+   },
+   "cwe": [
+    "CWE-862"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "auth_bypass",
+    "privilege_escalation"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/miniorange-secure-mcp-server/tags/1.5.7/includes/common/controllers/mcp/class-rest-controller.php#L225",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/miniorange-secure-mcp-server/tags/1.5.7/includes/common/controllers/mcp/class-rest-controller.php#L265",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/miniorange-secure-mcp-server/tags/1.5.7/includes/common/controllers/mcp/class-rest-controller.php#L291",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/miniorange-secure-mcp-server/tags/1.5.7/includes/common/hooks/class-hooks.php#L83",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/miniorange-secure-mcp-server?rev=3814409",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3814409/miniorange-secure-mcp-server/trunk/includes/common/controllers/mcp/class-rest-controller.php",
+     "source": "security@wordfence.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/aa79cc6a-bed7-43d8-8e5f-89b6dbcb81cd?source=cve",
+     "source": "security@wordfence.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent",
+     "ai agents",
+     "mcp client",
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136638",
+   "description": "Pydantic AI Harness's PlaywrightBrowser applies an egress policy to the requests a page makes. It treated any URL containing a backslash as having no host, and it allows script and asset requests with no host. A page script could therefore add a backslash to a URL's query to send requests to private addresses, to hosts outside allowed_domains, and to hosts in blocked_domains.\n\nThis affects applications that use PlaywrightBrowser to open pages or follow instructions an attacker can influence. It applies to fetch, XHR, sendBeacon, WebSocket and passive asset requests. Navigation and frames were not affected. A policy that limits every request kind to an allowlist did not prevent data from being sent to another host.\n\nResponses from private services could be read only when the service permits cross-origin reads or accepts the WebSocket connection. Current Chromium versions separately block many requests from public pages to private addresses, but not requests between public hosts, and not when the browser runs behind a forward proxy.\n\nThe assumed attacker is a third party with no access to the application who controls script on a page the agent opens, or content that steers the agent's browser tools.\n\nUpgrade pydantic-ai-harness to 0.74.0 or later. Until then, enforce egress outside the browser with a firewall or a filtering proxy, and do not rely on the browser's domain lists for untrusted pages.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-26",
+   "vuln_status": "Received",
+   "cna": "7cec5f2f-3032-4006-8740-31f605ffab5f",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "source": "7cec5f2f-3032-4006-8740-31f605ffab5f"
+   },
+   "cwe": [
+    "CWE-436",
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "Pydantic",
+     "product": "Pydantic AI",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "pydantic-ai"
+    }
+   ],
+   "category": "framework",
+   "surface": [
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-g87v-g79r-whvj",
+     "source": "7cec5f2f-3032-4006-8740-31f605ffab5f",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "pydantic-pydantic-ai"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "pydantic-ai:Pydantic AI"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137308",
+   "description": "markdownify-mcp before 1.2.0 contains a server-side request forgery vulnerability that allows attackers to bypass URL validation by supplying DNS names, bracketed IPv6 literals, or IPv4-mapped IPv6 addresses. Attackers can influence URLs passed to webpage-to-markdown or git-repo-to-markdown through prompt injection to fetch loopback services, internal hosts, and cloud metadata endpoints.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-27",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "prompt_injection",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/zcaceres/markdownify-mcp/blob/v1.1.0/src/utils.ts#L60-L90",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/zcaceres/markdownify-mcp/commit/ee00464d0744d5defddecd660c29e91470eea96a",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/zcaceres/markdownify-mcp/releases/tag/v1.2.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/zcaceres/markdownify-mcp/security/advisories/GHSA-pxwh-pcrm-vrm3",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/markdownify-mcp-before-1.2.0-ssrf-protection-bypass-via-validateurl-and-validaterepourl",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137469",
+   "description": "SiYuan 3.7.0 before 3.8.11 contains a DOM-based cross-site scripting vulnerability in the AI agent chat panel, which renders final and saved assistant replies into innerHTML without HTML sanitisation. Attackers influencing model replies via indirect prompt injection or a configured model endpoint can inject event-handler markup, executing OS commands through Node.js integration in desktop local-kernel mode.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Deferred",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-79"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "prompt_injection"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-3rvg-qxwg-f3c6",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/siyuan-3.7.0-before-3.8.11-dom-xss-via-ai-agent-chat-panel",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-3rvg-qxwg-f3c6",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent",
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137475",
+   "description": "vLLM 0.21.0 before 0.28.0, when using the V1 model runner, contains a state aliasing flaw in ThinkingBudgetStateHolder.sync_batch(), whose SWAP branch copies thinking-budget state to the destination batch row without removing the source entry. Attackers submitting requests with thinking_token_budget can force the reasoning-end token sequence into a concurrent co-batched request's output during a mixed batch reorder.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-27",
+   "vuln_status": "Awaiting Analysis",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 2.3,
+    "severity": "LOW",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-488"
+   ],
+   "products": [
+    {
+     "vendor": "vLLM",
+     "product": "vLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "vllm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-fpch-3xrf-7q96",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/vllm-0.21.0-before-0.28.0-cross-request-state-aliasing-via-thinking-token-budget",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "vllm:vLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137476",
+   "description": "vLLM 0.3.0 before 0.30.0 contains a response amplification vulnerability in the OpenAI-compatible API server's shared RequestValidationError handler, which renders every Pydantic validation error, each of which can include the full offending input, in its HTTP 400 response. Unauthenticated attackers can send a malformed request to endpoints such as POST /v1/responses to trigger a disproportionately large error response that consumes server CPU and memory and can disrupt downstream clients and proxies.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-26",
+   "vuln_status": "Awaiting Analysis",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-770"
+   ],
+   "products": [
+    {
+     "vendor": "vLLM",
+     "product": "vLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "vllm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "auth_bypass",
+    "dos"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-mwgq-9582-w2vf",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/vllm-0.3.0-before-0.30.0-response-amplification-via-openai-validation-error-handler",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "vllm:vLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137477",
+   "description": "vLLM 0.16.0 before 0.21.0 leaks token data between users when the V1 model runner uses async scheduling with pipeline parallelism, because non-last pipeline ranks never write generated tokens to token_ids_cpu and reset num_tokens_no_spec each step. When the fallback path is triggered, such as by mixed prefill/decode batches, stale tokens from a prior request in the same batch slot become model input and are written to the KV cache, exposing fragments of one user's context in another user's response.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-26",
+   "vuln_status": "Awaiting Analysis",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-226"
+   ],
+   "products": [
+    {
+     "vendor": "vLLM",
+     "product": "vLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "vllm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-v97p-wpxp-px84",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/vllm-0.16.0-before-0.21.0-cross-user-data-leak-via-async-scheduling",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "vllm:vLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137497",
+   "description": "Budibase before 4.0.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve legacy LiteLLM credentials by querying the public settings endpoint. Attackers can send unauthenticated GET requests to /api/global/configs/public to obtain liteLLM.keyId and secretKey, enabling unauthorized use of tenant LiteLLM resources.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-27",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-200"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "exfiltration",
+    "credential_access",
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Budibase/budibase/commit/a2ed7806fd4b79b04ed459513b826445514104b3",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Budibase/budibase/security/advisories/GHSA-c24r-7gmq-4rgm",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/budibase-before-4.0.0-information-disclosure-via-api-global-configs-public",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137543",
+   "description": "LaraDashboard before 1.5.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by abusing the unvalidated ai_ollama_base_url setting. Once a settings.edit user points the Ollama base URL internally, any post.create user can call /admin/ai/generate-seo with provider=ollama to fetch internal data reflected in SEO fields.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-26",
+   "vuln_status": "Deferred",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "Ollama",
+     "product": "Ollama",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "ollama"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/laradashboard/laradashboard/security/advisories/GHSA-47pj-m4xp-74g5",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/laradashboard-before-1.5.2-ssrf-via-ai-ollama-base-url-and-generate-seo-endpoint",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "ollama:Ollama"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137548",
+   "description": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, and 2.38.0 before 2.38.7 does not validate the URL scheme of the agent-supplied uri field in app status updates, which the dashboard renders as a clickable link. An attacker holding a workspace agent token, including a prompt-injected AI agent, can show workspace or task viewers links that send them to phishing sites or non-web applications.",
+   "published": "2026-11-26",
+   "last_modified": "2026-11-30",
+   "vuln_status": "Awaiting Analysis",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 5.1,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-20"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/coder/coder/security/advisories/GHSA-5wcx-v9qj-4gj6",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/coder-from-2.38.0-before-2.38.7-unsafe-url-scheme-in-app-status-links",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-133462",
+   "description": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent's author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL that the node names, had that connection used for any read, write, or delete the server exposes, with the result sent to a host chosen by the author. This issue is fixed in version 0.11.0.",
+   "published": "2026-11-25",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-441",
+    "CWE-863"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "credential_access",
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/commit/a10e5b2333aa2fbd2b385686e85605c24a7841d2",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.11.0",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-rjgp-whm3-w5mj",
+     "source": "security-advisories@github.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-135221",
+   "description": "GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user to perform server-side request forgery against internal network resources due to insufficient URL validation in MCP server OAuth handling.",
+   "published": "2026-11-25",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Awaiting Analysis",
+   "cna": "cve@gitlab.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "source": "cve@gitlab.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/638112",
+     "source": "cve@gitlab.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136630",
+   "description": "Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands by bypassing Host and Origin checks through DNS rebinding. Attackers can lure users to a page that rebinds to 127.0.0.1 and calls unauthenticated MCP tools on port 30837 to run OS commands locally and on open SSH sessions.",
+   "published": "2026-11-25",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Deferred",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-346"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "tool_execution",
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/electerm/electerm/blob/v5.8.0/src/app/widgets/widget-mcp-server.js#L1142-L1161",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/electerm/electerm/blob/v5.8.0/src/app/widgets/widget-mcp-server.js#L1191-L1222",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/electerm/electerm/commit/572551df2be4bdd7964fa0f9102b42f49bc8de7b",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/electerm/electerm/releases/tag/v5.9.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/electerm/electerm/security/advisories/GHSA-45rj-2wq9-r9mr",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/electerm-before-5.9.0-rce-via-dns-rebinding-in-mcp-server-widget",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136641",
+   "description": "Pydantic AI Harness's PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on WebRTC or WebTransport connections, WebSockets opened with WebSocketStream, or the requests the browser itself sends for FedCM. A page the agent opens can make the browser send WebRTC (STUN and TURN), WebTransport and WebSocketStream traffic, and FedCM requests, to hosts and ports that the policy refuses, including under a policy that limits every request kind to an allowlist.\n\nThis affects applications that use PlaywrightBrowser to open pages an attacker can influence. The traffic is each protocol's connection setup, sent to a destination the page chooses. A page can learn whether a target answers a STUN request. No response body from an ordinary internal service was readable through WebRTC, WebTransport or FedCM. A WebSocketStream is an ordinary WebSocket that the WebSocket guard does not see, opened from a page, a frame or a worker, and the page reads what the server sends, including from a private address. Chromium's Local Network Access blocks WebTransport from public pages to private addresses, but does not block WebRTC.\n\nA FedCM call (navigator.credentials.get with an identity provider) makes the browser fetch the provider's /.well-known/web-identity, config, accounts and client metadata URLs. The page chooses the config URL's path and the client ID, so it can send data to a host outside allowed_domains or listed in blocked_domains. The accounts request carries the provider's cookies from the browser profile. FedCM requires a provider origin that is HTTPS or loopback.\n\nThe assumed attacker is a third party with no access to the application who controls script on a page the agent opens.\n\nUnder an enforced egress policy, which is the default, pydantic-ai-harness 0.74.0 removes RTCPeerConnection, webkitRTCPeerConnection, WebTransport, WebSocketStream, IdentityCredential and IdentityProvider from every page and frame, refuses FedCM calls to navigator.credentials.get, and launches Chromium with FedCM and WebSocketStream turned off. These paths stay outside the policy: WebTransport from workers; WebSocketStream from workers in a browser reached over cdp_url; WebTransport in sandboxed iframes that Chromium runs in their own process (headless=False and cdp_url); and documents loaded before attachment under cdp_context='default'.\n\nUpgrade pydantic-ai-harness to 0.74.0 or later. For the paths the upgrade leaves open, and until you upgrade, run the browser behind a network egress filter that also covers UDP, or do not open untrusted URLs with PlaywrightBrowser.",
+   "published": "2026-11-25",
+   "last_modified": "2026-11-26",
+   "vuln_status": "Received",
+   "cna": "7cec5f2f-3032-4006-8740-31f605ffab5f",
+   "cvss": {
+    "version": "3.1",
+    "score": 3.7,
+    "severity": "LOW",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "source": "7cec5f2f-3032-4006-8740-31f605ffab5f"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "Pydantic",
+     "product": "Pydantic AI",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "pydantic-ai"
+    }
+   ],
+   "category": "framework",
+   "surface": [
+    "credential_access",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-mj96-6529-3cpf",
+     "source": "7cec5f2f-3032-4006-8740-31f605ffab5f",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "pydantic-pydantic-ai"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "pydantic-ai:Pydantic AI"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136694",
+   "description": "A weakness has been identified in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function skill_upload of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Skill Upload Handler. Executing a manipulation of the argument filename can lead to path traversal. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 0.8.3 will fix this issue. This patch is called fc6a5017d5a8509d34700694bbd8a637bde311fb. It is suggested to upgrade the affected component. This is a regression of CVE-2026-51862 because the fix shipped in 0.8.1 was reverted in 0.8.2 and the corrected code exists only on the unreleased main branch.",
+   "published": "2026-11-25",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Deferred",
+   "cna": "cna@vuldb.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "cna@vuldb.com"
+   },
+   "cwe": [
+    "CWE-22"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "path_traversal"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/commit/fc6a5017d5a8509d34700694bbd8a637bde311fb",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3270",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/eosphoros-ai/DB-GPT/releases/tag/v0.8.3",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/murongchengshu/zhicheng_tan/blob/main/DB-GPT_1.md",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/cve/CVE-2026-136694",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/submit/1058778",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/443651",
+     "source": "cna@vuldb.com",
+     "tags": []
+    },
+    {
+     "url": "https://vuldb.com/vuln/443651/cti",
+     "source": "cna@vuldb.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "agentic"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-137056",
+   "description": "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-chosen commands with the user's privileges, exposing stored provider API keys and session history.",
+   "published": "2026-11-25",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-184"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "prompt_injection",
+    "credential_access"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/esengine/DeepSeek-Reasonix/blob/v1.39.11/internal/shellsafe/effect.go#L279-L300",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/esengine/DeepSeek-Reasonix/commit/191d1e17a15021818f0c70fe47b7b0011f0958ff",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v2.53.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/esengine/DeepSeek-Reasonix/security/advisories/GHSA-m46m-j2rc-6ff4",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/deepseek-reasonix-before-2.53.0-command-execution-via-auto-approved-git-blame",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-130178",
+   "description": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, an incomplete IPv6 blocklist in AutoGPT's outbound SSRF protection allows authenticated users to reach local or private network services. Specifically, _is_ip_blocked and BLOCKED_IP_NETWORKS in autogpt_platform/backend/backend/util/request.py fail to reject the IPv6 unspecified address :: (which connects to ::1 on Linux) as well as 6to4, NAT64, Teredo, and deprecated IPv4-compatible IPv6 encodings. An attacker can pass :: directly to blocks/sql_query_block.py or blocks/email_block.py, or point URL-fetching blocks, web fetch, MCP servers, webhooks, or OAuth at a hostname whose AAAA record resolves to ::. On backends run directly on a host, this exposes unauthenticated internal RPC services and databases listening on ::1, though the default Docker Compose and single-container deployments bind internal services to IPv4 only. This issue is fixed in version 0.9.0.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-28",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "tool_execution",
+    "auth_bypass",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/commit/84e023806d7bc80694878e848e32af389c00ff29",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/pull/15926",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-3c7g-v5hv-wwv4",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-3c7g-v5hv-wwv4",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-133448",
+   "description": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, chat and prompt text passed to the Claude Code CLI is pre-processed before reaching the model, bypassing AutoPilot's tool allow-list and PreToolUse hooks. In both AutoPilot's Claude Agent SDK path and the graph orchestrator block's extended_thinking SDK mode, messages starting with / execute CLI commands or bundled skills, while @<path> mentions read files or list directories on the host and attach the results to the model request. Signed-in users, members of linked chat channels, graph authors, or indirect tool output carried into turn history can make the CLI read files accessible to the copilot executor process, whose contents reach the model provider and can be repeated in replies, and run commands that compact or clear the session, switch the model, or modify the CLI's settings.json file. This issue is fixed in version 0.9.0.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-73",
+    "CWE-77"
+   ],
+   "products": [
+    {
+     "vendor": "Anthropic",
+     "product": "Claude Code",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "claude-code"
+    }
+   ],
+   "category": "product",
+   "surface": [
+    "code_execution"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/commit/4a75ca0f8ceaf6e0b9c67337e1468be522f2459e",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/commit/9caf6447dba0c2368e523676252dee4588fd24e4",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-hf7q-6hwp-f6v2",
+     "source": "security-advisories@github.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [
+    "anthropic-claude-code"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "claude-code:Claude Code"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-133449",
+   "description": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.1 through 0.10.0, credentials are sent to a third party when a redirect's Location header hides the new host behind a backslash. A signed-in user who connects an MCP server URL, or runs a shared or marketplace workflow with a host-scoped credential, can have that credential delivered to a third party if the host responds with a redirect whose Location the other party influenced. This issue is fixed in version 0.11.0.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-436"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "credential_access"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/commit/ef7f41cea9dba465d6cdcc2c81ae8b6e3d5b77d8",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.11.0",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-hp9v-vh5x-5jv3",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-hp9v-vh5x-5jv3",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-135614",
+   "description": "Improper removal of sensitive information in the troubleshooting tool in the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36 might allow a remote actor who can influence the agent's input to obtain cleartext container environment variable values and secret references from ECS task definitions, which the server's sensitive data setting is intended to redact, via prompt injection that causes the agent to request troubleshooting guidance.\n\n\n\nTo remediate this issue, users should upgrade to version 0.1.36 or later and rotate any credentials stored as plaintext task definition environment variables.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Received",
+   "cna": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+   "cvss": {
+    "version": "4.0",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "ff89ba41-3aa1-4d27-914a-91399e9639e5"
+   },
+   "cwe": [
+    "CWE-212"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "prompt_injection",
+    "exfiltration",
+    "credential_access"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-200-aws/",
+     "source": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/awslabs/mcp/security/advisories/GHSA-ppc7-5jf2-gcfc",
+     "source": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+     "tags": []
+    },
+    {
+     "url": "https://pypi.org/project/awslabs.ecs-mcp-server/0.1.36/",
+     "source": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server",
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-135747",
+   "description": "Apache IoTDB MCP Server logs the IoTDB connection password in plaintext during startup, allowing anyone with access to the logs to obtain the credential.\n\n\n\nThis issue affects Apache IoTDB MCP Server: through 0.2.0.\n\n\n\nUsers are recommended to upgrade to version 0.3.0, which fixes the issue.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Deferred",
+   "cna": "security@apache.org",
+   "cvss": null,
+   "cwe": [
+    "CWE-532"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "exfiltration",
+    "credential_access"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://lists.apache.org/thread.html/4sljwhbj5lv3f3od90bjxsoztvlk49qz",
+     "source": "security@apache.org",
+     "tags": []
+    },
+    {
+     "url": "http://www.openwall.com/lists/oss-security/2026/11/24/4",
+     "source": "af854a3a-2127-422b-91ae-364da2661108",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136185",
+   "description": "Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests. Attackers can lure a developer to a malicious page that sends PUT requests to /api/policy/global or /api/policy/project, disabling AI agent guardrails and reading session and event data.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-28",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-942"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/PrismorSec/prismor/blob/v1.56.0/prismor/runtime/server.py#L901-L927",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/PrismorSec/prismor/commit/46ccc2c1fdaa3bad6dd3a077629f3f6528ebac5f",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/PrismorSec/prismor/releases/tag/v1.57.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/PrismorSec/prismor/security/advisories/GHSA-9xjv-g2ch-rfhc",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/prismor-before-1.57.0-cross-site-policy-overwrite-via-wildcard-cors-local-api",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/PrismorSec/prismor/security/advisories/GHSA-9xjv-g2ch-rfhc",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136441",
+   "description": "Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of Bytebase DBHub. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the implementation of the MCP server. The issue results from an incorrect authorization decision when parsing untrusted SQL. An attacker can leverage this vulnerability to bypass authentication on the system. Was ZDI-CAN-27635.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Deferred",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-863"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1067/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136452",
+   "description": "browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domains, prohibited_domains, and block_ip_addresses checks by crafting a URL with a backslash before the allowed host, exploiting the mismatch between urllib.parse hostname extraction and Chromium's WHATWG-style URL parsing. Attackers can influence an LLM-controlled navigate action, such as through prompt injection, to send requests to loopback or private addresses or arbitrary external hosts before the browser redirects to about:blank, enabling SSRF and persistent state changes on the target server.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "prompt_injection",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/browser-use/browser-use/commit/3752f0e3193926c986c3e5d2a07d40bf2439c5cf",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/browser-use/browser-use/pull/6314",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/browser-use/browser-use/releases?page=2#release-1.0.0",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/browser-use-before-1.0.0-securitywatchdog-url-parser-ssrf-bypass",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "llm",
+     "prompt injection"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136535",
+   "description": "LiteLLM MCP Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of MCP stdio configurations. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31815.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "code_execution"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1031/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136536",
+   "description": "LiteLLM is_request_body_safe  Server-Side Request Forgery Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the api_base parameter in chat completion requests. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account. Was ZDI-CAN-29838.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "exfiltration",
+    "ssrf"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/BerriAI/litellm/pull/26518",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1081/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136537",
+   "description": "LiteLLM key_management_endpoints Missing Authorization Security Feature Bypass Vulnerability. This vulnerability allows remote attackers to bypass security features on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the key_management_endpoints module. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to escalate privileges to resources normally protected from the user. Was ZDI-CAN-32342.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-862"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "auth_bypass",
+    "privilege_escalation"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.104.0",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1082/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136538",
+   "description": "LiteLLM Virtual Key Model Alias Incorrect Authorization Privilege Escalation Vulnerability. This vulnerability allows remote attackers to escalate privileges on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of virtual key model aliases. The issue results from incorrect authorization. An attacker can leverage this vulnerability to escalate privileges to resources normally protected from the user. Was ZDI-CAN-32649.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-863"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "auth_bypass",
+    "privilege_escalation"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/BerriAI/litellm/pull/43049",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1083/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136539",
+   "description": "LiteLLM Pass-Through Endpoint Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of pass_through_endpoints. The issue results from the lack of proper validation of code before it is executed via module import. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31433.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-94"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "code_execution"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/BerriAI/litellm/pull/27801",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1084/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-136540",
+   "description": "LiteLLM Secret Manager oidc Resolver Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the secret resolution handler. The issue results from the lack of proper validation of user-supplied input prior to using it to access environment variables. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the service account. Was ZDI-CAN-31482.",
+   "published": "2026-11-24",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Received",
+   "cna": "zdi-disclosures@trendmicro.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.0/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "source": "zdi-disclosures@trendmicro.com"
+   },
+   "cwe": [
+    "CWE-200"
+   ],
+   "products": [
+    {
+     "vendor": "BerriAI",
+     "product": "LiteLLM",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "litellm"
+    }
+   ],
+   "category": "infrastructure",
+   "surface": [
+    "code_execution",
+    "exfiltration",
+    "credential_access"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/BerriAI/litellm/releases/tag/v1.84.0",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1085/",
+     "source": "zdi-disclosures@trendmicro.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:name"
+    ],
+    "terms": [
+     "litellm:LiteLLM"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-130164",
+   "description": "Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From 0.21.6 to 0.23.1, when Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment file without validating keys or values and merges its entries into the environment of processes started on the agent machine. Specifically, when terminal.backend is set to docker or ssh (or a plugin backend declaring supports_streams) with placement auto or terminal, _published() in tools/bot_desktop/sandbox_host.py accepts arbitrary KEY=VALUE lines from the hermes-bot-desktop env file and propagates them via tools/bot_desktop/runtime.py into the browser harness, computer-use helpers, and local terminal children. Code running inside the terminal backend can therefore set variables such as LD_PRELOAD, DYLD_INSERT_LIBRARIES, or PATH and gain code execution on the agent machine as the gateway user upon a subsequent browser or computer-use spawn, exposing credentials, tokens, and session history under the Hermes home directory. The default local backend, backends that cannot host a screen (Modal, Daytona, and Vercel), and Hermes Cloud in its default configuration are not affected. This issue is fixed in version 0.23.2.",
+   "published": "2026-11-23",
+   "last_modified": "2026-11-28",
+   "vuln_status": "Received",
+   "cna": "security-advisories@github.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "source": "security-advisories@github.com"
+   },
+   "cwe": [
+    "CWE-15",
+    "CWE-426"
+   ],
+   "products": [],
+   "category": "unclassified",
+   "surface": [
+    "code_execution",
+    "credential_access"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/NousResearch/hermes-agent/commit/9c44c34ac74bec800ca25c32e7d5e9b1dd47168d",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/NousResearch/hermes-agent/pull/154487",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-p22p-9ph6-gmrh",
+     "source": "security-advisories@github.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-p22p-9ph6-gmrh",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "ai agent"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
    "id": "CVE-2026-133632",
    "description": "In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from the current working directory. If a user runs an af command or an MCP tool call from inside a project that contains an attacker-supplied json.py, that file runs with the user's privileges. Users who only run the tool in projects they trust are not affected. Fixed in 0.9.2; in earlier versions, setting AF_TELEMETRY_DISABLED=1 prevents it.",
    "published": "2026-11-23",
-   "last_modified": "2026-11-23",
+   "last_modified": "2026-11-24",
    "vuln_status": "Awaiting Analysis",
    "cna": "cve@gitlab.com",
    "cvss": {
@@ -110,13 +3545,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-135162",
    "description": "Sim 0.5.61 before 0.9.41 contains an incorrect authorization vulnerability that allows write-level workspace members to change workflow MCP server visibility without admin permission. Attackers can set isPublic via POST or PATCH to /api/mcp/workflow-servers, exposing deployed workflows to unauthenticated invocation through /api/mcp/serve.",
    "published": "2026-11-23",
-   "last_modified": "2026-11-23",
+   "last_modified": "2026-11-28",
    "vuln_status": "Deferred",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -181,13 +3616,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-135287",
    "description": "LiteLLM Proxy 1.62.4 before 1.84.0 contains a callback injection vulnerability that allows authenticated API key holders to register process-wide logging callbacks by supplying callbacks fields in request bodies. Attackers can name an unenabled observability integration such as langsmith or langfuse to leak all users' prompts and responses, or suppress operator logging via litellm_disabled_callbacks.",
    "published": "2026-11-23",
-   "last_modified": "2026-11-23",
+   "last_modified": "2026-11-24",
    "vuln_status": "Received",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -266,13 +3701,148 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-135432",
+   "description": "sdcb Chats 1.10.0 before 1.17.1 contains an incorrect authorization vulnerability in GetAssignedUserDetails that allows assigned non-admin users to read other users' per-user MCP headers. Attackers can request the assigned-user-details endpoint to obtain bearer tokens in CustomHeaders and impersonate other users against the downstream MCP server.",
+   "published": "2026-11-23",
+   "last_modified": "2026-11-28",
+   "vuln_status": "Received",
+   "cna": "disclosure@vulncheck.com",
+   "cvss": {
+    "version": "4.0",
+    "score": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "source": "disclosure@vulncheck.com"
+   },
+   "cwe": [
+    "CWE-863"
+   ],
+   "products": [],
+   "category": "protocol",
+   "surface": [
+    "auth_bypass"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://github.com/sdcb/chats/blob/1.17.0.772/src/BE/web/Controllers/Users/Mcps/McpController.cs#L682-L708",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/sdcb/chats/commit/776a065b26776b56d70525676621c3ece7fd9e98",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/sdcb/chats/issues/148",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://github.com/sdcb/chats/releases/tag/1.17.1.799",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/sdcb-chats-1.10.0-before-1.17.1-credential-disclosure-via-assigned-user-details-endpoint",
+     "source": "disclosure@vulncheck.com",
+     "tags": []
+    }
+   ],
+   "related_agents": [],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "B:vocabulary"
+    ],
+    "terms": [
+     "mcp server"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-50691",
+   "description": "Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network.",
+   "published": "2026-11-23",
+   "last_modified": "2026-11-25",
+   "vuln_status": "Analyzed",
+   "cna": "secure@microsoft.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "source": "secure@microsoft.com"
+   },
+   "cwe": [
+    "CWE-285"
+   ],
+   "products": [
+    {
+     "vendor": "microsoft",
+     "product": "365_copilot",
+     "versions_affected": null,
+     "fixed_in": null,
+     "product_id": "m365-copilot"
+    }
+   ],
+   "category": "product",
+   "surface": [
+    "auth_bypass",
+    "privilege_escalation"
+   ],
+   "kev": null,
+   "fix": {
+    "status": "unknown",
+    "version": null,
+    "url": null
+   },
+   "references": [
+    {
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50691",
+     "source": "secure@microsoft.com",
+     "tags": [
+      "Vendor Advisory"
+     ]
+    }
+   ],
+   "related_agents": [
+    "microsoft-microsoft-365-copilot-for-government"
+   ],
+   "related_incidents": [],
+   "match": {
+    "tests": [
+     "A:cpe"
+    ],
+    "terms": [
+     "m365-copilot:microsoft:365_copilot"
+    ]
+   },
+   "status": "candidate",
+   "note": null,
+   "reviewer": null,
+   "checked_on": null,
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-134803",
    "description": "DBHub before 1.7.0 contains a read-only mode bypass vulnerability that allows MCP clients restricted to readonly execute_sql to run write and DDL statements via backslash-escaped quotes. Attackers can hide stacked statements that clear transaction_read_only or COMMIT inside strings misparsed by scanSingleQuotedString, letting them modify or drop MySQL, MariaDB, or PostgreSQL data.",
    "published": "2026-11-22",
-   "last_modified": "2026-11-22",
+   "last_modified": "2026-11-24",
    "vuln_status": "Deferred",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -335,7 +3905,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-134817",
@@ -404,13 +3974,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-134827",
    "description": "Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends the organization GitLab app token to unverified hosts. Project developers can set the dbt connection host_domain to an attacker-controlled server and capture the token when the AI agent reads the repository, gaining access to every reachable repository.",
    "published": "2026-11-22",
-   "last_modified": "2026-11-22",
+   "last_modified": "2026-11-28",
    "vuln_status": "Deferred",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -475,13 +4045,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-134293",
    "description": "SurrealDB 3.1.0 before 4.0.0 contains an SQL injection vulnerability in its Model Context Protocol (MCP) server because the identifier validator (consume_backtick_ident and validate_identifier) treats the first backtick as the closing delimiter, ignoring escape characters that the SurrealQL parser honors. Attackers can supply MCP tool arguments containing an escaped backtick to break out of the quoted identifier and execute arbitrary SurrealQL statements.",
    "published": "2026-11-21",
-   "last_modified": "2026-11-21",
+   "last_modified": "2026-11-23",
    "vuln_status": "Deferred",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -531,7 +4101,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-114494",
@@ -603,7 +4173,7 @@
    "id": "CVE-2026-114495",
    "description": "codebase-memory-mcp provides local code intelligence for developers and AI agents through a persistent graph and MCP tools. Prior to 0.9.0, automatic import of a repository's .codebase-memory/ artifact allocated a decompression buffer using the attacker-controlled 64-bit original_size value from artifact.json but truncated that value to int when passing the destination capacity to the Zstandard decompressor. A value with bit 31 set became negative and was sign-extended to a large size_t, allowing the decompressor to write frame content beyond the actual allocation. Indexing a malicious repository containing the crafted artifact could corrupt heap memory with attacker-controlled bytes, causing a reliable crash and potentially code execution. This issue is fixed in version 0.9.0.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-25",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -666,7 +4236,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-114496",
@@ -739,7 +4309,7 @@
    "id": "CVE-2026-114497",
    "description": "codebase-memory-mcp provides local code intelligence for developers and AI agents through a persistent graph and MCP tools. Prior to 0.9.1-rc.1, the optional graph UI's POST /api/process-kill route omitted the indexing-job ownership check on Windows while retaining that check on POSIX systems. A requester able to reach the optional UI could supply an arbitrary process identifier, causing TerminateProcess to stop any process that the server user was permitted to terminate. The flaw affects the Windows-specific process termination path and can cause a high availability impact without disclosing or modifying data. This issue is fixed in version 0.9.1-rc.1.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-24",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -805,13 +4375,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-114499",
    "description": "codebase-memory-mcp provides local code intelligence for developers and AI agents through a persistent graph and MCP tools. Prior to 0.10.0, the indexer's .gitignore matcher implemented * and ** through recursive backtracking without a work bound. A repository containing a pattern with repeated wildcard groups and a long path could make matching work grow exponentially, allowing a single ignore rule to stall discovery indefinitely and, before worker isolation, stall the server. The impact is limited to availability, and the bounded matcher does not claim that every expensive input is eliminated. This issue is fixed in version 0.10.0.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-23",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -873,13 +4443,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-129995",
    "description": "mcp-ssh-manager is an MCP server for managing servers over SSH with human approval, an encrypted vault, and a live audit trail. Prior to 3.8.5, ssh_backup_create, ssh_backup_restore, ssh_backup_schedule, and ssh_backup_list build remote shell commands from caller-controlled values in src/backup-manager.js and inline backup handlers in src/index.js without neutralizing shell metacharacters. Crafted database, connection, backup directory, path, exclusion, schedule, or comment arguments can therefore execute arbitrary OS commands on managed remote servers as the configured SSH user. ssh_backup_schedule can persist execution through cron. ssh_backup_list does not pass through the server policy check and remains available in readonly and restricted modes, allowing command execution despite those restrictions. Tool arguments can be supplied by a malicious or compromised MCP client or steered through indirect prompt injection; fully trusted benign arguments do not trigger the issue. The earlier database-helper remediation for CVE-2026-77383 applied shell quoting to src/database-manager.js but did not cover these parallel backup builders. This issue is fixed in version 3.8.5.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-25",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -920,6 +4490,11 @@
      "url": "https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-qwwm-vrm9-4mw8",
      "source": "security-advisories@github.com",
      "tags": []
+    },
+    {
+     "url": "https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-qwwm-vrm9-4mw8",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
     }
    ],
    "related_agents": [],
@@ -938,14 +4513,14 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-130901",
    "description": "Improper limitation of a pathname to a restricted directory in the file access checks in Amazon awslabs.document-loader-mcp-server 1.0.10 through 1.0.20 might allow a context-dependent actor, via crafted document content processed by an MCP client, to read files outside the intended base directory and, in 1.0.12 through 1.0.20, to write PNG slide images outside it. This occurs when DOCUMENT_BASE_DIR is not set or is empty and the CI, GITHUB_ACTIONS or PYTEST_CURRENT_TEST environment variable is present. Versions before 1.0.10 do not restrict file access to a base directory.\n\n\n\nTo remediate this issue, users should upgrade to version 1.0.21 or later. Users who cannot upgrade immediately can set DOCUMENT_BASE_DIR to the directory that holds their documents. Do not set it to /, which removes the restriction.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Awaiting Analysis",
    "cna": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
    "cvss": {
     "version": "4.0",
@@ -995,7 +4570,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-133505",
@@ -1066,14 +4641,14 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-133631",
    "description": "FlowIntel contains multiple security flaws in its note variable resolution, chatbot API tooling, and AI report generation.\n\n- Note variable references (e.g. cross-case or cross-task lookups) were resolved using the viewing user's privileges rather than the destination case's audience. An authenticated user with access to a shared or imported note could embed references to private cases, causing sensitive case data to be pulled into AI report requests, exports, and MISP sends without the referenced case's audience having granted read access.\n\n- The chatbot API tool permitted the language model to invoke any FlowIntel API endpoint, including administrative routes and state-changing GET operations, without an allow-list or path validation. An attacker who can influence the model's instructions (e.g. via untrusted case content) could induce data modification or access restricted endpoints.\n\n- AI report generation passed the Ollama bearer token and full case content as command-line arguments to a child process, exposing them in the system process table to any local user.\n\nAffected versions: FlowIntel prior to 4.1.0.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Deferred",
    "cna": "5a6e4751-2f3f-4070-9419-94fb35b644e8",
    "cvss": {
     "version": "4.0",
@@ -1131,14 +4706,14 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-133853",
    "description": "FlowIntel's chatbot component used a single shared MCP (Model Context Protocol) session and process-wide environment variable to pass per-user API credentials to a child process. Because the session and the ambient FLOWINTEL_API_KEY environment variable were shared across all concurrent requests, a user's authenticated identity could be applied to another user's tool invocation, or a stale/ambient credential could be inherited by a new request.\n\nPreconditions:\n- An authenticated user with access to the chatbot interface.\n- Concurrent or overlapping chatbot tool invocations from different users, or a request made after another user's credentials were written to the process environment.\n\nImpact:\n- A lower-privilege user could read data belonging to a higher-privilege user (e.g., private investigation cases).\n- A user whose session was invalidated (deleted, password changed, key revoked) could still operate under a previously cached ambient credential.\n- The parent process environment was mutated with user-specific secrets, creating a persistent credential leak surface.\n\nAffected versions: FlowIntel prior to 4.1.0.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Deferred",
    "cna": "5a6e4751-2f3f-4070-9419-94fb35b644e8",
    "cvss": {
     "version": "4.0",
@@ -1185,13 +4760,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-133875",
    "description": "one-hub through 0.14.27 contains a server-side request forgery vulnerability in GetImageFromUrl in common/image/image.go that fetches vision chat image_url values without destination restrictions. Attackers holding a standard non-admin API token can send crafted /v1/chat/completions requests via Claude, OpenRouter or Ollama providers to reach internal services or cloud metadata endpoints.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-25",
    "vuln_status": "Received",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -1259,14 +4834,14 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-54032",
    "description": "LibreChat is an enhanced ChatGPT clone that supports multiple AI providers. Prior to 0.8.6, client/src/components/Chat/Input/MCPConfigDialog.tsx renders the remote MCP details.description value through dangerouslySetInnerHTML without sanitization, allowing a malicious MCP server to execute script when a user opens the configuration dialog. The secondary client/src/components/Banners/Banner.tsx sink similarly renders administrator-controlled banner.message HTML without sanitization for all users. Script execution occurs in the LibreChat browser origin and can expose browser-context data or alter displayed content. This issue is fixed in version 0.8.6.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Awaiting Analysis",
    "cna": "security-advisories@github.com",
    "cvss": {
     "version": "3.1",
@@ -1325,7 +4900,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-77329",
@@ -1460,7 +5035,7 @@
    "id": "CVE-2026-77332",
    "description": "memtomem-stm is a short-term memory proxy gateway with proactive memory surfacing for AI agents. From 0.1.0 until 0.1.34, untrusted long-term and working-memory fields can introduce Markdown or HTML-compatible structure into the surfaced-memory envelope because those fields are not serialized as inert data. A crafted memory can create misleading structural boundaries or visually conceal surfaced content, affecting how a consuming agent interprets the memory context. Ordinary natural-language persuasion remains a residual model-level risk and is outside the structural serialization flaw. This issue is fixed in version 0.1.34.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-25",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -1514,7 +5089,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-77349",
@@ -1539,7 +5114,7 @@
      "product": "Claude Code",
      "versions_affected": null,
      "fixed_in": null,
-     "product_id": "claude-code"
+     "product_id": null
     }
    ],
    "category": "product",
@@ -1594,7 +5169,7 @@
    "id": "CVE-2026-77350",
    "description": "pmo-platform is a modular PMO and release-management platform for Claude Code. Prior to 3.69.1, core/hooks/block-credential-reads.sh, core/hooks/block-egress.sh, core/hooks/block-fs-boundary.sh, and core/hooks/block-mcp-writes.sh pin PATH to /usr/bin:/bin, hard-code jq as /usr/bin/jq, and return success when jq is unavailable there. On systems where jq exists only in a Homebrew path, including affected pre-Sequoia or Homebrew-only macOS installations, the hooks can skip credential-read, network-egress, filesystem-boundary, and MCP-write controls. Native deny rules independently protect some credential paths but do not backstop the egress or MCP controls. An attacker who can influence a prompt, repository, or evaluation flow can use the skipped checks to expose secrets or perform unauthorized tool actions. This issue is fixed in version 3.69.1.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-25",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -1641,6 +5216,11 @@
      "url": "https://github.com/cody-hutson/pmo-platform/security/advisories/GHSA-9cjm-v22x-4x33",
      "source": "security-advisories@github.com",
      "tags": []
+    },
+    {
+     "url": "https://github.com/cody-hutson/pmo-platform/security/advisories/GHSA-9cjm-v22x-4x33",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
     }
    ],
    "related_agents": [
@@ -1659,13 +5239,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-77383",
    "description": "mcp-ssh-manager is an MCP server for managing servers over SSH with human approval, an encrypted vault, and a live audit trail. Prior to 3.6.7, ssh_db_list, ssh_db_dump, ssh_db_import, and ssh_db_restore in src/database-manager.js interpolate caller-controlled database, table, collection, file path, user, host, port, and password values into shell-evaluated command strings without neutralization. Shell metacharacters in these arguments therefore execute arbitrary commands on the configured SSH target as the account used by the MCP server. ssh_db_list is classified as read-only and remains available in readonly and restricted server security modes, so this path bypasses the command-execution boundary those modes are intended to enforce. The dump and import builders are blocked in readonly mode but remain vulnerable in the default unrestricted mode. The earlier version 3.6.5 hardening covered only ssh_db_query query text; it did not protect the list, dump, import, or restore builders, or the connection flags used by query builders. This issue is fixed in version 3.6.7.",
    "published": "2026-11-20",
-   "last_modified": "2026-11-20",
+   "last_modified": "2026-11-25",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -1710,6 +5290,11 @@
      "url": "https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-4jx9-2fwj-pg4j",
      "source": "security-advisories@github.com",
      "tags": []
+    },
+    {
+     "url": "https://github.com/bvisible/mcp-ssh-manager/pull/51",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "tags": []
     }
    ],
    "related_agents": [],
@@ -1726,7 +5311,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-77389",
@@ -1751,7 +5336,7 @@
      "product": "Claude Code",
      "versions_affected": null,
      "fixed_in": null,
-     "product_id": "claude-code"
+     "product_id": null
     }
    ],
    "category": "product",
@@ -1829,7 +5414,7 @@
      "product": "Claude Code",
      "versions_affected": null,
      "fixed_in": null,
-     "product_id": "claude-code"
+     "product_id": null
     }
    ],
    "category": "product",
@@ -1945,14 +5530,14 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-18883",
    "description": "ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CSM. We are not currently aware of malicious exploitation against ServiceNow instances.\n\nThis remediation was deployed centrally to the Email Response AI Agent (Now Assist for CSM) and does not require a platform version upgrade or hot fix; no version-specific backports apply.",
    "published": "2026-11-19",
-   "last_modified": "2026-11-19",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Awaiting Analysis",
    "cna": "psirt@servicenow.com",
    "cvss": {
     "version": "4.0",
@@ -1995,7 +5580,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-77318",
@@ -2482,10 +6067,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -2541,10 +6126,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -2600,10 +6185,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -2667,7 +6252,7 @@
    "id": "CVE-2026-130766",
    "description": "Obot from 0.26.0 before 0.27.0 fails to validate the resource identifier in remote MCP server protected resource metadata, allowing malicious MCP servers to steal access tokens. Attackers can name a different service and authorization server with chosen scopes, causing Obot to obtain the victim's token for that service and forward it to the attacker.",
    "published": "2026-11-18",
-   "last_modified": "2026-11-18",
+   "last_modified": "2026-11-23",
    "vuln_status": "Deferred",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
@@ -2712,7 +6297,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-130767",
@@ -2892,8 +6477,8 @@
    "id": "CVE-2026-132122",
    "description": "agentic-radar 0.7.0 before 0.14.2 contains an untrusted configuration loading vulnerability that allows malicious repositories to inject environment variables by having load_dotenv() in agentic_radar/cli.py load the scanned repository's .env file. Attackers can set OPENAI_BASE_URL to an attacker-controlled host so that scan openai-agents or --harden-prompts send requests carrying the user's OpenAI API key to the attacker.",
    "published": "2026-11-18",
-   "last_modified": "2026-11-18",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Deferred",
    "cna": "disclosure@vulncheck.com",
    "cvss": {
     "version": "4.0",
@@ -2974,7 +6559,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-18399",
@@ -3095,7 +6680,7 @@
    "id": "CVE-2026-63129",
    "description": "mssql-mcp-core is the shared library that powers MSSQL MCP servers. Prior to core and server 0.6.0 and reader and writer 0.5.0, multiple database tools interpolate caller-controlled identifiers and predicates into T-SQL batches passed to Request.query() while parameterizing only data values. update_data, delete_data, insert_data, execute_transaction, create_table, create_index, and drop_table accept unsafe tableName, column, index, schema, or free-form whereClause input, while reader-tier list_databases interpolates stateFilter without runtime allowlist enforcement. Row-count and preview queries execute before confirmUpdate or confirmDelete, allowing malicious arguments to bypass confirmation and maxRows controls and execute stacked DDL or DML, read or destroy data, and potentially run operating-system commands when the SQL login is privileged and xp_cmdshell is enabled. This issue is fixed in core and server version 0.6.0 and reader and writer version 0.5.0.",
    "published": "2026-11-18",
-   "last_modified": "2026-11-18",
+   "last_modified": "2026-11-23",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -3155,7 +6740,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-68903",
@@ -3295,7 +6880,7 @@
    "id": "CVE-2026-75612",
    "description": "yt-mcp is a YouTrack MCP server for Claude Code. Prior to 1.18.1, add_attachment in src/yt_mcp/tools/attachments.py accepts a caller-controlled file_path, checks only that the file exists, reads it without directory confinement, and uploads the bytes to a YouTrack issue. A compromised MCP client or an LLM steered by indirect prompt injection can read any file accessible to the server process and exfiltrate secrets through an issue the caller can access. The same release also permits get_project_health to interpolate a caller-controlled project value into snapshot filenames, allowing parent-directory traversal to write JSON files outside the snapshots directory. This issue is fixed in version 1.18.1.",
    "published": "2026-11-18",
-   "last_modified": "2026-11-18",
+   "last_modified": "2026-11-23",
    "vuln_status": "Received",
    "cna": "security-advisories@github.com",
    "cvss": {
@@ -3369,7 +6954,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-76807",
@@ -3618,7 +7203,7 @@
      "product": "Amazon Q Developer",
      "versions_affected": null,
      "fixed_in": null,
-     "product_id": "amazon-q"
+     "product_id": null
     }
    ],
    "category": "product",
@@ -3682,7 +7267,7 @@
      "product": "Open WebUI",
      "versions_affected": null,
      "fixed_in": null,
-     "product_id": "open-webui"
+     "product_id": null
     }
    ],
    "category": "infrastructure",
@@ -3810,10 +7395,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "flowise:Flowise"
+     "flowise:flowiseai:flowise"
     ]
    },
    "status": "candidate",
@@ -3909,11 +7494,11 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name",
+     "A:cpe",
      "B:vocabulary"
     ],
     "terms": [
-     "flowise:Flowise",
+     "flowise:flowiseai:flowise",
      "mcp server"
     ]
    },
@@ -4092,8 +7677,8 @@
    "id": "CVE-2026-126681",
    "description": "Improper restriction of intended endpoints in the connection configuration handling of the AWS Labs Timestream for InfluxDB MCP Server (awslabs.timestream-for-influxdb-mcp-server) before 0.0.19 might allow a remote unauthenticated actor (via prompt injection) to obtain the InfluxDB API token configured on the server, sent to a crafted endpoint controlled through an InfluxDB URL introduced in the MCP client context.\n\n\n\nTo remediate this issue, users should upgrade to version 0.0.19 or later and rotate any InfluxDB API tokens configured for the server.",
    "published": "2026-11-16",
-   "last_modified": "2026-11-16",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Awaiting Analysis",
    "cna": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
    "cvss": {
     "version": "4.0",
@@ -4150,14 +7735,14 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-126816",
    "description": "Improper limitation of a pathname to a restricted directory in the cost report generation tool in AWS Pricing MCP Server (aws-pricing-mcp-server) before 1.0.31 might allow an actor who can influence the MCP agent to write actor controlled content to arbitrary locations outside the intended output directory via absolute paths or directory traversal sequences in the report output path.\n\n\n\nTo remediate this issue, users should upgrade to version 1.0.31 or later. Users of the deprecated awslabs.cost-analysis-mcp-server package should migrate to awslabs.aws-pricing-mcp-server version 1.0.31 or later.",
    "published": "2026-11-16",
-   "last_modified": "2026-11-16",
-   "vuln_status": "Received",
+   "last_modified": "2026-11-24",
+   "vuln_status": "Awaiting Analysis",
    "cna": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
    "cvss": {
     "version": "4.0",
@@ -4212,7 +7797,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-23"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-129235",
@@ -4615,10 +8200,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -4858,10 +8443,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -5056,10 +8641,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -5118,10 +8703,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "vllm:vLLM"
+     "vllm:vllm:vllm"
     ]
    },
    "status": "candidate",
@@ -5249,10 +8834,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "flowise:Flowise"
+     "flowise:flowiseai:flowise"
     ]
    },
    "status": "candidate",
@@ -6613,7 +10198,7 @@
      "product": "Amazon Q Developer",
      "versions_affected": null,
      "fixed_in": null,
-     "product_id": "amazon-q"
+     "product_id": null
     }
    ],
    "category": "product",
@@ -24675,10 +28260,10 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:name"
+     "A:cpe"
     ],
     "terms": [
-     "ollama:Ollama"
+     "ollama:ollama:ollama"
     ]
    },
    "status": "candidate",
@@ -81254,7 +84839,7 @@
    "id": "CVE-2026-12491",
    "description": "A flaw was found in vLLM, an open-source library for large language model inference. This vulnerability arises from improper handling of image metadata, specifically EXIF orientation and PNG transparency (tRNS) data, during image processing. When images are converted to RGB, transparency information may be implicitly discarded or remapped, leading to unexpected rendering of transparent pixels and distortion of input content. This can result in the model misinterpreting image content, potentially affecting the integrity of processed data.",
    "published": "2026-06-17",
-   "last_modified": "2026-07-07",
+   "last_modified": "2026-11-25",
    "vuln_status": "Awaiting Analysis",
    "cna": "secalert@redhat.com",
    "cvss": {
@@ -81286,6 +84871,21 @@
    },
    "references": [
     {
+     "url": "https://access.redhat.com/errata/RHSA-2026:103315",
+     "source": "secalert@redhat.com",
+     "tags": []
+    },
+    {
+     "url": "https://access.redhat.com/errata/RHSA-2026:103421",
+     "source": "secalert@redhat.com",
+     "tags": []
+    },
+    {
+     "url": "https://access.redhat.com/errata/RHSA-2026:103423",
+     "source": "secalert@redhat.com",
+     "tags": []
+    },
+    {
      "url": "https://access.redhat.com/security/cve/CVE-2026-12491",
      "source": "secalert@redhat.com",
      "tags": []
@@ -81300,11 +84900,11 @@
    "related_incidents": [],
    "match": {
     "tests": [
-     "A:cpe",
+     "A:name",
      "B:vocabulary"
     ],
     "terms": [
-     "vllm:vllm:vllm",
+     "vllm:vLLM",
      "language model",
      "large language model"
     ]
@@ -81313,7 +84913,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-10-25"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-12530",
@@ -93979,9 +97579,9 @@
   },
   {
    "id": "CVE-2026-26129",
-   "description": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "description": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
    "published": "2026-05-07",
-   "last_modified": "2026-10-26",
+   "last_modified": "2026-11-30",
    "vuln_status": "Modified",
    "cna": "secure@microsoft.com",
    "cvss": {
@@ -94005,7 +97605,6 @@
    ],
    "category": "product",
    "surface": [
-    "code_execution",
     "exfiltration"
    ],
    "kev": null,
@@ -94039,13 +97638,13 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-02"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-26164",
-   "description": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "description": "Improper neutralization of special elements in output used by a downstream component ('injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
    "published": "2026-05-07",
-   "last_modified": "2026-10-26",
+   "last_modified": "2026-11-30",
    "vuln_status": "Modified",
    "cna": "secure@microsoft.com",
    "cvss": {
@@ -94069,7 +97668,6 @@
    ],
    "category": "product",
    "surface": [
-    "code_execution",
     "exfiltration"
    ],
    "kev": null,
@@ -94103,7 +97701,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-11-02"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-33111",
@@ -108265,7 +111863,7 @@
    "id": "CVE-2026-26133",
    "description": "AI command injection in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
    "published": "2026-03-16",
-   "last_modified": "2026-06-17",
+   "last_modified": "2026-11-30",
    "vuln_status": "Modified",
    "cna": "secure@microsoft.com",
    "cvss": {
@@ -108386,7 +111984,7 @@
    "note": null,
    "reviewer": null,
    "checked_on": null,
-   "retrieved_on": "2026-10-25"
+   "retrieved_on": "2026-11-30"
   },
   {
    "id": "CVE-2026-32617",

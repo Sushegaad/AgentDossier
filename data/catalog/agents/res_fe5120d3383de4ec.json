@@ -1,0 +1,236 @@
+{
+"canonical_url": "rakazo.com/sandboxes/your-computer.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"technology": [
+"cloud"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "How the Rakazo desktop app lets AI agents run commands and use apps on your own Mac or PC, when they ask first, what they can reach, what it costs compared with a cloud sandbox, and how to turn it off.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 26.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:sandbox:your-computer"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_fe5120d3383de4ec",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 10,
+"incidents": 0,
+"links": [
+{
+"date": "2007-06-11",
+"kind": "cve",
+"title": "CVE-2007-3150",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2007-3150"
+},
+{
+"date": "2020-04-14",
+"kind": "cve",
+"title": "CVE-2020-11003",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11003"
+},
+{
+"date": "2021-01-04",
+"kind": "cve",
+"title": "CVE-2020-26292",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2020-26292"
+},
+{
+"date": "2022-02-11",
+"kind": "cve",
+"title": "CVE-2021-46355",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-46355"
+},
+{
+"date": "2022-11-11",
+"kind": "cve",
+"title": "CVE-2022-41882",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41882"
+},
+{
+"date": "2023-02-06",
+"kind": "cve",
+"title": "CVE-2023-23942",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-23942"
+},
+{
+"date": "2024-06-14",
+"kind": "cve",
+"title": "CVE-2024-37885",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37885"
+},
+{
+"date": "2024-06-28",
+"kind": "cve",
+"title": "CVE-2024-38528",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38528"
+},
+{
+"date": "2024-11-15",
+"kind": "cve",
+"title": "CVE-2024-52510",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-52510"
+},
+{
+"date": "2025-08-29",
+"kind": "cve",
+"title": "CVE-2025-58066",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-58066"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Your computer",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-02T17:16:17Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50340088",
+"engagement": 1244,
+"headline": "Show HN: Subvocal – Talk to your computer without making noise",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://news.ycombinator.com/item?id=50340088"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:sandbox:your-computer",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:02:36Z",
+"cves": 10,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-your-computer",
+"sources": [
+{
+"payload_hash": "e42a947a760ff4c2bdb5249fd400d81f49451b0cffba32a59ab85bf957e74b54",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_fe5120d3383de4ec_b157377c",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_fe5120d3383de4ec_b157377c",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:570ce29f43d46f136a1db96768ba8bcd47a01451fb34275f670c7e65aca9e749",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Your computer's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_fe5120d3383de4ec_b157377c/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/sandboxes/your-computer.md",
+"vendor": "rakazo.com"
+}

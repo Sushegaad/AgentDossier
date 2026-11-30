@@ -1,0 +1,23 @@
+{
+ "agent": "res_824236c4929d6681",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_824236c4929d6681_94c38306",
+ "kind": "self_test",
+ "name": "AlpiX",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-11-30T18:27:34Z",
+   "errors": [
+    "entries[0]: missing required term 'displayName'",
+    "entries[6]: missing required term 'displayName'"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://alpic.ai/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "alpix-alpic-ai-alpix"
+}

@@ -101,7 +101,7 @@
 "external_ids": {
 "github": "kestra-io/kestra"
 },
-"first_seen": "2026-11-23T17:17:51Z",
+"first_seen": "2026-11-30T18:17:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -123,47 +123,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:51Z",
+"last_seen": "2026-11-30T18:17:31Z",
 "license": "Apache-2.0",
 "name": "kestra",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-20T14:47:46Z",
-"headline": "kestra release v2.0.12",
+"date": "2026-11-30T14:07:05Z",
+"headline": "kestra release v2.0.14",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Changelog\n\n### 🚀 Features\n**tasks**\n- 6c543b1 kestra.tasks.http.use-system-proxy for HTTP tasks behind a JVM proxy (#22807), closes #22807\n\n**worker**\n- 17e1d04 metrics for job stream reconnections and stranded job resubmissions\n\n### 📘 S",
+"summary": "## Changelog\n\n### 📘 Subtasks\n**version**\n- ac03954 update to version '2.0.14'\n\n### 🐛 Bug Fixes\n**copilot**\n- 2c20b9f stop sending prompts and generated content in AI telemetry\n\n**core**\n- 1331954 close the VirtualThreadMetrics JFR stream wh",
 "tag": "product_update",
-"url": "https://github.com/kestra-io/kestra/releases/tag/v2.0.12"
+"url": "https://github.com/kestra-io/kestra/releases/tag/v2.0.14"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-17T17:17:38Z",
-"headline": "kestra release v1.3.48",
+"date": "2026-11-24T14:22:37Z",
+"headline": "kestra release v1.3.49",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Changelog\n\n### 🚀 Features\n**executions**\n- b76e60f Email button next to mailto output values, closes #22595 #22601\n\n### 📘 Subtasks\n**version**\n- f6f8cdb update to version '1.3.48'\n\n### 🐛 Bug Fixes\n**core**\n- c3d0857 declare kv ttl and de",
+"summary": "## Changelog\n\n### 📘 Subtasks\n**core**\n- 996909d fix object-curly-spacing lint errors in the revisions stories (#23032), closes #23032\n- 48e0a01 regenerate the openapi spec after the kv headers backport (#22942), closes #22942\n\n**version**\n-",
 "tag": "product_update",
-"url": "https://github.com/kestra-io/kestra/releases/tag/v1.3.48"
+"url": "https://github.com/kestra-io/kestra/releases/tag/v1.3.49"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:28:19Z",
+"checked_at": "2026-11-30T18:28:49Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:28:18Z",
+"checked_at": "2026-11-30T18:28:48Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:28:20Z",
+"checked_at": "2026-11-30T18:28:50Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -174,19 +174,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2019-08-24T13:56:15Z",
-"github_forks": 3550,
+"github_forks": 3564,
 "github_language": "Java",
-"github_open_issues": 620,
-"github_pushed_at": "2026-11-23T17:15:08Z",
-"github_stars": 30323,
+"github_open_issues": 615,
+"github_pushed_at": "2026-11-30T17:33:50Z",
+"github_stars": 30403,
 "github_topic": "ai-agents",
 "homepage": "https://go.kestra.io/home"
 },
 "slug": "kestra-io-kestra",
 "sources": [
 {
-"payload_hash": "155b36dfde8bfea7a22236b39c614c39a9f141f45a6faddf3842e36b74557f39",
-"retrieved_at": "2026-11-23T17:17:51Z",
+"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
+"retrieved_at": "2026-11-30T18:17:31Z",
 "system": "github",
 "url": "https://github.com/kestra-io/kestra"
 }

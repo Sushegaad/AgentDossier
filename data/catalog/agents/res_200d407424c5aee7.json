@@ -19,7 +19,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 27.91,
+"adoption": 27.92,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 4.8,
@@ -33,7 +33,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 76.9,
+"score": 77.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -44,7 +44,7 @@
 "external_ids": {
 "github": "upstash/context7"
 },
-"first_seen": "2026-11-23T17:23:10Z",
+"first_seen": "2026-11-30T18:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -73,42 +73,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:23:10Z",
+"last_seen": "2026-11-30T18:23:44Z",
 "license": "MIT",
 "name": "context7",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-17T13:51:44Z",
-"headline": "context7.mcpb 4.7.3",
+"date": "2026-11-27T08:37:18Z",
+"headline": "context7.mcpb 4.9.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "MCP Bundle for [@upstash/context7-mcp@4.7.3](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.7.3)",
+"summary": "MCP Bundle for [@upstash/context7-mcp@4.9.1](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.1)",
 "tag": "product_update",
-"url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.7.3"
+"url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-17T13:51:10Z",
-"headline": "context7 release 0.2.2",
+"date": "2026-11-27T08:36:51Z",
+"headline": "context7 release 4.9.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Patch Changes\n\n- 7fe6e09: The rules and skills that `ctx7 setup` and the plugins install are back to their text from before the source code and upgrade guide tools: no `query-code`, `ctx7 code` or `get-upgrade-guide` guidance. The MCP s",
+"summary": "### Patch Changes\n\n- 41f84a1: The hosted HTTP server sends the version of the snapshots it holds in `X-Context7-Snapshot-Version`, so polls without a change skip the download again.",
 "tag": "product_update",
-"url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-opencode%400.2.2"
+"url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.1"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:42Z",
+"checked_at": "2026-11-30T18:28:14Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:41Z",
+"checked_at": "2026-11-30T18:28:13Z",
 "entries": 1,
 "errors": [
 "entries[0]: missing required term 'displayName'"
@@ -121,7 +121,7 @@
 },
 "mcp": {
 "card_url": "https://context7.com/.well-known/mcp.json",
-"checked_at": "2026-11-23T17:27:42Z",
+"checked_at": "2026-11-30T18:28:15Z",
 "parser_version": "mcp-2025-06-18",
 "remotes": [
 {
@@ -137,7 +137,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:41:03Z",
+"checked_at": "2026-11-30T18:43:13Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -145,19 +145,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-03-26T23:40:39Z",
-"github_forks": 3266,
+"github_forks": 3289,
 "github_language": "TypeScript",
-"github_open_issues": 54,
-"github_pushed_at": "2026-11-23T13:55:48Z",
-"github_stars": 65334,
+"github_open_issues": 57,
+"github_pushed_at": "2026-11-30T12:54:56Z",
+"github_stars": 65692,
 "github_topic": "mcp-server",
 "homepage": "https://context7.com"
 },
 "slug": "upstash-context7",
 "sources": [
 {
-"payload_hash": "21ccb4a24b81da53ffdcedf96e8707a4d7aa966fc44f622b35c472d945ac4b55",
-"retrieved_at": "2026-11-23T17:23:10Z",
+"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
+"retrieved_at": "2026-11-30T18:23:44Z",
 "system": "github",
 "url": "https://github.com/upstash/context7"
 }

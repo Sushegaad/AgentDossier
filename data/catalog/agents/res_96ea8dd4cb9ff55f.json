@@ -1,0 +1,167 @@
+{
+"canonical_url": "atuin.sh",
+"category": "Open-source project",
+"classification": {
+"matched": {
+"technology": [
+"code",
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [],
+"deployment": "self-hosted",
+"description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": 26.17,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 75.5,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "atuinsh/atuin"
+},
+"first_seen": "2026-11-30T18:17:31Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_96ea8dd4cb9ff55f",
+"identity": {
+"evidence": [
+"repository_ownership"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:17:31Z",
+"license": "MIT",
+"name": "atuin",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-20T21:46:54Z",
+"headline": "atuin release v18.25.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## Release Notes\n\n### Bug Fixes\n\n- *(config)* Rename `threads.capture` to `threads.enabled` ([#4785](https://github.com/atuinsh/atuin/issues/4785))\n- *(setup)* Contrast on default Terminal.app ([#4780](https://github.com/atuinsh/atuin/issue",
+"tag": "product_update",
+"url": "https://github.com/atuinsh/atuin/releases/tag/v18.25.1"
+},
+{
+"cluster_size": 1,
+"date": "2026-11-20T02:11:20Z",
+"headline": "atuin release v18.25.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## Release Notes\n\n### Bug Fixes\n\n- *(ai)* Parse SKILL.md frontmatter with CRLF line endings ([#4758](https://github.com/atuinsh/atuin/issues/4758))\n- *(ai)* Resolve in-flight tools when the chat stream fails ([#4759](https://github.com/atui",
+"tag": "product_update",
+"url": "https://github.com/atuinsh/atuin/releases/tag/v18.25.0"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"checked_at": "2026-11-30T18:27:55Z",
+"parser_version": "a2a-0.3+1.0",
+"status": "not_found"
+},
+"ard": {
+"checked_at": "2026-11-30T18:27:54Z",
+"parser_version": "ard-0.91",
+"status": "not_found"
+},
+"mcp": {
+"evidence_url": "https://atuin.sh",
+"note": "named in the resource's own tags",
+"probe": {
+"checked_at": "2026-11-30T18:27:56Z",
+"status": "not_found"
+},
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "atuin.sh",
+"resource_type": "agent",
+"scope": "public",
+"signals": {
+"github_archived": false,
+"github_created_at": "2020-10-04T23:01:58Z",
+"github_forks": 1068,
+"github_language": "Rust",
+"github_open_issues": 432,
+"github_pushed_at": "2026-11-30T07:46:53Z",
+"github_stars": 32745,
+"github_topic": "ai-agents",
+"homepage": "https://atuin.sh"
+},
+"slug": "atuinsh-atuin",
+"sources": [
+{
+"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
+"retrieved_at": "2026-11-30T18:17:31Z",
+"system": "github",
+"url": "https://github.com/atuinsh/atuin"
+}
+],
+"tags": [
+"ai-agents",
+"bash",
+"claude-code",
+"codex",
+"fish",
+"history",
+"mcp",
+"rust",
+"session-history",
+"shell",
+"zsh"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 1,
+"protocols": 3,
+"security": null,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://atuin.sh",
+"vendor": "atuinsh"
+}

@@ -1,0 +1,22 @@
+{
+ "agent": "res_b2fd937cc1294375",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_b2fd937cc1294375_849d05d8",
+ "kind": "self_test",
+ "name": "MRK public REST API",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:api:public"
+   ],
+   "identifier": "urn:ai:mrk.ae:api:public",
+   "manifest_url": "https://mrk.ae/.well-known/ard.json",
+   "media_type": "application/vnd.oai.openapi+json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent"
+  }
+ },
+ "slug": "mrk-public-rest-api"
+}

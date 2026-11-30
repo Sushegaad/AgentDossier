@@ -20,12 +20,12 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.46,
+"adoption": 23.47,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.7,
 "governance": null,
-"health": 16.0,
+"health": 20.0,
 "trust": 16.0
 },
 "components_version": "components-from-signals-1.0",
@@ -34,7 +34,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 58.9,
+"score": 62.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,12 +43,12 @@
 },
 "technology": {
 "components": {
-"adoption": 23.46,
+"adoption": 23.47,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.7,
 "governance": null,
-"health": 16.0,
+"health": 20.0,
 "trust": 16.0
 },
 "components_version": "components-from-signals-1.0",
@@ -57,7 +57,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 61.9,
+"score": 65.9,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -68,7 +68,7 @@
 "external_ids": {
 "github": "alibaba/spring-ai-alibaba"
 },
-"first_seen": "2026-11-23T17:25:32Z",
+"first_seen": "2026-11-30T18:26:05Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -90,24 +90,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:25:32Z",
+"last_seen": "2026-11-30T18:26:05Z",
 "license": "Apache-2.0",
 "name": "spring-ai-alibaba",
-"news": [],
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-29T12:09:48Z",
+"headline": "spring-ai-alibaba release v2.1.0.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "Spring AI Alibaba 2.1.0.1 expands how agents retrieve evidence, manage memory and context, delegate work, and stream progress. It also improves recovery for long-running Graph workflows and reduces the storage and I/O cost of large checkpoi",
+"tag": "product_update",
+"url": "https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1"
+},
+{
+"cluster_size": 1,
+"date": "2026-11-27T01:31:10Z",
+"headline": "spring-ai-alibaba release v2.1.0.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "Spring AI Alibaba 2.1.0.0 brings Spring AI 2.1.0 to ReactAgent, Graph, Studio, and the Alibaba Cloud integrations. The release uses Spring Boot 4.2.0, Spring AI Alibaba Extensions 2.1.0.0, MCP Java SDK 2.2.0, Nacos 3.3.0, and the Nacos MSE",
+"tag": "product_update",
+"url": "https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.0"
+}
+],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:28:35Z",
+"checked_at": "2026-11-30T18:29:04Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:28:30Z",
+"checked_at": "2026-11-30T18:29:01Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:28:38Z",
+"checked_at": "2026-11-30T18:29:05Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -117,7 +140,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:58Z",
+"checked_at": "2026-11-30T18:45:35Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -125,19 +148,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-09-09T01:35:50Z",
-"github_forks": 2478,
+"github_forks": 2480,
 "github_language": "Java",
-"github_open_issues": 176,
-"github_pushed_at": "2026-10-07T13:48:56Z",
-"github_stars": 11168,
+"github_open_issues": 198,
+"github_pushed_at": "2026-11-29T14:35:22Z",
+"github_stars": 11198,
 "github_topic": "agentic",
 "homepage": "https://java2ai.com"
 },
 "slug": "alibaba-spring-ai-alibaba",
 "sources": [
 {
-"payload_hash": "efdef227dda1e2663f8df7cb7838860ab2e3945f27a090db89fc5abb4003a14d",
-"retrieved_at": "2026-11-23T17:25:32Z",
+"payload_hash": "8a00f9c05f3ddae2566ad1169aaf703465ccc42fd6c49c21ab15230b077040fb",
+"retrieved_at": "2026-11-30T18:26:05Z",
 "system": "github",
 "url": "https://github.com/alibaba/spring-ai-alibaba"
 }

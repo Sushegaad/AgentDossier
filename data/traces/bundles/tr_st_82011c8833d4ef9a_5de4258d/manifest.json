@@ -1,0 +1,25 @@
+{
+ "agent": "res_82011c8833d4ef9a",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_82011c8833d4ef9a_5de4258d",
+ "kind": "self_test",
+ "name": "MRK bulk data feeds",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:data:feeds"
+   ],
+   "identifier": "urn:ai:mrk.ae:data:feeds",
+   "manifest_url": "https://mrk.ae/.well-known/ard.json",
+   "media_type": "application/json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "mrk-bulk-data-feeds"
+}

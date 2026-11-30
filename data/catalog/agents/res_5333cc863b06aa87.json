@@ -24,16 +24,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-11-23)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-11-30)",
 "evidence_url": "https://browser-use.com/browser-harness",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-11-30",
-"payload_hash": "be689333cc774e264b897fc1f814a0ccbde05251c14c64fcd965252ae57009af",
+"next_check": "2026-12-07",
+"payload_hash": "7090658f1990d0a7eea8a7094315c27bab25319eaf8330b14150e7c7d3b2931a",
 "period_end": null,
-"retrieved_at": "2026-11-23T17:32:37Z",
+"retrieved_at": "2026-11-30T18:33:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -50,7 +50,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 24.83,
+"adoption": 24.84,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -71,7 +71,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.83,
+"adoption": 24.84,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -94,7 +94,7 @@
 "external_ids": {
 "github": "browser-use/browser-harness"
 },
-"first_seen": "2026-11-23T17:20:29Z",
+"first_seen": "2026-11-30T18:21:03Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -116,42 +116,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:20:29Z",
+"last_seen": "2026-11-30T18:21:03Z",
 "license": "MIT",
 "name": "browser-harness",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-09-04T02:52:52Z",
-"headline": "browser-harness release v0.1.13",
+"date": "2026-11-30T06:53:51Z",
+"headline": "browser-harness release v0.1.13.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What changed\n\n- Pin the MCP extra to mcp 2.1.1.\n- Pin release build tooling to build 1.6.0 and setuptools 84.0.0.\n- Preserve the Chrome permission and macOS accessibility reliability improvements from 0.1.12.\n\n## Verification\n\n- 251 unit",
+"summary": "Security patch of 0.1.13 for dependents that pin it exactly.\n\n- `pillow==13.0.0` (was 12.3.0, which has open security advisories)\n- `mcp==2.2.0` in the `mcp` extra (was 2.1.1)\n- Built with `setuptools==84.1.0`\n\nNo code changes. The latest r",
 "tag": "product_update",
-"url": "https://github.com/browser-use/browser-harness/releases/tag/v0.1.13"
+"url": "https://github.com/browser-use/browser-harness/releases/tag/v0.1.13.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-09-04T01:09:15Z",
-"headline": "browser-harness release v0.1.12",
+"date": "2026-11-25T11:56:23Z",
+"headline": "browser-harness release v0.1.15",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* fix: discover Brave Origin profiles on macOS by @MagMueller in https://github.com/browser-use/browser-harness/pull/728\n* Keep one Chrome approval pending per daemon by @MagMueller in https://github.com/browser-use/browse",
+"summary": "### Telemetry\nThe usage event sent on each CLI run (`cli_event`) no longer carries:\n- your script\n- its output (stdout)\n- helper arguments\n- error text, from exceptions, exit messages or stderr\n\nWhat it still carries:\n- the lengths of the s",
 "tag": "product_update",
-"url": "https://github.com/browser-use/browser-harness/releases/tag/v0.1.12"
+"url": "https://github.com/browser-use/browser-harness/releases/tag/v0.1.15"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:34Z",
+"checked_at": "2026-11-30T18:28:06Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:32Z",
+"checked_at": "2026-11-30T18:28:04Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -159,7 +159,7 @@
 "evidence_url": "https://browser-harness.com",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:27:34Z",
+"checked_at": "2026-11-30T18:28:07Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -171,7 +171,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:15Z",
+"checked_at": "2026-11-30T18:44:28Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -179,19 +179,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-17T01:56:15Z",
-"github_forks": 1901,
+"github_forks": 1917,
 "github_language": "Python",
-"github_open_issues": 488,
-"github_pushed_at": "2026-11-22T02:04:31Z",
-"github_stars": 19212,
+"github_open_issues": 473,
+"github_pushed_at": "2026-11-30T06:59:32Z",
+"github_stars": 19310,
 "github_topic": "ai-agent",
 "homepage": "https://browser-harness.com"
 },
 "slug": "browser-use-browser-harness",
 "sources": [
 {
-"payload_hash": "d2540c9fd2d6b31f740615e2181ff3750ded97451bebd25d68c491c6b0d6cdf6",
-"retrieved_at": "2026-11-23T17:20:29Z",
+"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
+"retrieved_at": "2026-11-30T18:21:03Z",
 "system": "github",
 "url": "https://github.com/browser-use/browser-harness"
 }

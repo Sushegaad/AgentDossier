@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 27.65,
+"adoption": 27.69,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.0,
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "ChromeDevTools/chrome-devtools-mcp"
 },
-"first_seen": "2026-11-23T17:23:10Z",
+"first_seen": "2026-11-30T18:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -78,10 +78,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:23:10Z",
+"last_seen": "2026-11-30T18:23:44Z",
 "license": "Apache-2.0",
 "name": "chrome-devtools-mcp",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-11-24T14:59:19Z",
+"headline": "chrome-devtools-mcp: v1.14.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## [1.14.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/compare/chrome-devtools-mcp-v1.13.0...chrome-devtools-mcp-v1.14.0) (2026-11-24)\n\n\n### 🎉 Features\n\n* add --backgroundNewPages to keep new_page tabs in the background ([#3539](",
+"tag": "product_update",
+"url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.14.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-11T12:40:09Z",
@@ -92,28 +103,17 @@
 "summary": "## [1.13.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/compare/chrome-devtools-mcp-v1.12.0...chrome-devtools-mcp-v1.13.0) (2026-11-11)\n\n\n### 🎉 Features\n\n* add logpoints built on the DevTools BreakpointManager ([#3211](https://git",
 "tag": "product_update",
 "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.13.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-10-22T13:47:54Z",
-"headline": "chrome-devtools-mcp: v1.12.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## [1.12.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/compare/chrome-devtools-mcp-v1.11.0...chrome-devtools-mcp-v1.12.0) (2026-10-22)\n\n\n### 🎉 Features\n\n* add --maxNavigationSaved flag to configure retained navigation history ([#",
-"tag": "product_update",
-"url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.12.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:54Z",
+"checked_at": "2026-11-30T18:28:24Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:52Z",
+"checked_at": "2026-11-30T18:28:22Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -121,7 +121,7 @@
 "evidence_url": "https://developer.chrome.com/docs/devtools/agents",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:27:56Z",
+"checked_at": "2026-11-30T18:28:25Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -133,7 +133,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:41:08Z",
+"checked_at": "2026-11-30T18:43:20Z",
 "cves": 2,
 "source": "nvd",
 "tier": 1
@@ -141,19 +141,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-09-11T10:39:55Z",
-"github_forks": 4922,
+"github_forks": 4837,
 "github_language": "TypeScript",
-"github_open_issues": 115,
-"github_pushed_at": "2026-11-23T17:22:05Z",
-"github_stars": 58992,
+"github_open_issues": 110,
+"github_pushed_at": "2026-11-30T11:07:41Z",
+"github_stars": 59931,
 "github_topic": "mcp-server",
 "homepage": "https://developer.chrome.com/docs/devtools/agents"
 },
 "slug": "chromedevtools-chrome-devtools-mcp",
 "sources": [
 {
-"payload_hash": "21ccb4a24b81da53ffdcedf96e8707a4d7aa966fc44f622b35c472d945ac4b55",
-"retrieved_at": "2026-11-23T17:23:10Z",
+"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
+"retrieved_at": "2026-11-30T18:23:44Z",
 "system": "github",
 "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
 }

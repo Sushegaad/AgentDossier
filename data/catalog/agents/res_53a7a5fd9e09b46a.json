@@ -1,9 +1,11 @@
 {
 "canonical_url": "zhouxiaoka.github.io/autoclip_intro",
+"capabilities": [],
 "category": "Open-source project",
 "classification": {
 "matched": {
 "technology": [
+"code",
 "mcp",
 "software"
 ]
@@ -13,26 +15,26 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
+"description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "technology": {
 "components": {
-"adoption": 24.08,
+"adoption": 24.84,
 "docs": 7.0,
-"domain_fit": 56.4,
+"domain_fit": 71.3,
 "ecosystem": 6.6,
 "governance": null,
 "health": 20.0,
 "trust": 17.0
 },
 "components_version": "components-from-signals-1.0",
-"confidence": 0.564,
+"confidence": 0.713,
 "evidence_coverage": 1.0,
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 73.4,
+"score": 75.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +45,7 @@
 "external_ids": {
 "github": "zhouxiaoka/autoclip"
 },
-"first_seen": "2026-11-23T17:20:29Z",
+"first_seen": "2026-11-30T18:21:03Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,42 +67,45 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:20:29Z",
+"last_seen": "2026-11-30T18:23:44Z",
 "license": "MIT",
+"merged_ids": [
+"res_53a7a5fd9e09b46a"
+],
 "name": "autoclip",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-22T23:45:38Z",
-"headline": "AutoClip Desktop v1.5.9",
+"date": "2026-11-29T14:39:21Z",
+"headline": "AutoClip Desktop v1.6.4",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## AutoClip Desktop v1.5.9\n\n### 下载与安装 / Download and install\n\n| 平台 | 文件 | 首次打开 |\n|---|---|---|\n| macOS 15 及以上（Apple Silicon）| `AutoClip.Desktop_1.5.9_aarch64.dmg` | 双击一次。若被拦截：系统设置 → 隐私与安全性 → **仍要打开**（[Apple](https://developer.apple.com/news",
+"summary": "## AutoClip Desktop v1.6.4\n\n[English](#english) · [中文](#中文)\n\n## English\n\n### Highlights\n\n- Added \"✦ Clone Style\": drop a reference video or link to clone its editing style with live preview\n- Added 2 new motion templates, plus custom brand",
 "tag": "product_update",
-"url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.5.9"
+"url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.4"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-02T12:15:50Z",
-"headline": "AutoClip Desktop v1.5.8",
+"date": "2026-11-28T08:22:05Z",
+"headline": "AutoClip Desktop v1.6.3",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## AutoClip Desktop v1.5.8\n\n### 下载与安装 / Download and install\n\n| 平台 | 文件 | 首次打开 |\n|---|---|---|\n| macOS 15 及以上（Apple Silicon）| `AutoClip.Desktop_1.5.8_aarch64.dmg` | 双击一次。若被拦截：系统设置 → 隐私与安全性 → **仍要打开**（[Apple](https://developer.apple.com/news",
+"summary": "## AutoClip Desktop v1.6.3\n\n### 下载与安装 / Download and install\n\n| 平台 | 文件 | 首次打开 |\n|---|---|---|\n| macOS 15 及以上（Apple Silicon）| `AutoClip.Desktop_1.6.3_aarch64.dmg` | 双击一次。若被拦截：系统设置 → 隐私与安全性 → **仍要打开**（[Apple](https://developer.apple.com/news",
 "tag": "product_update",
-"url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.5.8"
+"url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.3"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:29:34Z",
+"checked_at": "2026-11-30T18:30:11Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:29:33Z",
+"checked_at": "2026-11-30T18:30:10Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -108,7 +113,7 @@
 "evidence_url": "https://zhouxiaoka.github.io/autoclip_intro/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:29:34Z",
+"checked_at": "2026-11-30T18:30:11Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -116,11 +121,11 @@
 }
 },
 "publisher_domain": "zhouxiaoka.github.io",
-"resource_type": "agent",
+"resource_type": "mcp_server",
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:35Z",
+"checked_at": "2026-11-30T18:44:27Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -128,19 +133,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-07-08T04:51:15Z",
-"github_forks": 2201,
+"github_forks": 2754,
 "github_language": "Python",
-"github_open_issues": 30,
-"github_pushed_at": "2026-11-23T16:51:34Z",
-"github_stars": 14255,
-"github_topic": "ai-agent",
+"github_open_issues": 20,
+"github_pushed_at": "2026-11-30T13:28:29Z",
+"github_stars": 19314,
+"github_topic": "mcp-server",
 "homepage": "https://zhouxiaoka.github.io/autoclip_intro/"
 },
 "slug": "zhouxiaoka-autoclip",
 "sources": [
 {
-"payload_hash": "d2540c9fd2d6b31f740615e2181ff3750ded97451bebd25d68c491c6b0d6cdf6",
-"retrieved_at": "2026-11-23T17:20:29Z",
+"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
+"retrieved_at": "2026-11-30T18:23:44Z",
 "system": "github",
 "url": "https://github.com/zhouxiaoka/autoclip"
 }
@@ -148,17 +153,22 @@
 "tags": [
 "ai-agent",
 "ai-video-editor",
+"claude-code",
 "content-repurposing",
 "desktop-app",
 "douyin",
 "instagram-reels",
+"local-first",
 "mcp",
+"mcp-server",
 "open-source",
+"opusclip-alternative",
 "podcast",
 "subtitles",
 "tiktok",
 "video-clipping",
 "video-editing-software",
+"whisper",
 "xiaohongshu",
 "youtube-shorts"
 ],

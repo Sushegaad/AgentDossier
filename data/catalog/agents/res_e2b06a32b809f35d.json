@@ -297,7 +297,7 @@
 "external_ids": {
 "github": "cline/cline"
 },
-"first_seen": "2026-11-23T17:16:54Z",
+"first_seen": "2026-11-30T18:16:07Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -319,42 +319,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:16:54Z",
+"last_seen": "2026-11-30T18:16:07Z",
 "license": "Apache-2.0",
 "name": "Cline",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-21T06:05:04Z",
-"headline": "cline release v4.1.27",
+"date": "2026-11-26T09:57:49Z",
+"headline": "cline release v4.1.28",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Added\n\n- LM Studio settings have an API key field, for servers with \"Require Authentication\" turned on.\n- The MCP tab shows a \"read-only\" badge on tools whose server declares them read-only.\n- The Account view has a Privacy settings li",
+"summary": "### Changed\n\n- Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-",
 "tag": "product_update",
-"url": "https://github.com/cline/cline/releases/tag/v4.1.27"
+"url": "https://github.com/cline/cline/releases/tag/v4.1.28"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-21T05:54:06Z",
-"headline": "cline: Desktop v0.0.50",
+"date": "2026-11-26T09:54:10Z",
+"headline": "cline: Desktop v0.0.51",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- The thinking picker offers **Max** reasoning effort, for models whose top level is max\n- A manual `/compact` can be stopped. Before, it could sit on \"Thinking…\" with no Stop button when the summarizer stalled\n- With no saved model, the C",
+"summary": "- Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no",
 "tag": "product_update",
-"url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.50"
+"url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.51"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:38Z",
+"checked_at": "2026-11-30T18:28:09Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:37Z",
+"checked_at": "2026-11-30T18:28:08Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -362,7 +362,7 @@
 "evidence_url": "https://github.com/cline/cline",
 "note": "named in the resource's own description",
 "probe": {
-"checked_at": "2026-11-23T17:27:38Z",
+"checked_at": "2026-11-30T18:28:10Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -388,11 +388,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-07-06T07:28:10Z",
-"github_forks": 7950,
+"github_forks": 7995,
 "github_language": "TypeScript",
-"github_open_issues": 1819,
-"github_pushed_at": "2026-11-23T16:26:22Z",
-"github_stars": 71847,
+"github_open_issues": 1836,
+"github_pushed_at": "2026-11-30T07:08:24Z",
+"github_stars": 72008,
 "homepage": "https://cline.bot",
 "observed_popularity": "Not captured",
 "seed_enrich": {
@@ -407,7 +407,7 @@
 "sources": [
 {
 "payload_hash": "4c51346ca84d9eeb4d3c23884e0717ab2cd01dd7731f1d167076fdf87d165c9d",
-"retrieved_at": "2026-11-23T17:16:54Z",
+"retrieved_at": "2026-11-30T18:16:07Z",
 "system": "seed_xlsx",
 "url": "https://github.com/cline/cline"
 }

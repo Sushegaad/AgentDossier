@@ -19,12 +19,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
+"description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "data": {
 "components": {
-"adoption": 28.96,
+"adoption": 29.02,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -38,7 +38,7 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 68.5,
+"score": 68.6,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -47,7 +47,7 @@
 },
 "technology": {
 "components": {
-"adoption": 28.96,
+"adoption": 29.02,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 3.0,
@@ -61,7 +61,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 77.0,
+"score": 77.1,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -72,7 +72,7 @@
 "external_ids": {
 "github": "tt-a1i/archify"
 },
-"first_seen": "2026-11-23T17:17:51Z",
+"first_seen": "2026-11-30T18:17:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -94,47 +94,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:51Z",
+"last_seen": "2026-11-30T18:17:31Z",
 "license": "Apache-2.0",
 "name": "archify",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-23T02:04:02Z",
-"headline": "Archify DSH 1.2.0",
+"date": "2026-11-30T16:29:24Z",
+"headline": "archify release v3.3.3",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Published `@tt-a1i/archify-dsh` from this tag's verified tarball. See the integration README for the bundled Archify source and acceptance record.",
+"summary": "## What's Changed\n* chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496\n* fix(code-analysis): preserve reports across failed publication by @testikun in https://github.com",
 "tag": "product_update",
-"url": "https://github.com/tt-a1i/archify/releases/tag/archify-dsh-v1.2.0"
+"url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.3"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-22T18:04:07Z",
-"headline": "archify release v3.3.0",
+"date": "2026-11-25T16:54:31Z",
+"headline": "archify release v3.3.2",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Sync labs/code-analysis with dev (3.1.x) by @yijiez666-alt in https://github.com/tt-a1i/archify/pull/996\n* Sync labs/code-analysis with dev and address #998 review findings by @yijiez666-alt in https://github.com/tt-a1i/",
+"summary": "## What's Changed\n* release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475\n* fix(story): keep playback seeking usable on narrow screens by @outlier27-cell in https://github.com/tt-a1i/archify",
 "tag": "product_update",
-"url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.0"
+"url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.2"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:16Z",
+"checked_at": "2026-11-30T18:27:53Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:15Z",
+"checked_at": "2026-11-30T18:27:52Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:27:16Z",
+"checked_at": "2026-11-30T18:27:54Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -145,19 +145,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-15T05:27:37Z",
-"github_forks": 6776,
+"github_forks": 6970,
 "github_language": "JavaScript",
-"github_open_issues": 360,
-"github_pushed_at": "2026-11-23T05:21:17Z",
-"github_stars": 99038,
+"github_open_issues": 354,
+"github_pushed_at": "2026-11-30T16:44:32Z",
+"github_stars": 101729,
 "github_topic": "ai-agents",
 "homepage": "https://archify.si"
 },
 "slug": "tt-a1i-archify",
 "sources": [
 {
-"payload_hash": "155b36dfde8bfea7a22236b39c614c39a9f141f45a6faddf3842e36b74557f39",
-"retrieved_at": "2026-11-23T17:17:51Z",
+"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
+"retrieved_at": "2026-11-30T18:17:31Z",
 "system": "github",
 "url": "https://github.com/tt-a1i/archify"
 }
@@ -168,6 +168,7 @@
 "architecture-diagram",
 "claude-code",
 "claude-skills",
+"code-analysis",
 "codex",
 "coding-agents",
 "deepseek-harness",
@@ -179,7 +180,6 @@
 "llm",
 "mermaid",
 "opencode",
-"sequence-diagram",
 "software-architecture",
 "system-design",
 "visualization"
