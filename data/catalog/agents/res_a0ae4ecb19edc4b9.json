@@ -1,0 +1,168 @@
+{
+"canonical_url": "rakazo.com/docs/self-host-restricted-network.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"technology": [
+"github"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Use a mirror you control or pre-copy files when GitHub or container registries are unreachable. These settings change downloads; model and remote-computer providers still need network access.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 26.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:self-host-restricted-network"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_a0ae4ecb19edc4b9",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 1,
+"incidents": 0,
+"links": [
+{
+"date": "2026-09-29",
+"kind": "cve",
+"title": "CVE-2026-76726",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76726"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Restricted networks",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:self-host-restricted-network",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:02:06Z",
+"cves": 1,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-restricted-networks",
+"sources": [
+{
+"payload_hash": "34deb5a95549fc2afb38bf304eff5a73ae679449be905f039685f8ba8d1f756d",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_a0ae4ecb19edc4b9_3452218a",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_a0ae4ecb19edc4b9_3452218a",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:4914f1e535f90de987b796d0735572f2ecd97027bbba4be87f91d959fd356d93",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Restricted networks's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_a0ae4ecb19edc4b9_3452218a/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/self-host-restricted-network.md",
+"vendor": "rakazo.com"
+}

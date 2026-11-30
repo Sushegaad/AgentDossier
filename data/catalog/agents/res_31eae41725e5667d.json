@@ -1,0 +1,223 @@
+{
+"canonical_url": "rakazo.com/docs/meetings.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"business": [
+"meeting",
+"teams"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Send a Rakazo bot to Zoom, Google Meet, or a Microsoft Teams work meeting. After the call, you can ask the bot what was discussed and download a speaker-labeled transcript.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 30.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:meetings"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_31eae41725e5667d",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 207,
+"incidents": 0,
+"links": [
+{
+"date": "2006-10-26",
+"kind": "cve",
+"title": "CVE-2006-5517",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2006-5517"
+},
+{
+"date": "2013-05-03",
+"kind": "cve",
+"title": "CVE-2013-1231",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-1231"
+},
+{
+"date": "2013-05-04",
+"kind": "cve",
+"title": "CVE-2013-1232",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-1232"
+},
+{
+"date": "2013-06-06",
+"kind": "cve",
+"title": "CVE-2013-1205",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-1205"
+},
+{
+"date": "2013-08-02",
+"kind": "cve",
+"title": "CVE-2013-3448",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-3448"
+},
+{
+"date": "2014-01-16",
+"kind": "cve",
+"title": "CVE-2013-6687",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6687"
+},
+{
+"date": "2014-01-29",
+"kind": "cve",
+"title": "CVE-2014-0682",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2014-0682"
+},
+{
+"date": "2014-04-30",
+"kind": "cve",
+"title": "CVE-2014-2186",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2186"
+},
+{
+"date": "2014-05-20",
+"kind": "cve",
+"title": "CVE-2014-2199",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2199"
+},
+{
+"date": "2014-07-10",
+"kind": "cve",
+"title": "CVE-2014-3310",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3310"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Meetings",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:meetings",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:33Z",
+"cves": 207,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-meetings",
+"sources": [
+{
+"payload_hash": "390d095869892ff232eaf0962af44de70311bf34cf1ba77c23c78c0c0dbe1c8c",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_31eae41725e5667d_75d69e55",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_31eae41725e5667d_75d69e55",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:5442bd96e57fe25acf0e84191c6e972bca61cd7b0327dbe177cf0195d3b64b83",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Meetings's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_31eae41725e5667d_75d69e55/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/meetings.md",
+"vendor": "rakazo.com"
+}

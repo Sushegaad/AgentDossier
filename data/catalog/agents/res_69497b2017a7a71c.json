@@ -1,0 +1,323 @@
+{
+"canonical_url": "surfsense.com",
+"category": "Open-source project",
+"classification": {
+"matched": {
+"business": [
+"document"
+],
+"data": [
+"rag"
+],
+"legal": [
+"legal"
+],
+"regulatory": [
+"privacy"
+],
+"technology": [
+"llm",
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": false,
+"detail": {
+"pages_visited": 5
+},
+"display": "Vendor-claimed (vendor page, 2026-11-30)",
+"evidence_url": "https://www.surfsense.com/privacy",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-07",
+"payload_hash": "e59d49b673ed8620d3c496c676fc1bf6f4892b8ac3438362c56b41af5b988702",
+"period_end": null,
+"retrieved_at": "2026-11-30T18:36:01Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": null
+}
+],
+"deployment": "self-hosted",
+"description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": 24.56,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": 0.0,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 67.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": []
+},
+"data": {
+"components": {
+"adoption": 24.56,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": 0.0,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 69.3,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": []
+},
+"legal": {
+"components": {
+"adoption": 24.56,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": 0.0,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 54.0,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": []
+},
+"regulatory": {
+"components": {
+"adoption": 24.56,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": 0.0,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 54.0,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": []
+},
+"technology": {
+"components": {
+"adoption": 24.56,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 6.6,
+"governance": 0.0,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 73.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": []
+}
+},
+"external_ids": {
+"github": "MODSetter/SurfSense"
+},
+"first_seen": "2026-11-30T18:23:44Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_69497b2017a7a71c",
+"identity": {
+"evidence": [
+"repository_ownership"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 3,
+"incidents": 0,
+"links": [
+{
+"date": "2026-09-29",
+"kind": "cve",
+"title": "CVE-2026-102243",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102243"
+},
+{
+"date": "2026-09-29",
+"kind": "cve",
+"title": "CVE-2026-102244",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102244"
+},
+{
+"date": "2026-09-29",
+"kind": "cve",
+"title": "CVE-2026-102245",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102245"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:23:44Z",
+"license": "Apache-2.0",
+"name": "SurfSense",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-24T05:17:28Z",
+"headline": "SurfSense release v2.4.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "SurfSense is now free. Every feature, the jobs included, works without a license or a trial, and all of SurfSense is open source under Apache-2.0. The [changelog](https://www.surfsense.com/changelog) lists what's new.\r\n\r\n## Important\r\n\r\n- *",
+"tag": "product_update",
+"url": "https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0"
+},
+{
+"cluster_size": 1,
+"date": "2026-11-03T17:01:30Z",
+"headline": "SurfSense release v2.3.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## Known issues\n\n- **Mac users on 2.3.0 or earlier:** Your current version can't install this update. Download 2.3.1 from the [downloads page](https://www.surfsense.com/downloads) and install it. Your data stays as it is. After that, update",
+"tag": "product_update",
+"url": "https://github.com/MODSetter/SurfSense/releases/tag/v2.3.1"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"checked_at": "2026-11-30T18:29:54Z",
+"parser_version": "a2a-0.3+1.0",
+"status": "not_found"
+},
+"ard": {
+"checked_at": "2026-11-30T18:29:53Z",
+"parser_version": "ard-0.91",
+"status": "not_found"
+},
+"mcp": {
+"evidence_url": "https://www.surfsense.com",
+"note": "named in the resource's own tags",
+"probe": {
+"checked_at": "2026-11-30T18:29:55Z",
+"status": "not_found"
+},
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "surfsense.com",
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T18:44:37Z",
+"cves": 3,
+"source": "nvd",
+"tier": 1
+},
+"signals": {
+"github_archived": false,
+"github_created_at": "2024-07-30T23:00:09Z",
+"github_forks": 1700,
+"github_language": "Python",
+"github_open_issues": 71,
+"github_pushed_at": "2026-11-26T23:30:34Z",
+"github_stars": 17257,
+"github_topic": "mcp-server",
+"homepage": "https://www.surfsense.com"
+},
+"slug": "modsetter-surfsense",
+"sources": [
+{
+"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
+"retrieved_at": "2026-11-30T18:23:44Z",
+"system": "github",
+"url": "https://github.com/MODSetter/SurfSense"
+}
+],
+"tags": [
+"air-gapped",
+"document-ai",
+"electron",
+"flashcards",
+"legal-ai",
+"local-ai",
+"local-first",
+"local-llm",
+"mcp",
+"mcp-server",
+"notebooklm",
+"notebooklm-alternative",
+"notebooklm-mcp",
+"offline",
+"ollama",
+"privacy",
+"private-ai",
+"rag",
+"self-hosted",
+"self-hosted-ai"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 3,
+"protocols": 3,
+"security": 1,
+"traces": 5,
+"vendor_compliance": 4
+},
+"url": "https://www.surfsense.com",
+"vendor": "MODSetter"
+}

@@ -1,0 +1,206 @@
+{
+"canonical_url": "rakazo.com/docs/approvals.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Decide how much a bot can do without asking you first.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:approvals"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_02ce37a8cd1ccb20",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 41,
+"incidents": 0,
+"links": [
+{
+"date": "2013-05-10",
+"kind": "cve",
+"title": "CVE-2013-3525",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-3525"
+},
+{
+"date": "2016-01-21",
+"kind": "cve",
+"title": "CVE-2016-0581",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-0581"
+},
+{
+"date": "2021-07-21",
+"kind": "cve",
+"title": "CVE-2021-2360",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-2360"
+},
+{
+"date": "2021-10-20",
+"kind": "cve",
+"title": "CVE-2021-2482",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-2482"
+},
+{
+"date": "2022-11-15",
+"kind": "cve",
+"title": "CVE-2022-45379",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-45379"
+},
+{
+"date": "2023-04-05",
+"kind": "cve",
+"title": "CVE-2022-4940",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4940"
+},
+{
+"date": "2023-04-05",
+"kind": "cve",
+"title": "CVE-2022-4941",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4941"
+},
+{
+"date": "2023-04-15",
+"kind": "cve",
+"title": "CVE-2018-17455",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2018-17455"
+},
+{
+"date": "2023-11-06",
+"kind": "cve",
+"title": "CVE-2023-4700",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4700"
+},
+{
+"date": "2024-02-22",
+"kind": "cve",
+"title": "CVE-2024-0410",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0410"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Approvals",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-10-25T20:46:50Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50235909",
+"engagement": 17,
+"headline": "Show HN: AgentTrust – Zero-trust security and human approvals for AI agents",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://github.com/SRN0129/Agenttrust"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:approvals",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:28Z",
+"cves": 41,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-approvals",
+"sources": [
+{
+"payload_hash": "8afa3d1963eb5182f7341eb864363cb731b161961eaaa8e35f44eb0dd9d9a24f",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_02ce37a8cd1ccb20_a7dc65f0",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_02ce37a8cd1ccb20_a7dc65f0",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:5e00579120cd6de37b41270877a700446dcbce03fe38dc1f7c047128c6b3ca0c",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Approvals's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_02ce37a8cd1ccb20_a7dc65f0/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/approvals.md",
+"vendor": "rakazo.com"
+}

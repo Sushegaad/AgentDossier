@@ -25,7 +25,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 24.29,
+"adoption": 24.31,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -48,7 +48,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.29,
+"adoption": 24.31,
 "docs": 7.0,
 "domain_fit": 91.7,
 "ecosystem": 6.6,
@@ -73,7 +73,7 @@
 "external_ids": {
 "github": "NanmiCoder/cc-haha"
 },
-"first_seen": "2026-11-23T17:20:29Z",
+"first_seen": "2026-11-30T18:21:03Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -95,42 +95,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:20:29Z",
+"last_seen": "2026-11-30T18:21:03Z",
 "license": "Other",
 "name": "cc-haha",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-20T10:57:32Z",
-"headline": "cc-haha: Claude Code Haha v0.7.9",
+"date": "2026-11-29T10:39:56Z",
+"headline": "cc-haha: Claude Code Haha v0.9.2",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Claude Code Haha v0.7.9\n\n本次把 Agent Teams 变成真正可控的团队：可以暂停和恢复整个团队与主任务，暂停时还能改成员模型；新增 Claude 官方订阅额度、应用图标角标、会话 Markdown 导出、深灰主题和可拖拽的工作区预览。图片请求会自动压缩，大截图不再因为体积失败；同时修复了供应商设置互相覆盖、后台任务通知混进会话、分支与 worktree 不同步、MCP 走代理失败、H5 控制面鉴权被路径变体绕过等一批问题。手机 App 升级到",
+"summary": "# Claude Code Haha v0.9.2\n\n本版本为 **Antigravity CLI (ACP) 体验优化与关键修复小版本**：在模型设置页新增 Antigravity CLI 版本自动探测、一键更新与应用内 Google 登录/登出能力；同时修复 Windows 下 Antigravity 探测临时目录 `EBUSY` 导致界面误报不可用、上下文窗口与原生 transcript 用量统计不准、`file://` 与 Markdown 图片渲染，以及官方模型选择",
 "tag": "product_update",
-"url": "https://github.com/NanmiCoder/cc-haha/releases/tag/v0.7.9"
+"url": "https://github.com/NanmiCoder/cc-haha/releases/tag/v0.9.2"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-10T07:18:24Z",
-"headline": "cc-haha: Claude Code Haha v0.7.8",
+"date": "2026-11-28T16:18:54Z",
+"headline": "cc-haha: Claude Code Haha v0.9.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Claude Code Haha v0.7.8\n\n本次让手机**外出时也能稳定连上电脑**：连接期间电脑不再闲置休眠，服务重启沿用原隧道地址，地址变了手机也能自动找回；新增 P2P 直连，打包版也能用，手机回前台原地续会话只补收增量。桌面端可以在回合运行中切换执行权限，长思考不再卡顿、Markdown 不闪烂，并修复了跨会话消息串台、超大消息静默丢失、编辑供应商悄悄改动路由等一批问题。新增 Claude Fable 5.2，微信支持媒体投递与断线恢复。手机 App 升级到",
+"summary": "# Claude Code Haha v0.9.1\n\n本版本聚焦 **Antigravity CLI (ACP) 深度补齐、桌面端协作与稳定性加固**：在 Antigravity 引擎下新增 `/btw` 侧边对话、带上下文的会话 Fork、每轮文件变更追踪与只读 Diff 预览（兼容 Git 与非 Git 工作区），并对齐 CLI v1.5.18 协议能力与异步子 Agent 唤醒；同时支持多工作区协作的可配置 `worktreeMode` 与已有 worktree 复用、",
 "tag": "product_update",
-"url": "https://github.com/NanmiCoder/cc-haha/releases/tag/v0.7.8"
+"url": "https://github.com/NanmiCoder/cc-haha/releases/tag/v0.9.1"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:36Z",
+"checked_at": "2026-11-30T18:28:07Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:35Z",
+"checked_at": "2026-11-30T18:28:06Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -138,7 +138,7 @@
 "evidence_url": "https://cchaha.ai",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:27:37Z",
+"checked_at": "2026-11-30T18:28:08Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -151,19 +151,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-31T17:30:14Z",
-"github_forks": 8614,
+"github_forks": 8618,
 "github_language": "TypeScript",
-"github_open_issues": 203,
-"github_pushed_at": "2026-11-23T09:36:01Z",
-"github_stars": 15534,
+"github_open_issues": 226,
+"github_pushed_at": "2026-11-30T07:37:56Z",
+"github_stars": 15655,
 "github_topic": "ai-agent",
 "homepage": "https://cchaha.ai"
 },
 "slug": "nanmicoder-cc-haha",
 "sources": [
 {
-"payload_hash": "d2540c9fd2d6b31f740615e2181ff3750ded97451bebd25d68c491c6b0d6cdf6",
-"retrieved_at": "2026-11-23T17:20:29Z",
+"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
+"retrieved_at": "2026-11-30T18:21:03Z",
 "system": "github",
 "url": "https://github.com/NanmiCoder/cc-haha"
 }

@@ -1,0 +1,150 @@
+{
+"canonical_url": "rakazo.com/docs.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Rakazo gives you persistent AI bots. Each one has its own conversations, memory, routines, and computer, and keeps working on the web, desktop, and mobile apps.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:getting-started"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_ac6e25ead7df9c05",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 3,
+"incidents": 0,
+"links": [
+{
+"date": "2021-08-26",
+"kind": "cve",
+"title": "CVE-2021-32076",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32076"
+},
+{
+"date": "2026-04-08",
+"kind": "cve",
+"title": "CVE-2026-34723",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34723"
+},
+{
+"date": "2026-09-14",
+"kind": "cve",
+"title": "CVE-2026-59178",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59178"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Getting started",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:getting-started",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:06Z",
+"cves": 3,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-getting-started",
+"sources": [
+{
+"payload_hash": "abdb58d2791fe3c8b2d795e62bbfa0d01bdfd61f090d9843ce2e785cd99df265",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_ac6e25ead7df9c05_252a55fb",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_ac6e25ead7df9c05_252a55fb",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:38808317d40d0d53f8aaeeebe7fae67c1f9224de616411b9fb5b7eafc59a44cb",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Getting started's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_ac6e25ead7df9c05_252a55fb/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs.md",
+"vendor": "rakazo.com"
+}

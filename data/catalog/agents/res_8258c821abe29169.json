@@ -1,0 +1,192 @@
+{
+"canonical_url": "rakazo.com/docs/mobile-app.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Chat with your bots, answer their questions, watch their computers and take calls from your phone.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:mobile-app"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_8258c821abe29169",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 348,
+"incidents": 0,
+"links": [
+{
+"date": "2005-11-02",
+"kind": "cve",
+"title": "CVE-2005-3455",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2005-3455"
+},
+{
+"date": "2008-07-15",
+"kind": "cve",
+"title": "CVE-2008-2596",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2008-2596"
+},
+{
+"date": "2009-09-14",
+"kind": "cve",
+"title": "CVE-2008-7238",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2008-7238"
+},
+{
+"date": "2010-07-30",
+"kind": "cve",
+"title": "CVE-2010-2913",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2010-2913"
+},
+{
+"date": "2010-11-09",
+"kind": "cve",
+"title": "CVE-2010-4214",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2010-4214"
+},
+{
+"date": "2011-12-14",
+"kind": "cve",
+"title": "CVE-2011-2742",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2011-2742"
+},
+{
+"date": "2012-07-25",
+"kind": "cve",
+"title": "CVE-2012-2646",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2012-2646"
+},
+{
+"date": "2012-08-08",
+"kind": "cve",
+"title": "CVE-2012-2649",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2012-2649"
+},
+{
+"date": "2012-08-08",
+"kind": "cve",
+"title": "CVE-2012-4004",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2012-4004"
+},
+{
+"date": "2012-12-26",
+"kind": "cve",
+"title": "CVE-2012-5180",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2012-5180"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Mobile app",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:mobile-app",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:43Z",
+"cves": 348,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-mobile-app",
+"sources": [
+{
+"payload_hash": "cbba622a999f66decb932fa86a6234368d97897a35b981cb00c876a924f58156",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_8258c821abe29169_5c020d67",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_8258c821abe29169_5c020d67",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:cc34872c8c0bce033cde665f04f63f5e73d36fb759d5ba163fb59c55d44878ff",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Mobile app's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_8258c821abe29169_5c020d67/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/mobile-app.md",
+"vendor": "rakazo.com"
+}

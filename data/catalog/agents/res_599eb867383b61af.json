@@ -1,0 +1,223 @@
+{
+"canonical_url": "rakazo.com/docs/self-host-backups.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"data": [
+"data",
+"database"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Back up the database and application data, keep encrypted copies off the server, and recover to a snapshot or a moment in time.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"data": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 0.55,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 32.0,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:self-host-backups"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_599eb867383b61af",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 49,
+"incidents": 0,
+"links": [
+{
+"date": "1999-12-31",
+"kind": "cve",
+"title": "CVE-1999-1294",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1294"
+},
+{
+"date": "2002-05-16",
+"kind": "cve",
+"title": "CVE-2002-0210",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2002-0210"
+},
+{
+"date": "2003-08-18",
+"kind": "cve",
+"title": "CVE-2003-0583",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2003-0583"
+},
+{
+"date": "2003-08-18",
+"kind": "cve",
+"title": "CVE-2003-0584",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2003-0584"
+},
+{
+"date": "2011-02-23",
+"kind": "cve",
+"title": "CVE-2011-0532",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2011-0532"
+},
+{
+"date": "2014-01-23",
+"kind": "cve",
+"title": "CVE-2013-5371",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-5371"
+},
+{
+"date": "2014-05-26",
+"kind": "cve",
+"title": "CVE-2013-6713",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6713"
+},
+{
+"date": "2014-05-26",
+"kind": "cve",
+"title": "CVE-2013-6714",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6714"
+},
+{
+"date": "2014-08-26",
+"kind": "cve",
+"title": "CVE-2013-6335",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6335"
+},
+{
+"date": "2015-02-01",
+"kind": "cve",
+"title": "CVE-2014-4632",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2014-4632"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Backup and restore",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:self-host-backups",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:54Z",
+"cves": 49,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-backup-and-restore",
+"sources": [
+{
+"payload_hash": "e0ce7470ec6bed8af452ac944b1875586ebdc3a3f3b80b6406e74c78dd0446b2",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_599eb867383b61af_cfe77538",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_599eb867383b61af_cfe77538",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:ac759b710cef41d8197cf24ba59d3f5bc923e3b6673a80dcf92387ab852ea01d",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Backup and restore's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_599eb867383b61af_cfe77538/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/self-host-backups.md",
+"vendor": "rakazo.com"
+}

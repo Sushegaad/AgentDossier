@@ -14,16 +14,16 @@
 "fedramp_status": "FedRAMP Authorized",
 "impact_level": "20x Moderate"
 },
-"display": "FedRAMP 20x Moderate: FedRAMP Authorized (FedRAMP Marketplace, 2026-11-23)",
+"display": "FedRAMP 20x Moderate: FedRAMP Authorized (FedRAMP Marketplace, 2026-11-30)",
 "evidence_url": "https://marketplace.fedramp.gov/products/FR2533155773",
 "framework": "fedramp",
 "issued": "2026-01-09",
 "issuer": "Program / 3PAO Schellman Compliance, LLC",
 "match_confidence": 1.0,
-"next_check": "2026-11-30",
+"next_check": "2026-12-07",
 "payload_hash": "1a6ddb44e526a42b57a26d5b8c719ca6a836347034e9fccd25550c59d0f34976",
 "period_end": null,
-"retrieved_at": "2026-11-23T17:29:45Z",
+"retrieved_at": "2026-11-30T18:30:23Z",
 "review_reason": "vendor authorization for ChatGPT Enterprise and API Platform; entity 1.00",
 "reviewer": null,
 "scope": "entity",
@@ -330,7 +330,7 @@
 "external_ids": {
 "github": "openai/openai-agents-python"
 },
-"first_seen": "2026-11-23T17:16:54Z",
+"first_seen": "2026-11-30T18:16:07Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -352,31 +352,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:16:54Z",
+"last_seen": "2026-11-30T18:16:07Z",
 "license": "MIT",
 "name": "OpenAI Agents SDK (Python)",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-20T20:51:28Z",
-"headline": "openai-agents-python: Agents SDK v1.0.0-alpha.1",
+"date": "2026-11-24T03:15:47Z",
+"headline": "openai-agents-python release v0.26.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Agents SDK v1.0.0-alpha.1\n\nThis first preview from `feat/simple-codex` adds Codex as an opt-in model provider for the Python Agents SDK. The prebuilt `openai-agents` wheels (version `1.0.0a1`) are available exclusively through GitHub Rele",
+"summary": "## [0.26.0](https://github.com/openai/openai-agents-python/compare/v0.25.0...v0.26.0) (2026-11-24)\n\n\n### Features\n\n* Upgrade the GPT-Live demo to 1.1 ([6c4e4a2](https://github.com/openai/openai-agents-python/commit/6c4e4a29cd08eef454db6980d",
 "tag": "product_update",
-"url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1"
+"url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-18T00:22:25Z",
-"headline": "openai-agents-python release v0.25.0",
+"date": "2026-11-23T20:11:07Z",
+"headline": "openai-agents-python: Agents SDK v1.0.0-alpha.2",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## [0.25.0](https://github.com/openai/openai-agents-python/compare/v0.24.0...v0.25.0) (2026-11-17)\r\n\r\n## Key Changes\r\n\r\nVersion 0.25.0 removes the beta Runloop sandbox provider and changes how Pydantic run contexts are checkpointed. Runloop",
+"summary": "# Agents SDK v1.0.0-alpha.2\n\n## Highlights\n\n- Resume conversations and pending approvals across workers with Responses or Codex.\n- Recover supported native Codex command and edit approvals.\n- Configure tool execution hooks and filter availa",
 "tag": "product_update",
-"url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0"
+"url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2"
 }
 ],
 "news_checked": true,
@@ -399,7 +399,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:35:31Z",
+"checked_at": "2026-11-30T18:36:51Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -420,11 +420,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-03-11T03:42:36Z",
-"github_forks": 5099,
+"github_forks": 5142,
 "github_language": "Python",
-"github_open_issues": 77,
-"github_pushed_at": "2026-11-23T17:24:07Z",
-"github_stars": 30841,
+"github_open_issues": 72,
+"github_pushed_at": "2026-11-30T18:11:55Z",
+"github_stars": 30950,
 "observed_popularity": "29.7k",
 "seed_enrich": {
 "changed": [
@@ -438,7 +438,7 @@
 "sources": [
 {
 "payload_hash": "98d58520362833ba8adb1cf10160e5256dd7c0510b9d5c0ac4bfb0418872ca53",
-"retrieved_at": "2026-11-23T17:16:54Z",
+"retrieved_at": "2026-11-30T18:16:07Z",
 "system": "seed_xlsx",
 "url": "https://github.com/openai/openai-agents-python"
 }

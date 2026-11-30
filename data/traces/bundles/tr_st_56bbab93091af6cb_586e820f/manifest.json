@@ -1,0 +1,22 @@
+{
+ "agent": "res_56bbab93091af6cb",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_56bbab93091af6cb_586e820f",
+ "kind": "self_test",
+ "name": "paradev-feedback",
+ "protocols": {
+  "ard": {
+   "identifier": "urn:air:paradev.com:skill:paradev-feedback",
+   "manifest_url": "https://paradev.com/.well-known/ai-catalog.json",
+   "media_type": "application/ai-skill+md",
+   "parser_version": "ard-0.91",
+   "status": "verified",
+   "trust_manifest": "present-binding-ok",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "paradev-com-paradev-feedback"
+}

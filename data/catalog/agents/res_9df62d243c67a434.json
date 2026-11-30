@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 23.17,
+"adoption": 23.31,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -32,7 +32,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 68.1,
+"score": 68.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "miqdadbadjuber/anti-slop"
 },
-"first_seen": "2026-11-23T17:17:57Z",
+"first_seen": "2026-11-30T18:17:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,47 +65,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:57Z",
+"last_seen": "2026-11-30T18:17:36Z",
 "license": "MIT",
 "name": "anti-slop",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-20T11:49:37Z",
-"headline": "anti-slop: v3.2.32: Qwen Code joins the installer",
+"date": "2026-11-29T20:22:22Z",
+"headline": "anti-slop: v4.0.1: antislop-pixel Security Fixes",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "**Qwen Code joins the installer as the seventeenth agent.** It keeps a project folder of its own, reads the shared `.agents/skills` folder at user level, and takes its session pointer in `QWEN.md`. No plugin door ships for it, so the instal",
+"summary": "v4.0.1 is a security patch for `antislop-pixel`. It removes the PowerShell execution-policy override used for Windows OCR, takes stylesheet fetching out of freeze, and narrows what state capture can do. Reference Website builds and `design.",
 "tag": "product_update",
-"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v3.2.32"
+"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.0.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-18T13:03:23Z",
-"headline": "anti-slop: v3.2.31: Qoder joins the installer and the plugin doors",
+"date": "2026-11-29T11:34:05Z",
+"headline": "anti-slop: v4.0.0: New antislop-pixel Skill",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "**Qoder joins the installer and becomes the tenth plugin door.** The installer writes Qoder's own skill folder and the `AGENTS.md` pointer it already reads, and `.qoder-plugin/plugin.json` loads the same six skills through **Settings > Plug",
+"summary": "<img width=\"1911\" height=\"706\" alt=\"antislop-pixel-banner\" src=\"https://github.com/user-attachments/assets/917db192-0ae8-44de-82c5-c224fa585f61\" />\r\n\r\n**antislop-pixel is the seventh antislop skill.** It takes a reference, either screenshot",
 "tag": "product_update",
-"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v3.2.31"
+"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.0.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:04Z",
+"checked_at": "2026-11-30T18:27:42Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:04Z",
+"checked_at": "2026-11-30T18:27:41Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:27:05Z",
+"checked_at": "2026-11-30T18:27:42Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -115,7 +115,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:43:17Z",
+"checked_at": "2026-11-30T18:45:44Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -123,19 +123,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-08-07T10:29:56Z",
-"github_forks": 684,
-"github_language": "JavaScript",
-"github_open_issues": 3,
-"github_pushed_at": "2026-11-21T01:16:39Z",
-"github_stars": 9936,
+"github_forks": 709,
+"github_language": "Python",
+"github_open_issues": 1,
+"github_pushed_at": "2026-11-29T20:20:33Z",
+"github_stars": 10504,
 "github_topic": "ai-agents",
 "homepage": "https://antislop.ai.id"
 },
 "slug": "miqdadbadjuber-anti-slop",
 "sources": [
 {
-"payload_hash": "bae6e998b85a33287b7ab41e1646f304bbde3c74c3f21bc0fd80b49fb5d1ec98",
-"retrieved_at": "2026-11-23T17:17:57Z",
+"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
+"retrieved_at": "2026-11-30T18:17:36Z",
 "system": "github",
 "url": "https://github.com/miqdadbadjuber/anti-slop"
 }

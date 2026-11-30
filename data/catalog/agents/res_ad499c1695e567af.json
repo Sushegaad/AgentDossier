@@ -1,0 +1,192 @@
+{
+"canonical_url": "rakazo.com/docs/routines.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "A routine is a prompt a bot runs on its own: on a schedule, when something changes, or when another service calls it.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:routines"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_ad499c1695e567af",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 260,
+"incidents": 0,
+"links": [
+{
+"date": "1998-07-06",
+"kind": "cve",
+"title": "CVE-1999-1574",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-1999-1574"
+},
+{
+"date": "2000-09-16",
+"kind": "cve",
+"title": "CVE-1999-0761",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-1999-0761"
+},
+{
+"date": "2001-08-17",
+"kind": "cve",
+"title": "CVE-2001-1145",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2001-1145"
+},
+{
+"date": "2001-12-06",
+"kind": "cve",
+"title": "CVE-2001-0825",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2001-0825"
+},
+{
+"date": "2002-07-26",
+"kind": "cve",
+"title": "CVE-2002-0702",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2002-0702"
+},
+{
+"date": "2002-08-12",
+"kind": "cve",
+"title": "CVE-2002-0429",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2002-0429"
+},
+{
+"date": "2002-12-23",
+"kind": "cve",
+"title": "CVE-2002-1350",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2002-1350"
+},
+{
+"date": "2002-12-23",
+"kind": "cve",
+"title": "CVE-2002-1376",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2002-1376"
+},
+{
+"date": "2002-12-31",
+"kind": "cve",
+"title": "CVE-2002-1622",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2002-1622"
+},
+{
+"date": "2003-01-17",
+"kind": "cve",
+"title": "CVE-2003-0026",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2003-0026"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Routines",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:routines",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:23Z",
+"cves": 260,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-routines",
+"sources": [
+{
+"payload_hash": "2dc7c7f418db741976de650a3d7e775575c40718fe88f8049ccb6428e42554ec",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_ad499c1695e567af_cfb825a2",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_ad499c1695e567af_cfb825a2",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:353834715abc7d5c21a280826b797e834588c4eb52f314db533a6e7d12fbf900",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Routines's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_ad499c1695e567af_cfb825a2/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/routines.md",
+"vendor": "rakazo.com"
+}

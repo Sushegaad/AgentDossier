@@ -26,7 +26,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.6,
+"adoption": 23.61,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -49,7 +49,7 @@
 },
 "data": {
 "components": {
-"adoption": 23.6,
+"adoption": 23.61,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -72,7 +72,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.6,
+"adoption": 23.61,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -97,7 +97,7 @@
 "external_ids": {
 "github": "EKKOLearnAI/ekko-studio"
 },
-"first_seen": "2026-11-23T17:20:29Z",
+"first_seen": "2026-11-30T18:21:03Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -126,47 +126,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:20:29Z",
+"last_seen": "2026-11-30T18:21:03Z",
 "license": "Other",
 "name": "ekko-studio",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-21T11:03:14Z",
-"headline": "ekko-studio: Ekko Studio v0.8.30",
+"date": "2026-11-30T05:56:59Z",
+"headline": "ekko-studio release v1.1.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Studio 0.8.30\n\n本版基于 `66c13ec3b73830890314916871bfe9255a34bcd7`，上一正式版为 `v0.8.29`。\n\n- 插件可为 Hermes 和 Ekko 的普通单聊生成上下文压缩摘要，覆盖自动压缩和手动压缩。插件未提供有效摘要时，Studio 会使用内置摘要器。 (#3891)\n- 群聊在后台生成滚动摘要时，如果没有当前请求账号，会使用仍有权限的房主账号选择 Provider，避免串用其他账号的模型配置。 (#3885)",
+"summary": "仅用于存放 Ekko Studio Android 安装包 `EkkoStudio.apk`（版本 1.1.1，版本代码 178）。此标签仅用作 GitHub Release 的技术性锚点。",
 "tag": "product_update",
-"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.30"
+"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v1.1.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-20T00:52:37Z",
-"headline": "ekko-studio: Ekko Studio v0.8.29",
+"date": "2026-11-26T04:12:38Z",
+"headline": "ekko-studio: Ekko Studio v0.8.32",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Studio 0.8.29\n\n本版基于 `3fac62347eeb7157f54a0f69977aa5324b94d0a3`，上一正式版为 `v0.8.28`。\n\n- 聊天中的审批和澄清提交后会收到确认。Studio 右上角可处理账号关联的各个 Profile 的聊天审批、澄清及工作流审批，并在重新连接后刷新待处理请求。 (#3886)\n- 插件中心新增第三方插件风险提示。启用时会提示确认，安装、更新或切换来源时会显示可用的作者和仓库信息，并提示已启用的插件可能立即运行新",
+"summary": "# Studio 0.8.32\n\n本版基于 `d7112d69c70043367755c8e7561ecf0937cee72c`，上一正式版为 `v0.8.31`。\n\n- 修复模型网关转换请求协议时丢失提示缓存配置的问题，覆盖 Claude、Qwen OAuth 和官方 OpenAI Chat。OpenCode Go 和 Zen 的连续请求可复用同一会话标识。 (#3913)\n- 修复 Moonshot 的缓存命中数可能被记为零的问题。流式、非流式响应和 Ekko 用量统计会",
 "tag": "product_update",
-"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.29"
+"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.32"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:28:09Z",
+"checked_at": "2026-11-30T18:28:38Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:28:07Z",
+"checked_at": "2026-11-30T18:28:36Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:28:10Z",
+"checked_at": "2026-11-30T18:28:38Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -176,7 +176,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:54Z",
+"checked_at": "2026-11-30T18:45:24Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -184,19 +184,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-11T07:38:18Z",
-"github_forks": 1477,
+"github_forks": 1476,
 "github_language": "TypeScript",
-"github_open_issues": 605,
-"github_pushed_at": "2026-11-23T12:43:51Z",
-"github_stars": 11814,
+"github_open_issues": 617,
+"github_pushed_at": "2026-11-30T13:15:55Z",
+"github_stars": 11843,
 "github_topic": "ai-agent",
 "homepage": "https://ekkostudio.xyz"
 },
 "slug": "ekkolearnai-ekko-studio",
 "sources": [
 {
-"payload_hash": "d2540c9fd2d6b31f740615e2181ff3750ded97451bebd25d68c491c6b0d6cdf6",
-"retrieved_at": "2026-11-23T17:20:29Z",
+"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
+"retrieved_at": "2026-11-30T18:21:03Z",
 "system": "github",
 "url": "https://github.com/EKKOLearnAI/ekko-studio"
 }

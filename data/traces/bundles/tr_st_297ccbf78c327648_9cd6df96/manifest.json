@@ -1,0 +1,30 @@
+{
+ "agent": "res_297ccbf78c327648",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_297ccbf78c327648_9cd6df96",
+ "kind": "self_test",
+ "name": "MRK Dubai Property",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-11-30T18:29:18Z",
+   "errors": [
+    "entries[0]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:server:dubai-property",
+    "entries[1]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:api:public",
+    "entries[2]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:knowledge:llms",
+    "entries[3]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:data:feeds",
+    "entries[0]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:server:dubai-property",
+    "entries[1]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:api:public",
+    "entries[2]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:knowledge:llms",
+    "entries[3]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:data:feeds"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://mrk.ae/.well-known/ard.json",
+    "https://mrk.ae/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "mrk-ae-mrk-dubai-property"
+}

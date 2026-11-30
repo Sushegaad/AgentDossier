@@ -1,0 +1,136 @@
+{
+"canonical_url": "scan.alpic.ai/.well-known/agent-card.json",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Assess a public website's agentic readiness through the scanner's A2A agent.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:alpic.ai:a2a:agentic-readiness-scanner"
+},
+"first_seen": "2026-11-30T18:28:06Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_34dc1f380d589d74",
+"identity": {
+"evidence": [
+"publisher_domain_matches_vendor"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:28:06Z",
+"license": null,
+"name": "agentic-readiness-scanner",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"card_url": "https://scan.alpic.ai/.well-known/agent-card.json",
+"status": "claimed",
+"via": "ard-entry"
+},
+"ard": {
+"errors": [
+"missing required term 'displayName'"
+],
+"identifier": "urn:air:alpic.ai:a2a:agentic-readiness-scanner",
+"manifest_url": "https://alpic.ai/.well-known/ai-catalog.json",
+"media_type": "application/a2a-agent-card+json",
+"parser_version": "ard-0.91",
+"status": "invalid",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "alpic.ai",
+"representative_queries": [],
+"resource_type": "a2a_agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T18:58:22Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "alpic-ai-agentic-readiness-scanner",
+"sources": [
+{
+"payload_hash": "05f913fdb27cca97094b44221626dcb9cd6476b72f71c0964834f189437e158f",
+"retrieved_at": "2026-11-30T18:28:06Z",
+"system": "ard",
+"url": "https://alpic.ai/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_34dc1f380d589d74_58b7b67e",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_34dc1f380d589d74_58b7b67e",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD invalid (1 validation error)",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:b2cb8c0041c7bb0398066d339bf471c3236886218196a152d32194b75784b434",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of agentic-readiness-scanner's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_34dc1f380d589d74_58b7b67e/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 1,
+"protocols": 3,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://scan.alpic.ai/.well-known/agent-card.json",
+"vendor": "alpic.ai"
+}

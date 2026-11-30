@@ -1,0 +1,240 @@
+{
+"canonical_url": "rakazo.com/integration-platforms/mcp.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"technology": [
+"api",
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "What the Model Context Protocol is, what an MCP server does, how MCP differs from an API, whether MCP servers are free, and how to connect remote and local MCP servers to AI agents in Rakazo.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 7.6,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 33.5,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:integration-platform:mcp"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_8a3ab06d93017edc",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 61,
+"incidents": 0,
+"links": [
+{
+"date": "2025-05-12",
+"kind": "cve",
+"title": "CVE-2025-47274",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47274"
+},
+{
+"date": "2025-06-13",
+"kind": "cve",
+"title": "CVE-2025-49596",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-49596"
+},
+{
+"date": "2025-07-09",
+"kind": "cve",
+"title": "CVE-2025-6514",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-6514"
+},
+{
+"date": "2025-08-02",
+"kind": "cve",
+"title": "CVE-2025-54136",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54136"
+},
+{
+"date": "2025-08-13",
+"kind": "cve",
+"title": "CVE-2025-54382",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54382"
+},
+{
+"date": "2025-08-14",
+"kind": "cve",
+"title": "CVE-2025-8943",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8943"
+},
+{
+"date": "2025-09-04",
+"kind": "cve",
+"title": "CVE-2025-58357",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-58357"
+},
+{
+"date": "2025-09-08",
+"kind": "cve",
+"title": "CVE-2025-58444",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-58444"
+},
+{
+"date": "2025-09-10",
+"kind": "cve",
+"title": "CVE-2025-56406",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-56406"
+},
+{
+"date": "2025-12-02",
+"kind": "cve",
+"title": "CVE-2025-66414",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66414"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "MCP servers",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-26T09:44:23Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50653477",
+"engagement": 766,
+"headline": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:integration-platform:mcp",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"evidence_url": "https://rakazo.com/integration-platforms/mcp.md",
+"note": "named in the resource's own description",
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:02:39Z",
+"cves": 61,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-mcp-servers",
+"sources": [
+{
+"payload_hash": "9712644cc9aefa7d2d354004d2baf4b11c0f406386c3a2f5dab6d0aed2b9df35",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_8a3ab06d93017edc_a8785575",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_8a3ab06d93017edc_a8785575",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:96ccc4386ec41ea9fb3aa08eddd11c6acf99f32d0acf80d9b61b1f1b310ae930",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of MCP servers's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_8a3ab06d93017edc_a8785575/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/integration-platforms/mcp.md",
+"vendor": "rakazo.com"
+}

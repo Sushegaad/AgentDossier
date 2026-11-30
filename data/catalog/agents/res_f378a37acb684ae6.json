@@ -1,0 +1,206 @@
+{
+"canonical_url": "rakazo.com/docs/desktop-app.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "The desktop app for Mac, Windows and Linux runs the same Rakazo as the web, and can also run everything on your own computer.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:doc:desktop-app"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_f378a37acb684ae6",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 312,
+"incidents": 0,
+"links": [
+{
+"date": "2007-10-06",
+"kind": "cve",
+"title": "CVE-2007-5239",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2007-5239"
+},
+{
+"date": "2009-08-11",
+"kind": "cve",
+"title": "CVE-2008-6938",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2008-6938"
+},
+{
+"date": "2011-06-30",
+"kind": "cve",
+"title": "CVE-2011-2598",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2011-2598"
+},
+{
+"date": "2012-02-21",
+"kind": "cve",
+"title": "CVE-2012-1214",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2012-1214"
+},
+{
+"date": "2016-04-12",
+"kind": "cve",
+"title": "CVE-2016-1034",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1034"
+},
+{
+"date": "2016-06-16",
+"kind": "cve",
+"title": "CVE-2016-4157",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-4157"
+},
+{
+"date": "2016-06-16",
+"kind": "cve",
+"title": "CVE-2016-4158",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-4158"
+},
+{
+"date": "2016-10-13",
+"kind": "cve",
+"title": "CVE-2016-6935",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6935"
+},
+{
+"date": "2017-02-27",
+"kind": "cve",
+"title": "CVE-2017-6341",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2017-6341"
+},
+{
+"date": "2017-04-12",
+"kind": "cve",
+"title": "CVE-2017-3006",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2017-3006"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Desktop app",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-26T11:50:49Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50654289",
+"engagement": 703,
+"headline": "Nextcloud Office Desktop app",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:doc:desktop-app",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:01:40Z",
+"cves": 312,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-desktop-app",
+"sources": [
+{
+"payload_hash": "defd7701ce89f62aa42be43cbb46572b3c02841641148c0a021d20587e03c525",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_f378a37acb684ae6_4007d439",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_f378a37acb684ae6_4007d439",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:5cf464000f529135017af7e878e77af031be1a14da80521a3895c9556580d732",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Desktop app's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_f378a37acb684ae6_4007d439/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/docs/desktop-app.md",
+"vendor": "rakazo.com"
+}

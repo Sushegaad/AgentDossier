@@ -1,0 +1,25 @@
+{
+ "agent": "res_86aeb3d5a925edd7",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_86aeb3d5a925edd7_120b4d38",
+ "kind": "self_test",
+ "name": "a1lane",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "missing required term 'displayName'"
+   ],
+   "identifier": "urn:air:a1lane.ai:mcp:a1lane",
+   "manifest_url": "https://a1lane.ai/.well-known/ai-catalog.json",
+   "media_type": "application/mcp-server-card+json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "a1lane-ai-a1lane"
+}

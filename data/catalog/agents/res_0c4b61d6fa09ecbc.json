@@ -11,16 +11,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-11-23)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-11-30)",
 "evidence_url": "https://browser-use.com/",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-11-30",
-"payload_hash": "6398de40a4330e95e4d19781d083f5419004573cd14b01a5380d2fb9f740b8e3",
+"next_check": "2026-12-07",
+"payload_hash": "79fec12163c27cfaf0531e5917c069d7e1a3cd1b5fb67351ed04387f3c340567",
 "period_end": null,
-"retrieved_at": "2026-11-23T17:32:36Z",
+"retrieved_at": "2026-11-30T18:33:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -37,16 +37,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "HIPAA: BAA available (vendor-claimed, 2026-11-23)",
+"display": "HIPAA: BAA available (vendor-claimed, 2026-11-30)",
 "evidence_url": "https://browser-use.com/",
 "framework": "hipaa",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-11-30",
-"payload_hash": "6398de40a4330e95e4d19781d083f5419004573cd14b01a5380d2fb9f740b8e3",
+"next_check": "2026-12-07",
+"payload_hash": "79fec12163c27cfaf0531e5917c069d7e1a3cd1b5fb67351ed04387f3c340567",
 "period_end": null,
-"retrieved_at": "2026-11-23T17:32:36Z",
+"retrieved_at": "2026-11-30T18:33:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -63,16 +63,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type I: Vendor-claimed (vendor page, 2026-11-23)",
+"display": "SOC 2 Type I: Vendor-claimed (vendor page, 2026-11-30)",
 "evidence_url": "https://browser-use.com/security",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-11-30",
-"payload_hash": "d52d4e3a0c94817313f182e9606a130cf66184921ddd20e2f5fbef1ef8e34434",
+"next_check": "2026-12-07",
+"payload_hash": "c100328e3c23b3dbc9e296a60e307a6f63d5a02ceab15e78e77242bc1accbfa5",
 "period_end": null,
-"retrieved_at": "2026-11-23T17:32:36Z",
+"retrieved_at": "2026-11-30T18:33:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -89,16 +89,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-11-23)",
+"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-11-30)",
 "evidence_url": "https://browser-use.com/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-11-30",
-"payload_hash": "6398de40a4330e95e4d19781d083f5419004573cd14b01a5380d2fb9f740b8e3",
+"next_check": "2026-12-07",
+"payload_hash": "79fec12163c27cfaf0531e5917c069d7e1a3cd1b5fb67351ed04387f3c340567",
 "period_end": null,
-"retrieved_at": "2026-11-23T17:32:36Z",
+"retrieved_at": "2026-11-30T18:33:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -309,7 +309,7 @@
 "external_ids": {
 "github": "browser-use/browser-use"
 },
-"first_seen": "2026-11-23T17:16:54Z",
+"first_seen": "2026-11-30T18:16:07Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -392,7 +392,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:51Z",
+"last_seen": "2026-11-30T18:17:31Z",
 "license": "MIT",
 "merged_ids": [
 "res_51983adf77e4fc86"
@@ -400,37 +400,37 @@
 "name": "Browser Use",
 "news": [
 {
-"cluster_size": 2,
-"date": "2026-11-22T03:30:41Z",
-"headline": "browser-use 1.0.8",
+"cluster_size": 1,
+"date": "2026-11-30T07:21:54Z",
+"headline": "browser-use 1.0.10",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "`pip install 'browser-use==1.0.8'`\n\n- The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).\n- No API key ov",
+"summary": "`pip install 'browser-use==1.0.10'`\n\n- Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.\n- `browser-harness==0.1.13.1` (was 0.1.13): the same code with the `pillow==13.0.0` pin.\n\nNo source change.",
 "tag": "product_update",
-"url": "https://github.com/browser-use/browser-use/releases/tag/1.0.8"
+"url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-20T20:01:20Z",
-"headline": "browser-use 1.0.7",
+"date": "2026-11-26T22:45:43Z",
+"headline": "browser-use 1.0.9",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "`pip install 'browser-use==1.0.7'`\n\n- **MCP calls no longer time out at 60 s.** A long `browser_exec` now replies within 50 s with the output so far, so Cursor and other clients with a 60 s limit get a result instead of `Request timed out`.",
+"summary": "`pip install 'browser-use==1.0.9'`\n\n- `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a",
 "tag": "product_update",
-"url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7"
+"url": "https://github.com/browser-use/browser-use/releases/tag/1.0.9"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:33Z",
+"checked_at": "2026-11-30T18:28:05Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:32Z",
+"checked_at": "2026-11-30T18:28:04Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -438,7 +438,7 @@
 "evidence_url": "https://github.com/browser-use/browser-use",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:27:34Z",
+"checked_at": "2026-11-30T18:28:05Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -446,11 +446,11 @@
 }
 },
 "publisher_domain": "browser-use.com",
-"resource_type": "framework",
+"resource_type": "agent",
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:36:49Z",
+"checked_at": "2026-11-30T18:38:33Z",
 "cves": 15,
 "source": "nvd",
 "tier": 1
@@ -471,11 +471,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-10-31T16:00:56Z",
-"github_forks": 13620,
+"github_forks": 13699,
 "github_language": "Python",
-"github_open_issues": 587,
-"github_pushed_at": "2026-11-22T03:44:56Z",
-"github_stars": 121845,
+"github_open_issues": 599,
+"github_pushed_at": "2026-11-30T11:26:08Z",
+"github_stars": 122404,
 "github_topic": "ai-agents",
 "homepage": "https://browser-use.com",
 "observed_popularity": "116k",
@@ -491,13 +491,13 @@
 "sources": [
 {
 "payload_hash": "cfc3897a83e7452350e9cd74d90874dd4caaf29f1bd6eee9a0f1386b481ee075",
-"retrieved_at": "2026-11-23T17:16:54Z",
+"retrieved_at": "2026-11-30T18:16:07Z",
 "system": "seed_xlsx",
 "url": "https://github.com/browser-use/browser-use"
 },
 {
-"payload_hash": "155b36dfde8bfea7a22236b39c614c39a9f141f45a6faddf3842e36b74557f39",
-"retrieved_at": "2026-11-23T17:17:51Z",
+"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
+"retrieved_at": "2026-11-30T18:17:31Z",
 "system": "github",
 "url": "https://github.com/browser-use/browser-use"
 }

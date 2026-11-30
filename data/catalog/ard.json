@@ -22,6 +22,11 @@
    "version": "1.0.0"
   },
   {
+   "identifier": "urn:air:a1lane.ai:mcp:a1lane",
+   "type": "application/mcp-server-card+json",
+   "url": "https://a1lane.ai/mcp/v1/server-card"
+  },
+  {
    "identifier": "urn:air:a2uicatalog.ai:renderer:a2ui",
    "displayName": "A2UI Multi-Surface Renderer",
    "type": "application/vnd.a2ui.renderer+json",
@@ -43,8 +48,8 @@
     "create multi-surface UI from a single atom schema"
    ],
    "trustManifest": {
-    "identity": "urn:air:a2uicatalog.ai:renderer:a2ui",
-    "identityType": "dns",
+    "identity": "did:web:a2uicatalog.ai",
+    "identityType": "did",
     "attestations": [
      {
       "type": "publisher-identity",
@@ -11620,7 +11625,7 @@
    "displayName": "Affogato MCP server",
    "type": "application/mcp-server-card+json",
    "url": "https://affogato.ai/.well-known/mcp/server-card.json",
-   "description": "Remote MCP server (OAuth sign-in) for generating images, video and audio with every model Affogato serves, plus one-call studio tools.",
+   "description": "Remote MCP server (OAuth sign-in) for generating images, video and audio through typed generation and studio tools; full-profile clients also get generic model discovery/execution.",
    "representativeQueries": [
     "make a 9:16 product video from this photo",
     "generate a voiceover and lipsync it to my clip",
@@ -11655,7 +11660,7 @@
    "displayName": "affogato-studios",
    "type": "text/markdown",
    "url": "https://raw.githubusercontent.com/affogato-ai/skills/main/plugins/affogato/skills/affogato-studios/SKILL.md",
-   "description": "Use Affogato's studio tools in one call each: lipsync, text-to-speech, talking-head videos, headshots, cast swaps, fashion try-ons and product shots.",
+   "description": "Use Affogato's studio tools in one call each: lipsync, text-to-speech, talking-head videos, headshots, AI Character Swap, fashion try-ons, product photos and three-scene films.",
    "trustManifest": {
     "identity": "https://affogato.ai"
    }
@@ -12158,6 +12163,11 @@
    "url": "https://aibotoffice.ai/mcp/server-card"
   },
   {
+   "identifier": "urn:air:aitmpl.com:mcp:aitmpl",
+   "type": "application/mcp-server-card+json",
+   "url": "https://mcp.aitmpl.com/mcp/server-card"
+  },
+  {
    "identifier": "urn:air:aivikings.ai:server:domain-registrar",
    "displayName": "AIvikings Domain Registrar MCP Server",
    "type": "application/mcp-server-card+json",
@@ -12395,6 +12405,18 @@
    }
   },
   {
+   "identifier": "urn:air:alpic.ai:a2a:agentic-readiness-scanner",
+   "type": "application/a2a-agent-card+json",
+   "description": "Assess a public website's agentic readiness through the scanner's A2A agent.",
+   "version": "1.0.0",
+   "url": "https://scan.alpic.ai/.well-known/agent-card.json",
+   "publisher": {
+    "identifier": "did:web:alpic.ai",
+    "displayName": "Alpic",
+    "identityType": "did"
+   }
+  },
+  {
    "identifier": "urn:air:annsa.ai:server:annsa",
    "displayName": "Annsa",
    "type": "application/mcp-server-card+json",
@@ -12589,142 +12611,6 @@
    "digest": "sha256:36e20e413fdfbe6c3714bd759afde951073d8fcb4cc3810e1aed768293e40e9d"
   },
   {
-   "identifier": "urn:air:arcreport.ai:mcp:ask",
-   "type": "application/mcp-server-card+json",
-   "url": "https://www.arcreport.ai/api/ask/server-card"
-  },
-  {
-   "identifier": "urn:air:arcreport.ai:mcp:scan",
-   "type": "application/mcp-server-card+json",
-   "url": "https://www.arcreport.ai/api/mcp/server-card"
-  },
-  {
-   "identifier": "urn:air:artil.ai:mcp:artil",
-   "displayName": "Artil MCP server",
-   "type": "application/mcp-server-card+json",
-   "description": "Give AI agents their own email inbox, SMS number and workspace accounts to work directly with customers, teammates and other agents over MCP.",
-   "representativeQueries": [
-    "email inbox for my AI agent",
-    "SMS number for my AI agent",
-    "how can my agent reply to customer emails?",
-    "how can my agent message my teammates?",
-    "connect Claude or ChatGPT to my agent's email over MCP"
-   ],
-   "capabilities": [
-    "email",
-    "sms",
-    "telegram",
-    "messaging"
-   ],
-   "data": {
-    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
-    "name": "ai.artil/artil",
-    "title": "Artil",
-    "description": "Email, SMS numbers and workspace accounts for AI agents to work with people and other agents.",
-    "version": "1.0.0",
-    "websiteUrl": "https://docs.artil.ai/mcp-server",
-    "icons": [
-     {
-      "src": "https://artil.ai/logo.png",
-      "mimeType": "image/png",
-      "sizes": [
-       "512x512"
-      ]
-     },
-     {
-      "src": "https://artil.ai/logo.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": [
-       "any"
-      ]
-     }
-    ],
-    "remotes": [
-     {
-      "type": "streamable-http",
-      "url": "https://mcp.artil.ai/mcp"
-     }
-    ]
-   },
-   "trustManifest": {
-    "identity": "https://artil.ai",
-    "identityType": "https"
-   },
-   "tags": [
-    "email",
-    "email inbox",
-    "inbox",
-    "sms",
-    "telegram",
-    "messaging",
-    "workspace"
-   ]
-  },
-  {
-   "identifier": "urn:air:artil.ai:skill:artil",
-   "displayName": "Artil CLI skill",
-   "type": "application/agent-skills+md",
-   "url": "https://artil.ai/.well-known/agent-skills/artil/SKILL.md",
-   "description": "Give AI agents their own email inbox, SMS number and workspace accounts to work directly with customers, teammates and other agents through the Artil CLI.",
-   "representativeQueries": [
-    "email inbox for my AI agent",
-    "SMS number for my AI agent",
-    "let Claude Code or Codex read and send my agent's email from the terminal",
-    "send an email to a restaurant to book a table"
-   ],
-   "capabilities": [
-    "email",
-    "sms",
-    "telegram",
-    "messaging"
-   ],
-   "trustManifest": {
-    "identity": "https://artil.ai",
-    "identityType": "https"
-   },
-   "tags": [
-    "email",
-    "email inbox",
-    "inbox",
-    "sms",
-    "telegram",
-    "messaging",
-    "workspace"
-   ]
-  },
-  {
-   "identifier": "urn:air:artil.ai:api:artil",
-   "displayName": "Artil HTTP API",
-   "type": "application/vnd.oai.openapi+json;version=3.1.0",
-   "url": "https://docs.artil.ai/openapi.json",
-   "description": "Give AI agents their own email inbox, SMS number and workspace accounts to work directly with customers, teammates and other agents through the HTTP API.",
-   "representativeQueries": [
-    "email inbox for my AI agent",
-    "SMS number for my AI agent",
-    "send an email from my AI agent in a script",
-    "how can my agent reply to customer emails?"
-   ],
-   "capabilities": [
-    "email",
-    "sms",
-    "telegram",
-    "messaging"
-   ],
-   "trustManifest": {
-    "identity": "https://artil.ai",
-    "identityType": "https"
-   },
-   "tags": [
-    "email",
-    "email inbox",
-    "inbox",
-    "sms",
-    "telegram",
-    "messaging",
-    "workspace"
-   ]
-  },
-  {
    "identifier": "urn:air:bev-cuvee.org:library",
    "displayName": "agent-bev Library",
    "type": "application/mcp-server+json",
@@ -12809,6 +12695,7 @@
     "add_column",
     "add_object",
     "author_scene",
+    "set_finish_script",
     "get_source",
     "measure",
     "view_scene",
@@ -13395,6 +13282,23 @@
    ]
   },
   {
+   "identifier": "urn:air:infisical.com:doc:compare/infisical-vs-idira",
+   "displayName": "Infisical vs. Idira",
+   "type": "text/markdown",
+   "url": "https://infisical.com/compare/infisical-vs-idira.md",
+   "description": "How Infisical and Idira (formerly CyberArk, now part of Palo Alto Networks) differ across secrets, certificates, and privileged access: what Idira takes to deploy and run on Windows Server, how its licensing tiers work, and how to migrate.",
+   "representativeQueries": [
+    "what is Idira",
+    "is Idira the same as CyberArk",
+    "does Idira require Windows Server",
+    "what is the best alternative to Idira"
+   ],
+   "tags": [
+    "documentation",
+    "comparisons"
+   ]
+  },
+  {
    "identifier": "urn:air:infisical.com:doc:compare/infisical-vs-keyfactor",
    "displayName": "Infisical vs. Keyfactor",
    "type": "text/markdown",
@@ -13453,6 +13357,23 @@
     "is Infisical a good alternative to Sectigo Certificate Manager",
     "does Sectigo Certificate Manager need agents",
     "how much does Sectigo Certificate Manager cost"
+   ],
+   "tags": [
+    "documentation",
+    "comparisons"
+   ]
+  },
+  {
+   "identifier": "urn:air:infisical.com:doc:compare/infisical-vs-sops",
+   "displayName": "Infisical vs. SOPS",
+   "type": "text/markdown",
+   "url": "https://infisical.com/compare/infisical-vs-sops.md",
+   "description": "How Infisical and SOPS differ on machine identities, access, offboarding, rotation, delivery, and audit, how Infisical works with GitOps, and how to move SOPS-encrypted files into Infisical.",
+   "representativeQueries": [
+    "what is a good alternative to SOPS",
+    "how do I remove someone's access to SOPS secrets",
+    "can SOPS rotate secrets",
+    "does SOPS support machine identities"
    ],
    "tags": [
     "documentation",
@@ -13673,12 +13594,13 @@
    "displayName": "Mizan",
    "type": "application/mcp-server-card+json",
    "url": "https://mizan.ac/.well-known/mcp/server-card.json",
-   "description": "Mizan's MCP server: a player's ban record across every list Mizan reads, up to 100 Steam accounts at once, the lists Mizan reads and the registry's size, with no sign-in; the signed-in person's communities with OAuth (https://mizan.ac/auth.md).",
+   "description": "Mizan's MCP server: a player's ban record across every list Mizan reads, up to 100 Steam accounts at once, the lists Mizan reads, the registry's size and passages from mizan.ac's docs, with no sign-in; the signed-in person's communities with OAuth (https://mizan.ac/auth.md).",
    "capabilities": [
     "lookup_player",
     "check_players",
     "list_sources",
     "registry_stats",
+    "search_docs",
     "list_my_communities"
    ],
    "representativeQueries": [
@@ -13686,6 +13608,7 @@
     "check whether STEAM_0:0:11101 has been banned for cheating",
     "check every player on my server for cheating bans",
     "which ban lists does Mizan read for Rust",
+    "how much does the Mizan anti-cheat cost",
     "list the communities I belong to on Mizan"
    ]
   },
@@ -13709,6 +13632,54 @@
    "representativeQueries": [
     "check every player joining my game server against shared ban lists",
     "add my server's bans to a shared ban registry"
+   ]
+  },
+  {
+   "identifier": "urn:ai:mrk.ae:server:dubai-property",
+   "displayName": "MRK Real Estate — Dubai property data",
+   "description": "Search and compare Dubai projects, communities, developers and live listings; purchase-cost, mortgage, rental-yield and Golden Visa calculators; send an enquiry to a RERA-registered broker.",
+   "type": "application/mcp-server-card+json",
+   "url": "https://mrk.ae/.well-known/mcp/server-card.json",
+   "version": "2.0.0",
+   "representativeQueries": [
+    "off-plan projects in Dubai Hills with handover in 2027",
+    "compare two Dubai developments by price and payment plan",
+    "total cost of buying a AED 3 million apartment in Dubai",
+    "which Dubai properties qualify for the Golden Visa",
+    "starting price and payment plan for a named Dubai project",
+    "speak to a Dubai real estate broker about a property"
+   ]
+  },
+  {
+   "identifier": "urn:ai:mrk.ae:api:public",
+   "displayName": "MRK public REST API",
+   "description": "OpenAPI description of the public read endpoints and the natural-language /api/ask search.",
+   "type": "application/vnd.oai.openapi+json",
+   "url": "https://mrk.ae/openapi.json",
+   "version": "2.0.0",
+   "representativeQueries": [
+    "Dubai property data API",
+    "list Dubai real estate projects as JSON"
+   ]
+  },
+  {
+   "identifier": "urn:ai:mrk.ae:knowledge:llms",
+   "displayName": "MRK site index for AI (llms.txt)",
+   "description": "Concise index of sections, endpoints and key facts; llms-full.txt holds every project.",
+   "type": "text/markdown",
+   "url": "https://mrk.ae/llms.txt",
+   "representativeQueries": [
+    "Dubai real estate facts for AI assistants"
+   ]
+  },
+  {
+   "identifier": "urn:ai:mrk.ae:data:feeds",
+   "displayName": "MRK bulk data feeds",
+   "description": "JSON feeds of projects, communities, developers and insights.",
+   "type": "application/json",
+   "url": "https://mrk.ae/data/index.json",
+   "representativeQueries": [
+    "bulk dataset of Dubai off-plan projects"
    ]
   },
   {
@@ -13786,100 +13757,10 @@
    }
   },
   {
-   "identifier": "urn:air:paradev.com:skill:superset-orchestrate",
-   "displayName": "superset-orchestrate",
+   "identifier": "urn:air:paradev.com:skill:paradev-10x",
+   "displayName": "paradev-10x",
    "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-orchestrate/SKILL.md",
-   "description": "Agent skill: orchestrate with the Paradev CLI and MCP server.",
-   "tags": [
-    "skill",
-    "superset"
-   ],
-   "trustManifest": {
-    "identity": "did:web:paradev.com",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:paradev.com:skill:superset-setup",
-   "displayName": "superset-setup",
-   "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-setup/SKILL.md",
-   "description": "Agent skill: setup with the Paradev CLI and MCP server.",
-   "tags": [
-    "skill",
-    "superset"
-   ],
-   "trustManifest": {
-    "identity": "did:web:paradev.com",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:paradev.com:skill:superset-automate",
-   "displayName": "superset-automate",
-   "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-automate/SKILL.md",
-   "description": "Agent skill: automate with the Paradev CLI and MCP server.",
-   "tags": [
-    "skill",
-    "superset"
-   ],
-   "trustManifest": {
-    "identity": "did:web:paradev.com",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:paradev.com:skill:superset-standup",
-   "displayName": "superset-standup",
-   "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-standup/SKILL.md",
-   "description": "Agent skill: standup with the Paradev CLI and MCP server.",
-   "tags": [
-    "skill",
-    "superset"
-   ],
-   "trustManifest": {
-    "identity": "did:web:paradev.com",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:paradev.com:skill:superset-doctor",
-   "displayName": "superset-doctor",
-   "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-doctor/SKILL.md",
-   "description": "Agent skill: doctor with the Paradev CLI and MCP server.",
-   "tags": [
-    "skill",
-    "superset"
-   ],
-   "trustManifest": {
-    "identity": "did:web:paradev.com",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:paradev.com:skill:superset-feedback",
-   "displayName": "superset-feedback",
-   "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-feedback/SKILL.md",
-   "description": "Agent skill: feedback with the Paradev CLI and MCP server.",
-   "tags": [
-    "skill",
-    "superset"
-   ],
-   "trustManifest": {
-    "identity": "did:web:paradev.com",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:paradev.com:skill:superset-10x",
-   "displayName": "superset-10x",
-   "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-10x/SKILL.md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-10x/SKILL.md",
    "description": "Agent skill: 10x with the Paradev CLI and MCP server.",
    "tags": [
     "skill",
@@ -13891,10 +13772,55 @@
    }
   },
   {
-   "identifier": "urn:air:paradev.com:skill:superset-contribute",
-   "displayName": "superset-contribute",
+   "identifier": "urn:air:paradev.com:skill:paradev-automate",
+   "displayName": "paradev-automate",
    "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-contribute/SKILL.md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-automate/SKILL.md",
+   "description": "Agent skill: automate with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-browser",
+   "displayName": "paradev-browser",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-browser/SKILL.md",
+   "description": "Agent skill: browser with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-computer",
+   "displayName": "paradev-computer",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-computer/SKILL.md",
+   "description": "Agent skill: computer with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-contribute",
+   "displayName": "paradev-contribute",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-contribute/SKILL.md",
    "description": "Agent skill: contribute with the Paradev CLI and MCP server.",
    "tags": [
     "skill",
@@ -13906,10 +13832,160 @@
    }
   },
   {
-   "identifier": "urn:air:paradev.com:skill:superset-mcp",
-   "displayName": "superset-mcp",
+   "identifier": "urn:air:paradev.com:skill:paradev-doctor",
+   "displayName": "paradev-doctor",
    "type": "application/ai-skill+md",
-   "url": "https://paradev.com/.well-known/agent-skills/superset-mcp/SKILL.md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-doctor/SKILL.md",
+   "description": "Agent skill: doctor with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-environment",
+   "displayName": "paradev-environment",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-environment/SKILL.md",
+   "description": "Agent skill: environment with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-feedback",
+   "displayName": "paradev-feedback",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-feedback/SKILL.md",
+   "description": "Agent skill: feedback with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-integrations",
+   "displayName": "paradev-integrations",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-integrations/SKILL.md",
+   "description": "Agent skill: integrations with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-orchestrate",
+   "displayName": "paradev-orchestrate",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-orchestrate/SKILL.md",
+   "description": "Agent skill: orchestrate with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-page",
+   "displayName": "paradev-page",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-page/SKILL.md",
+   "description": "Agent skill: page with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-panes",
+   "displayName": "paradev-panes",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-panes/SKILL.md",
+   "description": "Agent skill: panes with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-plugins",
+   "displayName": "paradev-plugins",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-plugins/SKILL.md",
+   "description": "Agent skill: plugins with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-setup",
+   "displayName": "paradev-setup",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-setup/SKILL.md",
+   "description": "Agent skill: setup with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-standup",
+   "displayName": "paradev-standup",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-standup/SKILL.md",
+   "description": "Agent skill: standup with the Paradev CLI and MCP server.",
+   "tags": [
+    "skill",
+    "superset"
+   ],
+   "trustManifest": {
+    "identity": "did:web:paradev.com",
+    "identityType": "did"
+   }
+  },
+  {
+   "identifier": "urn:air:paradev.com:skill:paradev-mcp",
+   "displayName": "paradev-mcp",
+   "type": "application/ai-skill+md",
+   "url": "https://paradev.com/.well-known/agent-skills/paradev-mcp/SKILL.md",
    "description": "Agent skill: mcp with the Paradev CLI and MCP server.",
    "tags": [
     "skill",
@@ -13989,6 +14065,43 @@
   },
   {
    "@context": "https://agenticresourcediscovery.org/context/v1",
+   "identifier": "urn:air:pydantic.dev:server:model-registry-mcp",
+   "displayName": "Pydantic AI Model Registry MCP Server",
+   "type": "application/mcp-server-card+json",
+   "url": "https://pydantic.dev/models/mcp/server-card",
+   "description": "Choose, search and compare the language models you can use with Pydantic AI: providers, token prices, benchmark scores and Pydantic AI model strings. No authentication.",
+   "capabilities": [
+    "ChooseModel",
+    "SearchModels",
+    "CompareModels"
+   ],
+   "representativeQueries": [
+    "which language model should my agent use",
+    "what does a model cost per million tokens",
+    "list open-weight models under two dollars per million tokens",
+    "compare the benchmark scores of two models"
+   ]
+  },
+  {
+   "@context": "https://agenticresourcediscovery.org/context/v1",
+   "identifier": "urn:air:pydantic.dev:api:model-registry",
+   "displayName": "Pydantic AI Model Registry API",
+   "type": "application/openapi+json",
+   "url": "https://pydantic.dev/models/api/openapi.json",
+   "description": "Recommend a model for an agent, search models by name, list and filter them by price, provider, capabilities and benchmark scores, and read one in full. No key.",
+   "capabilities": [
+    "ChooseModel",
+    "SearchModels",
+    "FilterModels"
+   ],
+   "representativeQueries": [
+    "recommend a model for an agent over REST",
+    "search language models by name",
+    "filter models by price, context window or benchmark score"
+   ]
+  },
+  {
+   "@context": "https://agenticresourcediscovery.org/context/v1",
    "identifier": "urn:air:pydantic.dev:catalog:agent-skills",
    "displayName": "Pydantic Agent Skills",
    "type": "application/json",
@@ -14020,6 +14133,675 @@
     "discover the public Pydantic and Logfire APIs",
     "find the OpenAPI schema for my Logfire region"
    ]
+  },
+  {
+   "identifier": "urn:air:rakazo.com:docs:llms",
+   "displayName": "Rakazo agent guide",
+   "type": "text/plain",
+   "url": "https://rakazo.com/llms.txt",
+   "description": "Product overview, agent-assisted setup guidance, and canonical resources."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:docs:overview",
+   "displayName": "Rakazo overview",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/index.md",
+   "description": "Features, model choices, self-hosting, and common questions."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:docs:self-host",
+   "displayName": "Self-hosting guide",
+   "type": "text/html",
+   "url": "https://rakazo.com/self-hosted-ai-agent/",
+   "description": "Requirements, installation, and connecting desktop and mobile clients."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:docs:self-host-markdown",
+   "displayName": "Self-hosting guide as Markdown",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/self-hosted-ai-agent.md",
+   "description": "The setup guide with language-tagged command examples."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:getting-started",
+   "displayName": "Getting started",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs.md",
+   "description": "Rakazo gives you persistent AI bots. Each one has its own conversations, memory, routines, and computer, and keeps working on the web, desktop, and mobile apps."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:troubleshooting",
+   "displayName": "Troubleshooting",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/troubleshooting.md",
+   "description": "When an error offers Troubleshoot, follow that link for the cause and recovery steps. If you do not run the server, share the guide with your server administrator."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:bots-and-chats",
+   "displayName": "Bots and chats",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/bots-and-chats.md",
+   "description": "Each bot is a teammate with one continuous chat, its own instructions and memory, and a computer to work on."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:import-an-agent",
+   "displayName": "Import an agent",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/import-an-agent.md",
+   "description": "Moving from OpenClaw, Hermes Agent, Grok Bot or another assistant such as ChatGPT or Claude? Rakazo can turn it into a new bot, with its instructions, memory and skills, next to the bots you already have."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:integrations",
+   "displayName": "Connect apps",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/integrations.md",
+   "description": "Connect Gmail, Slack, Notion, GitHub and other apps so bots can read and act in them for you."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:routines",
+   "displayName": "Routines",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/routines.md",
+   "description": "A routine is a prompt a bot runs on its own: on a schedule, when something changes, or when another service calls it."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:pages",
+   "displayName": "Pages",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/pages.md",
+   "description": "A bot can build a page for anything that reads better as a page than as a chat message, such as a dashboard, a status board or a report. Ask for one in chat:"
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:computer",
+   "displayName": "The bot's computer",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/computer.md",
+   "description": "Every bot has a real computer with a browser, a terminal, files and a desktop, so it can do work that needs more than a chat."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:memory",
+   "displayName": "Memory",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/memory.md",
+   "description": "Bots remember what matters between conversations, and you can read, download or delete anything they keep."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:skills",
+   "displayName": "Skills",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/skills.md",
+   "description": "A skill is written know-how a bot follows for a specific task, such as how you want expenses filed or how to publish a blog post."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:approvals",
+   "displayName": "Approvals",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/approvals.md",
+   "description": "Decide how much a bot can do without asking you first."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:groups",
+   "displayName": "Groups and teamwork",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/groups.md",
+   "description": "Put several bots in one chat, or let them hand work to each other, when a job needs more than one teammate."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:voice-and-calls",
+   "displayName": "Voice and calls",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/voice-and-calls.md",
+   "description": "Talk to your bots instead of typing, have them read replies aloud, or call them."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:meetings",
+   "displayName": "Meetings",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/meetings.md",
+   "description": "Send a Rakazo bot to Zoom, Google Meet, or a Microsoft Teams work meeting. After the call, you can ask the bot what was discussed and download a speaker-labeled transcript."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:messaging-apps",
+   "displayName": "Chat apps",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/messaging-apps.md",
+   "description": "Message your bots from Microsoft Teams, Slack, Telegram, WhatsApp, iMessage, SMS, or Feishu/Lark. Replies return to the same chat app."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:models",
+   "displayName": "Models",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/models.md",
+   "description": "Choose which AI models your bots think with, using your own subscription, your own API key, or a model you run yourself."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:model-subscriptions",
+   "displayName": "Model subscriptions",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/model-subscriptions.md",
+   "description": "Can you use the AI plan you already pay for? It depends on the plan: some support a Rakazo connection, while others cover only the provider's own apps. Subscription allowances and API billing are often separate."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:spaces",
+   "displayName": "Spaces",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/spaces.md",
+   "description": "A space is a separate workspace with its own bots, chats, memory and computer, such as one for work and one for home."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:bot-secrets",
+   "displayName": "Reusable credentials",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/bot-secrets.md",
+   "description": "Ask a bot to connect an API using a key or password. It calls request_secret with a reference name and an HTTPS service origin. The protected card shows that origin before you save. Web, Electron and mobile use the same backend; the value is cleared from the input when submission starts and is omitted from messages, events and model input."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:account",
+   "displayName": "Account and billing",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/account.md",
+   "description": "Manage your sign-in, preferences, data and plan."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:desktop-app",
+   "displayName": "Desktop app",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/desktop-app.md",
+   "description": "The desktop app for Mac, Windows and Linux runs the same Rakazo as the web, and can also run everything on your own computer."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:mobile-app",
+   "displayName": "Mobile app",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/mobile-app.md",
+   "description": "Chat with your bots, answer their questions, watch their computers and take calls from your phone."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:fleet-management",
+   "displayName": "Bots that manage bots",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/fleet-management.md",
+   "description": "A bot can manage your other active bots: create groups, organize the sidebar, rewrite their instructions, pick their model and schedule them. This works on your active bots in the current space, whoever created them. It is controlled per bot and is on for new bots."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:build-a-plugin",
+   "displayName": "Build a plugin",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/build-a-plugin.md"
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:board",
+   "displayName": "Ticket board",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/board.md"
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:bot-api",
+   "displayName": "API, MCP and CLI",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/bot-api.md",
+   "description": "Hand work to your bots from scripts and other agents. An API key acts as you: it can use the bots you can use, in every Space you belong to, and nothing else in your account."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host",
+   "displayName": "Overview",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host.md",
+   "description": "Run the API, worker, web app, database and bot computers on a machine you control. Other self-hosted AI agents are compared on the self-hosted AI agent page."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-configuration",
+   "displayName": "Configuration",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-configuration.md",
+   "description": "Rakazo reads its settings from environment variables, normally kept in the .env file next to the Compose file."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-secrets",
+   "displayName": "Secrets",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-secrets.md",
+   "description": "Required and optional credentials for published-images and Compose deploys."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-production",
+   "displayName": "Production deployment",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-production.md",
+   "description": "Run Rakazo on a public server with automatic HTTPS, hardened hosts and zero-downtime deploys."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-upgrading",
+   "displayName": "Upgrading",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-upgrading.md",
+   "description": "Move a deployment to a new release, handle one-time migrations, and let the updater sidecar do it for you."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-backups",
+   "displayName": "Backup and restore",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-backups.md",
+   "description": "Back up the database and application data, keep encrypted copies off the server, and recover to a snapshot or a moment in time."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-accounts",
+   "displayName": "Sign-in and accounts",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-accounts.md",
+   "description": "Choose who can create an account and how people sign in: allowlists, email verification, SSO, passkeys and password rules."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-models",
+   "displayName": "Models",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-models.md",
+   "description": "Choose the deployment's default model, connect local or OpenAI-compatible servers, and configure approvals, media generation and voice."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-integrations",
+   "displayName": "Tools and integrations",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-integrations.md",
+   "description": "Configure the services bots reach beyond the model: web search, memory, MCP servers, apps, messaging, cloud coding agents and payments."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-inbound-email",
+   "displayName": "Bot email addresses",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-inbound-email.md",
+   "description": "Give each bot its own address, such as scout@bots.example.com. Every email sent to it is saved to the bot's inbox, which the bot reads when it needs to, for example to pick up the code when it signs up for a service. Your own mail to it starts the bot, and mail can start its routines. Bots can also send email from their address. This is optional and off until you set it up."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-meetings",
+   "displayName": "Meeting bots",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-meetings.md",
+   "description": "A meeting bot can join Zoom, Google Meet, or Microsoft Teams work meetings and bring back a speaker-labeled transcript. Open Meetings in the bot chat and enter the attendee link. Use a meeting where you're allowed to capture audio and create a transcript. Admit the bot from the waiting room when prompted and grant the meeting platform's capture permission."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-sandbox-providers",
+   "displayName": "Computer providers",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-sandbox-providers.md"
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-docker-computers",
+   "displayName": "Docker computers",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-docker-computers.md",
+   "description": "Limit what each local Docker computer can use, keep it off your network, share host folders with it, and optionally give its programs or its browser a GPU."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:computer-runtime",
+   "displayName": "Computer runtime",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/computer-runtime.md",
+   "description": "Rakazo keeps the agent runtime and the computer runtime separate:"
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-storage",
+   "displayName": "Storage and encryption",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-storage.md",
+   "description": "Decide where files and bot homes live, how content is encrypted at rest, and how large uploads may be."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-clients",
+   "displayName": "Apps and clients",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-clients.md",
+   "description": "Connect the mobile and desktop apps to your server and control push, client updates and what the web app may load."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-billing",
+   "displayName": "Billing",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-billing.md",
+   "description": "Charge for hosted use with Stripe: an own-key plan, monthly model credits and top-ups."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-observability",
+   "displayName": "Logs and monitoring",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-observability.md",
+   "description": "Collect logs, errors, traces and product analytics, and alert on security events and host problems."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-audit-log",
+   "displayName": "Audit log",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-audit-log.md",
+   "description": "Rakazo keeps a record of who did what in each organization: which bot or person took an action, what was approved and by whom, and which settings and credentials changed. Recording is always on."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:doc:self-host-restricted-network",
+   "displayName": "Restricted networks",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/docs/self-host-restricted-network.md",
+   "description": "Use a mirror you control or pre-copy files when GitHub or container registries are unreachable. These settings change downloads; model and remote-computer providers still need network access."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:rakazo-cli",
+   "displayName": "Use your Rakazo bots from the terminal",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/rakazo-cli.md",
+   "description": "The Rakazo CLI is on npm. Sign in with an API key, chat with a bot, and hand it a task you can wait on, check, or answer from a terminal or a script."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:claude-duet-vs-grok-bot",
+   "displayName": "Claude Duet vs Grok Bot, and an open source alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/claude-duet-vs-grok-bot.md",
+   "description": "Anthropic released Claude Duet on October 21, 2026. How it compares with xAI's Grok Bot, and with Rakazo, the open source option you run yourself."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:self-host-an-ai-agent",
+   "displayName": "How to self-host an AI agent with Docker",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/self-host-an-ai-agent.md",
+   "description": "Install Rakazo with the published Docker images, create an account, connect a model, and keep the database on your machine. Image pulls vary, and a public server takes longer."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:best-open-source-ai-agents-2026",
+   "displayName": "Best open source AI agents in 2026",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/best-open-source-ai-agents-2026.md",
+   "description": "A look at open source agents you can run yourself in 2026, split into apps and libraries. There is no single best, and this is not a benchmark."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:openclaw-vs-hermes-vs-rakazo",
+   "displayName": "OpenClaw vs Hermes Agent vs Rakazo: which is simplest to run?",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/openclaw-vs-hermes-vs-rakazo.md",
+   "description": "Rakazo, OpenClaw, and Hermes Agent are open source and can run on your hardware. The simplest one is the product shape you actually want: chat, a gateway, or a desktop agent."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:grok-bot-alternative",
+   "displayName": "Is Grok Bot open source? Grok Bot questions, answered",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/grok-bot-alternative.md",
+   "description": "Grok Bot is not open source and runs only on Cursor-hosted computers. Dated, sourced answers on self-hosting, models, WhatsApp and Telegram, privacy, price, limits, and Grok Bot vs Rakazo."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:openclaw-alternative",
+   "displayName": "Open source OpenClaw alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/openclaw-alternative.md",
+   "description": "Rakazo and OpenClaw are both open source, self-hosted AI agents. Rakazo keeps setup and daily use in chat. OpenClaw's docs add a gateway, a config file, and a background service you can install."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:muse-alternative",
+   "displayName": "Open source Meta Muse alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/muse-alternative.md",
+   "description": "Meta's personal AI agent, and what is different when you host Rakazo yourself."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:dots-alternative",
+   "displayName": "Open source OpenAI Dots alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/dots-alternative.md",
+   "description": "OpenAI's always-on agents, in a shorter comparison."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:instinct-alternative",
+   "displayName": "Open source Instinct AI alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/instinct-alternative.md",
+   "description": "A hosted personal assistant you text or call, and what is different when you host Rakazo yourself."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:hermes-alternative",
+   "displayName": "Open source Hermes Agent alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/hermes-alternative.md",
+   "description": "Nous Research's open source agent. Rakazo keeps setup and daily use in chat."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:claude-duet-alternative",
+   "displayName": "Open source Claude Duet alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/claude-duet-alternative.md",
+   "description": "Anthropic's proactive personal agent, and what is different when you host Rakazo yourself."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:comparison:hark-alternative",
+   "displayName": "Open source Hark Pro alternative",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/hark-alternative.md",
+   "description": "A hosted personal agent. After install, Rakazo stays in chat on a stack you run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:data:ai-assistant-price-index",
+   "displayName": "AI assistant price index",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/ai-assistant-price-index.md",
+   "description": "What 14 AI assistants cost in November 2026, what the cheapest plan gets you and which model each runs on, next to 14 chat apps. Updated monthly, with a CSV download."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-executive-assistant",
+   "displayName": "AI executive assistant: a chief of staff bot that preps your week",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-executive-assistant.md",
+   "description": "An AI chief of staff that reads your calendar, open threads and your other bots' reports and writes a briefing that leads with decisions. Real prompt, real output, measured cost per run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-email-agent",
+   "displayName": "AI email agent: triage the inbox and draft every reply",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-email-agent.md",
+   "description": "An AI email agent that sorts new mail into reply needed, FYI and low priority, drafts replies and never sends on its own. Real prompt, real output, measured cost per run on Gmail or Outlook."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-sdr",
+   "displayName": "AI SDR: research accounts and draft outbound you'd actually send",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-sdr.md",
+   "description": "An AI SDR that researches accounts, scores fit, finds a reason to reach out now and drafts short first-touch emails, and drops poor-fit accounts instead of spamming them. Real prompt, output and cost per run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-recruiting-agent",
+   "displayName": "AI recruiting agent: a shortlist with the evidence for every score",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-recruiting-agent.md",
+   "description": "An AI recruiting agent that screens applications against your scorecard, quotes the evidence for every score, ignores protected characteristics and never contacts candidates without approval. Real prompt, output and cost."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-media-buyer",
+   "displayName": "AI media buyer: a weekly ads review that ends in changes you approve",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-media-buyer.md",
+   "description": "An AI media buyer that reviews Google Ads and Meta Ads weekly, finds wasted spend and creative fatigue, and prepares exact changes for your approval. Real prompt, output and measured cost per run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-google-ads-agent",
+   "displayName": "AI agent for Google Ads: the weekly search terms review",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-google-ads-agent.md",
+   "description": "An AI agent for Google Ads that reviews the search terms report weekly, proposes negatives and exact-match keywords, and reads Quality Score components. What the connector can and can't do, with a measured run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-meta-ads-agent",
+   "displayName": "AI agent for Meta Ads: catch creative fatigue before it costs you",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-meta-ads-agent.md",
+   "description": "An AI agent for Facebook and Instagram ads that catches creative fatigue, wasted placements and lopsided Advantage+ budgets, and briefs new creative. What the Meta connector can do, with a measured run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-expense-tracker",
+   "displayName": "AI expense tracker: match every receipt to a card charge",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-expense-tracker.md",
+   "description": "An AI expense tracker that matches emailed receipts to card transactions, explains currency and tip differences, and flags missing receipts, duplicates and personal charges. Real prompt, output and cost."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-account-manager",
+   "displayName": "AI account manager: renewal prep with the replies already drafted",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-account-manager.md",
+   "description": "An AI account manager that reads CRM, usage and support data for upcoming renewals, says which are at risk with the evidence, and drafts honest replies with no promises you haven't approved. Real prompt, output and cost."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-bug-triage",
+   "displayName": "AI bug triage: new issues sorted, sized and routed before standup",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-bug-triage.md",
+   "description": "An AI bug triage bot that reads new GitHub issues with your error tracker's data, links duplicates, sets severity, picks the owner and lists what's missing to reproduce. Real prompt, output and cost per run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-email-agent-gmail",
+   "displayName": "AI email agent for Gmail: triage with labels and drafts",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-email-agent-gmail.md",
+   "description": "How an AI email agent works with Gmail: what Rakazo's Gmail connection can read and change, how triage maps to labels, and what it costs per run. Same worked example as the email agent page."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:use-case:ai-email-agent-outlook",
+   "displayName": "AI email agent for Outlook: triage with categories, folders and rules",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/use-cases/ai-email-agent-outlook.md",
+   "description": "How an AI email agent works with Outlook and Microsoft 365: what Rakazo's Outlook connection can read and change, triage with categories and rules, and what it costs per run."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:boat",
+   "displayName": "Boat",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/boat.md",
+   "description": "Boat rents persistent Ubuntu VMs for AI agents from $20 a month. Its pricing, sizes and limits, what a bot's computer really costs compared with E2B and Daytona, and how Rakazo runs every bot on Boat."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:e2b",
+   "displayName": "E2B",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/e2b.md",
+   "description": "E2B sandbox pricing explained: the free tier, the $150 Pro plan, per-second rates and what an AI agent's desktop really costs a month. Plus E2B vs Daytona, Modal and Vercel, and how Rakazo runs bots on E2B."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:daytona",
+   "displayName": "Daytona",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/daytona.md",
+   "description": "Daytona sandbox pricing explained: per-second rates, the $200 credit, usage tiers and what an AI agent's desktop costs a month. Daytona vs E2B, Modal and Vercel, its closed-source move, and how Rakazo runs bots on Daytona."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:novita",
+   "displayName": "Novita",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/novita.md",
+   "description": "Novita Agent Sandbox pricing, limits and E2B compatibility, and how Rakazo runs AI agents' computers on it. Idle computers pause with their memory, so a bot comes back to the same open browser and programs."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:instabox",
+   "displayName": "InstaBox",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/instabox.md",
+   "description": "InstaBox pricing, plans and limits, and how Rakazo runs AI agents' computers on its Firecracker microVMs. A free plan for one computer, or $20 a month plus usage, and every computer pauses with its memory."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:railway",
+   "displayName": "Railway",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/railway.md",
+   "description": "Deploy Rakazo on Railway from one template: the app, Postgres and your AI agents' sandbox computers in one account. Railway's usage pricing for sandboxes, a worked monthly cost, and the limits per plan."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:wuying",
+   "displayName": "Wuying",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/wuying.md",
+   "description": "Let AI agents work on a Wuying (Elastic Desktop Service) Windows cloud computer on Alibaba Cloud. Wuying pricing by the hour or month, a worked monthly cost, and how Rakazo bots run PowerShell and Windows apps you can watch and take over."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:docker",
+   "displayName": "Docker",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/docker.md",
+   "description": "How Rakazo runs each AI agent's computer as a locked-down Docker container on your own machine: a desktop and browser you can watch, a terminal, and files that survive restarts. Server sizing and monthly cost, security limits and setup."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:kubernetes",
+   "displayName": "Kubernetes",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/kubernetes.md",
+   "description": "How Rakazo runs each AI agent's computer as a locked-down pod on your own Kubernetes cluster, with optional gVisor or Kata isolation. Cluster cost per month, how it relates to the Kubernetes Agent Sandbox project, limits, RBAC and setup."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:sandbox:your-computer",
+   "displayName": "Your computer",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/sandboxes/your-computer.md",
+   "description": "How the Rakazo desktop app lets AI agents run commands and use apps on your own Mac or PC, when they ask first, what they can reach, what it costs compared with a cloud sandbox, and how to turn it off."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:integration-platform:composio",
+   "displayName": "Composio",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/integration-platforms/composio.md",
+   "description": "What Composio is, what it costs per tool call in 2026, what a team of bots really spends, how it compares with Pipedream, Arcade and Zapier MCP, and how Rakazo bots use it."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:integration-platform:pipedream",
+   "displayName": "Pipedream",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/integration-platforms/pipedream.md",
+   "description": "What Pipedream Connect and Pipedream MCP are, what Connect costs per user and credit in 2026, what a team of bots spends, how it compares with Composio, and how Rakazo bots use it."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:integration-platform:mcp",
+   "displayName": "MCP servers",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/integration-platforms/mcp.md",
+   "description": "What the Model Context Protocol is, what an MCP server does, how MCP differs from an API, whether MCP servers are free, and how to connect remote and local MCP servers to AI agents in Rakazo."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:integration-platform:api-connectors",
+   "displayName": "API connectors",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/integration-platforms/api-connectors.md",
+   "description": "How Rakazo turns an OpenAPI description or a GraphQL endpoint into tools for AI agents, what calling a third-party API really costs, how it compares with MCP and Composio, and how integrations.sh helps find an app's API."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:voice-provider:elevenlabs",
+   "displayName": "ElevenLabs",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/voice-providers/elevenlabs.md",
+   "description": "ElevenLabs pricing explained: plans, API rates per character and per hour, Scribe transcription, and what a talking AI agent costs a month. Compared with OpenAI, Cartesia, Fish Audio, Deepgram and self-hosted voice, with setup in Rakazo."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:voice-provider:openai",
+   "displayName": "OpenAI",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/voice-providers/openai.md",
+   "description": "OpenAI text to speech and transcription pricing in 2026: gpt-4o-mini-tts, tts-1, Whisper and gpt-4o-mini-transcribe per hour, the January 2027 shutdown and its replacement, and how it compares with ElevenLabs and others. Setup in Rakazo."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:voice-provider:cartesia",
+   "displayName": "Cartesia",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/voice-providers/cartesia.md",
+   "description": "Cartesia Sonic pricing explained: plans, credits, cost per hour of speech and Ink transcription, and how Cartesia compares with ElevenLabs on latency, price and cloning. How Rakazo uses Cartesia for calls, limits and setup."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:voice-provider:fish-audio",
+   "displayName": "Fish Audio",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/voice-providers/fish-audio.md",
+   "description": "Fish Audio pricing explained: app plans, API rates per million bytes, transcription per hour, open weights and licensing, and how it compares with ElevenLabs. How to use the Fish Audio API with AI agents in Rakazo."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:voice-provider:self-hosted",
+   "displayName": "Self-hosted voice",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/voice-providers/self-hosted.md",
+   "description": "Run Kokoro, Whisper and other open source text to speech and speech to text models for your AI agents. Licenses, hardware and real costs compared, OpenAI-compatible servers, and how to connect them to Rakazo with no hosted voice vendor."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:voice-provider:macos",
+   "displayName": "macOS voices",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/voice-providers/macos.md",
+   "description": "How macOS text to speech works, from Read & Speak to the say command and Premium voices, and how Rakazo uses the Mac's built-in voices so AI agents can read replies and call you for free. Compared with paid voice APIs, with limits and setup."
   },
   {
    "identifier": "urn:air:rxresu.me:mcp:reactive-resume",
@@ -14150,7 +14932,7 @@
    "displayName": "Zapier MCP",
    "type": "application/mcp-server-card+json",
    "url": "https://zapier.com/.well-known/mcp/server-card.json",
-   "description": "Connect any MCP-aware agent to 9,000+ app integrations and 40,000+ actions. Remote streamable-HTTP server with OAuth2. Take actions across Slack, Gmail, Google Sheets, Jira, GitHub, HubSpot, and thousands more.",
+   "description": "Zapier MCP lets AI agents run actions in 10,000+ apps for a user right now, or deploy Zaps that keep running after the chat ends: on a schedule (cron), an incoming webhook, or an app event. 90,000+ triggers and actions. Zapier handles each app's login, so there's no API key to paste. Remote streamable-HTTP server with OAuth 2.0 and PKCE.",
    "tags": [
     "mcp",
     "integrations",
@@ -14356,7 +15138,7 @@
    "displayName": "AGENTS.md (agent guide)",
    "type": "text/markdown",
    "url": "https://zapier.com/AGENTS.md",
-   "description": "Agent onboarding guide: how to connect to, discover, and interact with Zapier across MCP, SDK, and the APIs.",
+   "description": "Agent guide: when to use Zapier, how to choose between Zapier MCP, a Zap, the SDK, and the CLI, and how to install, verify, and stay secure.",
    "tags": [
     "agents-md",
     "onboarding",
@@ -14411,7 +15193,7 @@
    "displayName": "Zapier app catalog",
    "type": "text/html",
    "url": "https://zapier.com/apps",
-   "description": "The canonical list of the 9,000+ apps Zapier connects to. Use to check whether Zapier supports a given app or what actions it exposes. Per-app pages at zapier.com/apps/{slug}/integrations.",
+   "description": "The canonical list of the 10,000+ apps Zapier connects to. Use to check whether Zapier supports a given app or what actions it exposes. Per-app pages at zapier.com/apps/{slug}/integrations.",
    "tags": [
     "apps",
     "integrations",

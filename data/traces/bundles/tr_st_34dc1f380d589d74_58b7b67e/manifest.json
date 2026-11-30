@@ -1,0 +1,25 @@
+{
+ "agent": "res_34dc1f380d589d74",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_34dc1f380d589d74_58b7b67e",
+ "kind": "self_test",
+ "name": "agentic-readiness-scanner",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "missing required term 'displayName'"
+   ],
+   "identifier": "urn:air:alpic.ai:a2a:agentic-readiness-scanner",
+   "manifest_url": "https://alpic.ai/.well-known/ai-catalog.json",
+   "media_type": "application/a2a-agent-card+json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "alpic-ai-agentic-readiness-scanner"
+}

@@ -24,7 +24,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 29.42,
+"adoption": 29.46,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -38,7 +38,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 68.0,
+"score": 68.1,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -47,7 +47,7 @@
 },
 "data": {
 "components": {
-"adoption": 29.42,
+"adoption": 29.46,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -61,7 +61,7 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 68.9,
+"score": 69.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -70,7 +70,7 @@
 },
 "technology": {
 "components": {
-"adoption": 29.42,
+"adoption": 29.46,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -95,7 +95,7 @@
 "external_ids": {
 "github": "thedotmack/claude-mem"
 },
-"first_seen": "2026-11-23T17:17:51Z",
+"first_seen": "2026-11-30T18:17:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -124,47 +124,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:51Z",
+"last_seen": "2026-11-30T18:17:31Z",
 "license": "Apache-2.0",
 "name": "claude-mem",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-23T03:55:41Z",
-"headline": "claude-mem release v16.1.0",
+"date": "2026-11-29T23:50:38Z",
+"headline": "claude-mem release v17.1.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Standalone Cloud Sync in the installer\n\n- Run `npx claude-mem install` and choose Cloud Sync to connect your devices while keeping your current memory provider. The monthly plan requires a card and includes a full 30-day trial, followed",
+"summary": "## Critical fixes\n\n- **Pro, trial and TeamBrain seat accounts can finish setup on a Cloud Sync pairing** (#6531, thanks @Screddyice). On a computer with no Pro settings yet, setup offers only the Cloud Sync plans. When cmem.ai answered with",
 "tag": "product_update",
-"url": "https://github.com/thedotmack/claude-mem/releases/tag/v16.1.0"
+"url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-22T19:13:24Z",
-"headline": "claude-mem release v16.0.4",
+"date": "2026-11-29T21:05:46Z",
+"headline": "claude-mem release v17.1.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Fixes\n\n- **Chroma search works again while the embedding model downloads** (#6399, closes the \"Invalid port\" part of #6365 reported by @FengJie2004, root cause found by @kevincommits). httpx 0.28 misread a bracketed IPv6 entry such as `[",
+"summary": "## My Work, redesigned\n\nMy Work, Memory and setup now look and work like one app. (#6587, @thedotmack)\n\n- **One top bar everywhere:** My Work, Focus areas, Requests, Review Stack and My Rules, then Find work (Cmd K or Ctrl K), Memory and \"…",
 "tag": "product_update",
-"url": "https://github.com/thedotmack/claude-mem/releases/tag/v16.0.4"
+"url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.1.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:38Z",
+"checked_at": "2026-11-30T18:28:09Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:37Z",
+"checked_at": "2026-11-30T18:28:08Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-23T17:27:39Z",
+"checked_at": "2026-11-30T18:28:10Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -174,7 +174,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:40:43Z",
+"checked_at": "2026-11-30T18:42:45Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -182,19 +182,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-08-31T20:50:03Z",
-"github_forks": 10360,
+"github_forks": 10523,
 "github_language": "TypeScript",
-"github_open_issues": 92,
-"github_pushed_at": "2026-11-23T17:15:17Z",
-"github_stars": 119270,
+"github_open_issues": 108,
+"github_pushed_at": "2026-11-30T18:16:57Z",
+"github_stars": 120834,
 "github_topic": "ai-agents",
 "homepage": "https://claude-mem.ai"
 },
 "slug": "thedotmack-claude-mem",
 "sources": [
 {
-"payload_hash": "155b36dfde8bfea7a22236b39c614c39a9f141f45a6faddf3842e36b74557f39",
-"retrieved_at": "2026-11-23T17:17:51Z",
+"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
+"retrieved_at": "2026-11-30T18:17:31Z",
 "system": "github",
 "url": "https://github.com/thedotmack/claude-mem"
 }

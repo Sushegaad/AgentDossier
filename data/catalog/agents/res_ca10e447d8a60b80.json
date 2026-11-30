@@ -1,0 +1,227 @@
+{
+"canonical_url": "alchemyagent.ai",
+"capabilities": [],
+"category": "MCP server",
+"classification": {
+"matched": {
+"data": [
+"search"
+],
+"sales": [
+"seo"
+],
+"technology": [
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Read-only SEO and AI search checks: AI crawler access, what AI sees, speed, schema, brand entity.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"data": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.6,
+"governance": null,
+"health": 20.0,
+"trust": 19.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.75,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 48.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"governance"
+]
+},
+"sales": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.6,
+"governance": null,
+"health": 20.0,
+"trust": 19.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.7,
+"governance_credited": {},
+"profile": "commercial",
+"rank": null,
+"score": 43.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"governance"
+]
+},
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 4.6,
+"governance": null,
+"health": 20.0,
+"trust": 19.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 0.7,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 48.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "alchemyleads-seo/alchemyagent-claude-plugin",
+"mcp_registry": "ai.alchemyagent/alchemyagent"
+},
+"first_seen": "2026-11-30T18:16:08Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_ca10e447d8a60b80",
+"identity": {
+"evidence": [
+"vendor_domain_product_page"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:16:08Z",
+"license": null,
+"name": "AlchemyAgent",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-10-27T00:28:30Z",
+"headline": "alchemyagent-claude-plugin: AlchemyAgent 0.5.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "- Anonymous usage statistics: after each tool runs, the app sends a random install ID, the version, the client (Claude Desktop or Claude Code), the tool name and whether it worked. Never the sites you check, what you ask, your keys or resul",
+"tag": "product_update",
+"url": "https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/releases/tag/v0.5.1"
+},
+{
+"cluster_size": 1,
+"date": "2026-10-17T16:55:08Z",
+"headline": "alchemyagent-claude-plugin: AlchemyAgent 0.5.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "- AI visibility and rankings now run on schedule on AlchemyAgent's servers: the latest report is ready in every app, with spreadsheet links and an optional Slack digest (tracking_setup: schedule, notify).\n- New tool latest_report. ai_visibi",
+"tag": "product_update",
+"url": "https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/releases/tag/v0.5.0"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"checked_at": "2026-11-30T18:27:31Z",
+"parser_version": "a2a-0.3+1.0",
+"status": "not_found"
+},
+"ard": {
+"checked_at": "2026-11-30T18:27:30Z",
+"parser_version": "ard-0.91",
+"status": "not_found"
+},
+"mcp": {
+"packages": [
+{
+"identifier": "https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/releases/download/v0.5.1/alchemyagent.mcpb",
+"registry": "mcpb",
+"transport": "stdio",
+"version": "0.5.1"
+}
+],
+"parser_version": "mcp-2025-06-18",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.alchemyagent.ai/mcp"
+}
+],
+"server_name": "ai.alchemyagent/alchemyagent",
+"status": "claimed",
+"version": "0.5.1",
+"via": "mcp_registry"
+}
+},
+"publisher_domain": "alchemyagent.ai",
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T18:41:42Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {
+"mcp_packages": 1,
+"mcp_registry_published_at": "2026-11-26T16:40:44.004894Z",
+"mcp_registry_status": "active",
+"mcp_registry_updated_at": "2026-11-26T16:40:44.004894Z",
+"mcp_transports": [
+"streamable-http"
+]
+},
+"slug": "alchemyagent-ai-alchemyagent",
+"sources": [
+{
+"payload_hash": "14d9158ff5497bb63708450ea02fde4577f55220fb6371bef31c5063650ec7bc",
+"retrieved_at": "2026-11-30T18:16:08Z",
+"system": "mcp_registry",
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.alchemyagent/alchemyagent"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 3,
+"security": 1,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://alchemyagent.ai",
+"vendor": "alchemyagent.ai"
+}

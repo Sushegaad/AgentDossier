@@ -51,7 +51,7 @@
 "external_ids": {
 "ard": "urn:air:a2uicatalog.ai:atom:toast_notification"
 },
-"first_seen": "2026-11-23T17:26:26Z",
+"first_seen": "2026-11-30T18:26:55Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -67,7 +67,7 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 4,
+"cves": 5,
 "incidents": 0,
 "links": [
 {
@@ -93,12 +93,18 @@
 "kind": "cve",
 "title": "CVE-2026-42235",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42235"
+},
+{
+"date": "2026-11-29",
+"kind": "cve",
+"title": "CVE-2026-138223",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
 }
 ],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:26:26Z",
+"last_seen": "2026-11-30T18:26:55Z",
 "license": null,
 "name": "Toast Notification",
 "news": [],
@@ -129,8 +135,8 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:44:13Z",
-"cves": 4,
+"checked_at": "2026-11-30T18:46:47Z",
+"cves": 5,
 "source": "nvd",
 "tier": 1
 },
@@ -139,7 +145,7 @@
 "sources": [
 {
 "payload_hash": "e4561adf513fb3c668eb8aea373cc4c9dc8cf4a55487464e7df64d1eb279eae8",
-"retrieved_at": "2026-11-23T17:26:26Z",
+"retrieved_at": "2026-11-30T18:26:55Z",
 "system": "ard",
 "url": "https://a2uicatalog.ai/.well-known/ard.json"
 }

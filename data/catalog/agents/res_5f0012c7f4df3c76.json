@@ -16,12 +16,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "🌐 The open-source Agentic browser; alternative to ChatGPT Atlas, Perplexity Comet, Dia.",
+"description": "🌐 The browser built for your agents!",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "business": {
 "components": {
-"adoption": 24.11,
+"adoption": 24.13,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -44,7 +44,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.11,
+"adoption": 24.13,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -58,7 +58,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.8,
+"score": 75.9,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -69,7 +69,7 @@
 "external_ids": {
 "github": "browseros-ai/BrowserOS"
 },
-"first_seen": "2026-11-23T17:17:57Z",
+"first_seen": "2026-11-30T18:17:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -91,42 +91,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:17:57Z",
+"last_seen": "2026-11-30T18:17:36Z",
 "license": "AGPL-3.0",
 "name": "BrowserOS",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-23T16:02:50Z",
-"headline": "BrowserOS: BrowserClaw Server - v0.0.101",
+"date": "2026-11-28T00:45:16Z",
+"headline": "BrowserOS neo Extension - v0.2.70.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- feat(claw-app): copy-first skills with a speed nudge on Free (#3840) (f828cfecb)\n- fix(neo-sdk): send browser userAgent on CapSolver reCAPTCHA token tasks (#3813) (329a2b067)\n- fix(neo-sdk): make neo.solveCaptcha always solve fresh (#3795",
+"summary": "- feat(claw-app): owner's ultrafast page pass: heading, wording, Hide details, no captions (#3949) (aaeebd6a2)\n- feat(claw-app): say what ultrafast gives you in plain words (#3945) (dfe4d3603)\n- chore: bump browserclaw extension version to",
 "tag": "product_update",
-"url": "https://github.com/browseros-ai/BrowserOS/releases/tag/claw-server/v0.0.101"
+"url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-browserclaw/v0.2.70.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-23T15:36:24Z",
-"headline": "BrowserOS neo Extension - v0.2.64.0",
+"date": "2026-11-27T17:52:48Z",
+"headline": "BrowserOS neo Extension - v0.2.68.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- feat(claw-app): copy-first skills with a speed nudge on Free (#3840) (f828cfecb)\n- feat(claw-server): serve the Neo SDK's Playwright run behind CLAW_PLAYWRIGHT_RUN (#3663) (50fe97bbf)\n- chore: bump browserclaw extension version to 0.2.63.",
+"summary": "- fix(claw-app): use a US flight route in the ultrafast try prompt (#3941) (c6247fe7e)\n- chore: bump browserclaw extension version to 0.2.67.0 (#3934) (4706803f3)",
 "tag": "product_update",
-"url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-browserclaw/v0.2.64.0"
+"url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-browserclaw/v0.2.68.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-23T17:27:35Z",
+"checked_at": "2026-11-30T18:28:06Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-23T17:27:34Z",
+"checked_at": "2026-11-30T18:28:05Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -134,7 +134,7 @@
 "evidence_url": "https://BrowserOS.com",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-23T17:27:35Z",
+"checked_at": "2026-11-30T18:28:06Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -146,7 +146,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:42:32Z",
+"checked_at": "2026-11-30T18:44:47Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -154,19 +154,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-05-18T16:23:54Z",
-"github_forks": 1563,
+"github_forks": 1584,
 "github_language": "Rust",
-"github_open_issues": 173,
-"github_pushed_at": "2026-11-23T17:00:49Z",
-"github_stars": 14457,
+"github_open_issues": 182,
+"github_pushed_at": "2026-11-30T16:16:50Z",
+"github_stars": 14545,
 "github_topic": "ai-agents",
 "homepage": "https://BrowserOS.com"
 },
 "slug": "browseros-ai-browseros",
 "sources": [
 {
-"payload_hash": "bae6e998b85a33287b7ab41e1646f304bbde3c74c3f21bc0fd80b49fb5d1ec98",
-"retrieved_at": "2026-11-23T17:17:57Z",
+"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
+"retrieved_at": "2026-11-30T18:17:36Z",
 "system": "github",
 "url": "https://github.com/browseros-ai/BrowserOS"
 }

@@ -1,0 +1,162 @@
+{
+"canonical_url": "rakazo.com/voice-providers/cartesia.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Cartesia Sonic pricing explained: plans, credits, cost per hour of speech and Ink transcription, and how Cartesia compares with ElevenLabs on latency, price and cloning. How Rakazo uses Cartesia for calls, limits and setup.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:voice-provider:cartesia"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_67b49f33ec8d0216",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 5,
+"incidents": 0,
+"links": [
+{
+"date": "2023-07-21",
+"kind": "cve",
+"title": "CVE-2022-46294",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-46294"
+},
+{
+"date": "2026-03-20",
+"kind": "cve",
+"title": "CVE-2026-33147",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33147"
+},
+{
+"date": "2026-05-01",
+"kind": "cve",
+"title": "CVE-2026-42402",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42402"
+},
+{
+"date": "2026-09-01",
+"kind": "cve",
+"title": "CVE-2026-82742",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82742"
+},
+{
+"date": "2026-10-06",
+"kind": "cve",
+"title": "CVE-2026-96580",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96580"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Cartesia",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:voice-provider:cartesia",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:02:42Z",
+"cves": 5,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-cartesia",
+"sources": [
+{
+"payload_hash": "ab694d50121ddf02c98b0b90462bca639caa6c86839ff4f5dd733d1c193365fe",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_67b49f33ec8d0216_0d8869f2",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_67b49f33ec8d0216_0d8869f2",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:bc4cc7804093cc1c40fe852daf59e68e5372a86aed0d087db7f2cf124521340a",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Cartesia's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_67b49f33ec8d0216_0d8869f2/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/voice-providers/cartesia.md",
+"vendor": "rakazo.com"
+}

@@ -1,0 +1,22 @@
+{
+ "agent": "res_a623f218be53f993",
+ "date": "2026-11-30",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_a623f218be53f993_ad9e23d3",
+ "kind": "self_test",
+ "name": "A1 Lane",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-11-30T18:26:52Z",
+   "errors": [
+    "entries[0]: missing required term 'displayName'"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://a1lane.ai/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "a1lane-ai-a1-lane"
+}

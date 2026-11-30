@@ -46,7 +46,7 @@
 "github": "agentgates-ai/agentgates",
 "mcp_registry": "ai.agentgates/compute"
 },
-"first_seen": "2026-11-23T17:16:55Z",
+"first_seen": "2026-11-30T18:16:08Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -68,18 +68,41 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-23T17:26:37Z",
+"last_seen": "2026-11-30T18:27:11Z",
 "license": null,
 "merged_ids": [
 "res_530067a5c028040c"
 ],
 "name": "Agentgates Compute",
-"news": [],
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-30T02:44:40Z",
+"headline": "agentgates: @agentgates/cli 0.109.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "Every order plan names its whole fee; trading answers speak only Agentgates.",
+"tag": "product_update",
+"url": "https://github.com/agentgates-ai/agentgates/releases/tag/cli-v0.109.0"
+},
+{
+"cluster_size": 1,
+"date": "2026-11-29T13:42:48Z",
+"headline": "agentgates: @agentgates/cli 0.108.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "Cross or isolated margin by the order's word (--cross, --isolated, margin_mode), with what backs the position and its liquidation price in every plan.",
+"tag": "product_update",
+"url": "https://github.com/agentgates-ai/agentgates/releases/tag/cli-v0.108.0"
+}
+],
 "news_checked": true,
 "protocols": {
 "a2a": {
 "card_url": "https://agentgates.ai/.well-known/agent-card.json",
-"checked_at": "2026-11-23T17:26:37Z",
+"checked_at": "2026-11-30T18:27:10Z",
 "parser_version": "a2a-0.3+1.0",
 "protocol_version": "0.3.0",
 "signed": false,
@@ -98,7 +121,7 @@
 "version": "1.0.0"
 },
 "ard": {
-"checked_at": "2026-11-23T17:26:34Z",
+"checked_at": "2026-11-30T18:27:08Z",
 "entries": 28,
 "parser_version": "ard-0.91",
 "sources": [
@@ -126,7 +149,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-23T17:38:39Z",
+"checked_at": "2026-11-30T18:40:35Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -143,14 +166,14 @@
 "slug": "agentgates-ai-agentgates-compute",
 "sources": [
 {
-"payload_hash": "5cda89788658a8a26d198436d607b8a181e77fa6a3fbccaaa60da3a09b0bce24",
-"retrieved_at": "2026-11-23T17:16:55Z",
+"payload_hash": "a9584dc7ca86edf40a707f02b3e87e9ee04d31e5f00ae3a3bbc0d0e61a23b5ac",
+"retrieved_at": "2026-11-30T18:16:08Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentgates/compute"
 },
 {
 "payload_hash": "691505ea71fe4a91280a1ad1a283e70ee11dd252cbae74d646d0125e7b170646",
-"retrieved_at": "2026-11-23T17:26:37Z",
+"retrieved_at": "2026-11-30T18:27:11Z",
 "system": "ard",
 "url": "https://agentgates.ai/.well-known/ard.json"
 }

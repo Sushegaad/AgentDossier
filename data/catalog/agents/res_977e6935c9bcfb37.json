@@ -1,0 +1,222 @@
+{
+"canonical_url": "rakazo.com/sandboxes/kubernetes.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"technology": [
+"kubernetes"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "How Rakazo runs each AI agent's computer as a locked-down pod on your own Kubernetes cluster, with optional gVisor or Kata isolation. Cluster cost per month, how it relates to the Kubernetes Agent Sandbox project, limits, RBAC and setup.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 26.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:sandbox:kubernetes"
+},
+"first_seen": "2026-11-30T18:29:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_977e6935c9bcfb37",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 796,
+"incidents": 0,
+"links": [
+{
+"date": "2015-11-06",
+"kind": "cve",
+"title": "CVE-2015-5305",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5305"
+},
+{
+"date": "2016-02-03",
+"kind": "cve",
+"title": "CVE-2016-1905",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1905"
+},
+{
+"date": "2016-04-11",
+"kind": "cve",
+"title": "CVE-2015-7528",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2015-7528"
+},
+{
+"date": "2016-08-05",
+"kind": "cve",
+"title": "CVE-2016-5392",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5392"
+},
+{
+"date": "2017-07-17",
+"kind": "cve",
+"title": "CVE-2017-1000056",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2017-1000056"
+},
+{
+"date": "2017-08-07",
+"kind": "cve",
+"title": "CVE-2015-7561",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2015-7561"
+},
+{
+"date": "2017-09-14",
+"kind": "cve",
+"title": "CVE-2017-1002100",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2017-1002100"
+},
+{
+"date": "2018-03-13",
+"kind": "cve",
+"title": "CVE-2017-1002101",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2017-1002101"
+},
+{
+"date": "2018-03-13",
+"kind": "cve",
+"title": "CVE-2017-1002102",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2017-1002102"
+},
+{
+"date": "2018-05-17",
+"kind": "cve",
+"title": "CVE-2018-0268",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0268"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-11-30T18:29:43Z",
+"license": null,
+"name": "Kubernetes",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:sandbox:kubernetes",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-11-30T19:02:35Z",
+"cves": 796,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-kubernetes",
+"sources": [
+{
+"payload_hash": "2e3bcae517cb3eeb6fcd804e7777bbc988746b13a733c19f4c43c348aae3b1af",
+"retrieved_at": "2026-11-30T18:29:43Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_977e6935c9bcfb37_2c14828d",
+"checked_on": null,
+"date": "2026-11-30",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_977e6935c9bcfb37_2c14828d",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:e3d78055d415965394f2db59f6da70456900d5b30e650df5f9137b32d9e0a482",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Kubernetes's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_977e6935c9bcfb37_2c14828d/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/sandboxes/kubernetes.md",
+"vendor": "rakazo.com"
+}
