@@ -1,0 +1,22 @@
+{
+ "agent": "res_01e2b39150b07007",
+ "date": "2026-12-07",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_01e2b39150b07007_1830958c",
+ "kind": "self_test",
+ "name": "llms.txt",
+ "protocols": {
+  "ard": {
+   "identifier": "urn:air:browser-use.com:doc:llms-txt",
+   "manifest_url": "https://browser-use.com/.well-known/ai-catalog.json",
+   "media_type": "text/plain",
+   "parser_version": "ard-0.91",
+   "status": "verified",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "browser-use-com-llms-txt"
+}

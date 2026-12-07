@@ -20,7 +20,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.28,
+"adoption": 23.41,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.4,
@@ -34,7 +34,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 61.9,
+"score": 62.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.28,
+"adoption": 23.41,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.4,
@@ -57,7 +57,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 65.4,
+"score": 65.5,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -68,7 +68,7 @@
 "external_ids": {
 "github": "wangzan101/Mika"
 },
-"first_seen": "2026-11-30T18:21:03Z",
+"first_seen": "2026-12-07T18:26:11Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -90,47 +90,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:21:03Z",
+"last_seen": "2026-12-07T18:26:11Z",
 "license": "Apache-2.0",
 "name": "Mika",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-29T15:46:12Z",
-"headline": "Mika v0.1.52",
+"date": "2026-12-07T16:08:59Z",
+"headline": "Mika v0.1.56",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## 0.1.52\n\n### 新功能\n\n- **离线语音包**：在手机上直接识别语音，不联网也能听写。语音包可以下载、导入、删除，下载慢时可以切换镜像；「自动」模式下联网识别不可用时，会改用已装的语音包。\n- **手机数据直读直写**：短信、通话记录、联系人、日历、健康、通知栏、剪贴板、使用时长、系统设置等可以直接读取，联系人、日历、短信、系统开关等可以直接写入，不必一步步点界面；拿不到权限时照旧操作界面。设置 → 手机操作 → 手机数据里可以一键全部授权。删除、卸载、清数据",
+"summary": "## 0.1.56\n\n### 新功能\n\n- **导出对话**：对话页右上角「⋯」菜单最下面新增「导出」，可选 Markdown、JSON、HTML、PDF。选 PDF 会打开系统的打印界面，在里面选「另存为 PDF」，附件和截图都带上。\n- **操作路线**：记住的路线可以逐条分享、删除，不用再全部清除；自动停用的路线写明原因，也能重新启用。\n\n### 优化\n\n- **多 Key 轮换**：一家服务商填了多把 Key 时，对话、生图、朗读、视频、搜索接地、语音转写都会一把一把",
 "tag": "product_update",
-"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.52"
+"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.56"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-27T16:00:05Z",
-"headline": "Mika: Voice models (voice-models-v1)",
+"date": "2026-12-06T17:57:29Z",
+"headline": "Mika v0.1.55",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Offline speech-recognition model files for Mika. Not an app release; the app downloads these by the hashes in its bundled catalog.json.",
+"summary": "## 0.1.55\n\n### 新功能\n\n- **读网页**：新增不开浏览器直接读网页，普通网页读得更快；页面要跑脚本才出正文时，自动改用浏览器。网页搜索新增 Ollama。\n- **路线分享**：路线页列出每条路线，可以逐条分享出去；收到别人分享的路线，先预览再收下，和已有的重复时可以选覆盖或另存一份。\n- **App 内通话**：OpenAI 实时语音（包括自己部署的兼容服务，比如 LocalAI）也能在 App 里直接通话，通话中能让 Mika 搜网页、派任务。长回复不再",
 "tag": "product_update",
-"url": "https://github.com/wangzan101/Mika/releases/tag/voice-models-v1"
+"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.55"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:29:16Z",
+"checked_at": "2026-12-07T18:33:59Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:15Z",
+"checked_at": "2026-12-07T18:33:58Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:29:17Z",
+"checked_at": "2026-12-07T18:34:00Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -141,19 +141,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-10-29T14:34:07Z",
-"github_forks": 2318,
+"github_forks": 2421,
 "github_language": "Kotlin",
 "github_open_issues": 34,
-"github_pushed_at": "2026-11-30T17:55:53Z",
-"github_stars": 10392,
+"github_pushed_at": "2026-12-07T16:06:30Z",
+"github_stars": 10950,
 "github_topic": "ai-agent",
 "homepage": "https://mikaphone.com"
 },
 "slug": "wangzan101-mika",
 "sources": [
 {
-"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
-"retrieved_at": "2026-11-30T18:21:03Z",
+"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
+"retrieved_at": "2026-12-07T18:26:11Z",
 "system": "github",
 "url": "https://github.com/wangzan101/Mika"
 }

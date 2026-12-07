@@ -1,0 +1,166 @@
+{
+"canonical_url": "aiengineeringfromscratch.com/.well-known/agent-skills/ai-engineering-from-scratch/skill.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"data": [
+"search"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Search and read AI Engineering from Scratch, a free open-source AI engineering curriculum with lessons, glossary terms, practice tasks, interview questions, cheat sheets, projects and manuals. Use when the user asks how an AI or machine learning technique works, wants a lesson, a definition, an exercise or an interview question on AI engineering, or asks about this course.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"data": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 34.0,
+"ecosystem": 4.9,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.55,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 30.5,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:aiengineeringfromscratch.com:skill:ai-engineering-from-scratch"
+},
+"first_seen": "2026-12-07T18:32:45Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_98a8f1196500464a",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:32:45Z",
+"license": null,
+"name": "ai-engineering-from-scratch",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:aiengineeringfromscratch.com:skill:ai-engineering-from-scratch",
+"manifest_url": "https://aiengineeringfromscratch.com/.well-known/ard.json",
+"media_type": "application/agent-skills+md",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent"
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "aiengineeringfromscratch.com",
+"representative_queries": [
+"teach me how embeddings work from first principles",
+"find a practice exercise on gradient descent",
+"give me interview questions on serving large language models"
+],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T19:06:01Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "aiengineeringfromscratch-com-ai-engineering-from-scratch",
+"sources": [
+{
+"payload_hash": "c7ef970a3854687de16857d715c692f65fc8c3bd3b24ffd61a6484ebac9e4cf5",
+"retrieved_at": "2026-12-07T18:32:45Z",
+"system": "ard",
+"url": "https://aiengineeringfromscratch.com/.well-known/ard.json"
+}
+],
+"tags": [
+"ai-engineering",
+"course",
+"agent-skill"
+],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_98a8f1196500464a_9edb0a6f",
+"checked_on": null,
+"date": "2026-12-07",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_98a8f1196500464a_9edb0a6f",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:e22728952f607c3c29b8901e81c846dfc3820a87b25c484574fcda4c4109c3dd",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of ai-engineering-from-scratch's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_98a8f1196500464a_9edb0a6f/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://aiengineeringfromscratch.com/.well-known/agent-skills/ai-engineering-from-scratch/SKILL.md",
+"vendor": "aiengineeringfromscratch.com"
+}

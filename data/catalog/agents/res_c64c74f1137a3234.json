@@ -18,16 +18,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://openbot.run/",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "017c08be4b74b1329adc1c418985e6ac72b02368bb6413ba7b9c0ce75b2bd97f",
+"next_check": "2026-12-14",
+"payload_hash": "2624504ff6aa089f12537f5c4092f026f9dbbf54abf4e16c62ac2d482d0915a0",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:35:33Z",
+"retrieved_at": "2026-12-07T18:40:51Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -44,7 +44,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 23.82,
+"adoption": 24.21,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.4,
@@ -58,7 +58,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 65.9,
+"score": 66.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -67,7 +67,7 @@
 "external_ids": {
 "github": "nightly-labs/openbot"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -89,47 +89,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:36Z",
+"last_seen": "2026-12-07T18:22:48Z",
 "license": "Other",
 "name": "openbot",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T07:17:50Z",
-"headline": "OpenBot v0.81.3",
+"date": "2026-12-07T18:35:56Z",
+"headline": "OpenBot v0.86.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Start a new Claude session when the resume fails as a message starts by @Sniezka1927 in https://github.com/nightly-labs/openbot/pull/19355\n* Turn on host state read mode in the production Worker by @NorbertBodziony in ht",
+"summary": "## What's Changed\n* Add Codex accounts with an API key and list the models of the key by @NorbertBodziony in https://github.com/nightly-labs/openbot/pull/24257\n* Give invalid_time for a restore time before the time index of the object by @N",
 "tag": "product_update",
-"url": "https://github.com/nightly-labs/openbot/releases/tag/v0.81.3"
+"url": "https://github.com/nightly-labs/openbot/releases/tag/v0.86.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-29T14:59:58Z",
-"headline": "OpenBot v0.81.2",
+"date": "2026-12-05T18:43:41Z",
+"headline": "OpenBot v0.85.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Count Signal auth failures by reason and stop double network counts by @NorbertBodziony in https://github.com/nightly-labs/openbot/pull/18548\n* Check Signal tickets again for 5 s after a start, not 60 s by @NorbertBodzio",
+"summary": "## What's Changed\n* Give openbot-ci-4 6 big CI slots by @Sniezka1927 in https://github.com/nightly-labs/openbot/pull/23304\n* Open the full sign-in link from the device-code dialog by @Sniezka1927 in https://github.com/nightly-labs/openbot/p",
 "tag": "product_update",
-"url": "https://github.com/nightly-labs/openbot/releases/tag/v0.81.2"
+"url": "https://github.com/nightly-labs/openbot/releases/tag/v0.85.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:29:30Z",
+"checked_at": "2026-12-07T18:34:16Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:27Z",
+"checked_at": "2026-12-07T18:34:13Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:29:31Z",
+"checked_at": "2026-12-07T18:34:17Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -140,19 +140,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-08-12T21:32:03Z",
-"github_forks": 1240,
+"github_forks": 1461,
 "github_language": "TypeScript",
-"github_open_issues": 6757,
-"github_pushed_at": "2026-11-30T18:14:45Z",
-"github_stars": 12899,
+"github_open_issues": 9015,
+"github_pushed_at": "2026-12-07T18:22:01Z",
+"github_stars": 15035,
 "github_topic": "ai-agents",
 "homepage": "https://openbot.run/"
 },
 "slug": "nightly-labs-openbot",
 "sources": [
 {
-"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
-"retrieved_at": "2026-11-30T18:17:36Z",
+"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
+"retrieved_at": "2026-12-07T18:22:48Z",
 "system": "github",
 "url": "https://github.com/nightly-labs/openbot"
 }

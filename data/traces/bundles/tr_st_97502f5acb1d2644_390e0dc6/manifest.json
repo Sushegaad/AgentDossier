@@ -1,0 +1,22 @@
+{
+ "agent": "res_97502f5acb1d2644",
+ "date": "2026-12-07",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_97502f5acb1d2644_390e0dc6",
+ "kind": "self_test",
+ "name": "Rakazo MCP server",
+ "protocols": {
+  "ard": {
+   "identifier": "urn:air:rakazo.com:mcp:server",
+   "manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+   "media_type": "application/json",
+   "parser_version": "ard-0.91",
+   "status": "verified",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "rakazo-com-rakazo-mcp-server"
+}

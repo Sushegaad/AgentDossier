@@ -27,16 +27,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://www.windmill.dev/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "4bc3b4f664650be6a5a32dbc06d2be4e4ef031ec997ec4483a914630eb6fcbfc",
+"next_check": "2026-12-14",
+"payload_hash": "dd25fd23a69f38b5a4d4d6873237ed3f94491e6b22c2af3a3348af5e6825e66d",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:36:17Z",
+"retrieved_at": "2026-12-07T18:41:32Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -53,7 +53,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 24.77,
+"adoption": 24.8,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -69,14 +69,14 @@
 },
 "profile": "general",
 "rank": null,
-"score": 70.7,
+"score": 70.8,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "technology": {
 "components": {
-"adoption": 24.77,
+"adoption": 24.8,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 3.0,
@@ -101,7 +101,7 @@
 "external_ids": {
 "github": "windmill-labs/windmill"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -184,47 +184,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:36Z",
+"last_seen": "2026-12-07T18:22:48Z",
 "license": "Other",
 "name": "windmill",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T10:33:15Z",
-"headline": "windmill release v1.893.0",
+"date": "2026-12-07T16:50:58Z",
+"headline": "windmill release v1.903.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## [1.893.0](https://github.com/windmill-labs/windmill/compare/v1.892.0...v1.893.0) (2026-11-30)\n\n\n### Features\n\n* configurable CRAN repository url for R scripts ([#12759](https://github.com/windmill-labs/windmill/issues/12759)) ([5b6ee10](",
+"summary": "## [1.903.1](https://github.com/windmill-labs/windmill/compare/v1.903.0...v1.903.1) (2026-12-07)\n\n\n### Bug Fixes\n\n* gate unix-only permission calls in sandbox rootfs cleanup ([#12964](https://github.com/windmill-labs/windmill/issues/12964))",
 "tag": "product_update",
-"url": "https://github.com/windmill-labs/windmill/releases/tag/v1.893.0"
+"url": "https://github.com/windmill-labs/windmill/releases/tag/v1.903.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-30T08:24:27Z",
-"headline": "windmill release v1.892.0",
+"date": "2026-12-07T15:43:59Z",
+"headline": "windmill release v1.903.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## [1.892.0](https://github.com/windmill-labs/windmill/compare/v1.891.0...v1.892.0) (2026-11-30)\n\n\n### Features\n\n* instance-wide IP allowlist on the Client IP settings page ([#12756](https://github.com/windmill-labs/windmill/issues/12756))",
+"summary": "## [1.903.0](https://github.com/windmill-labs/windmill/compare/v1.902.5...v1.903.0) (2026-12-07)\n\n\n### Features\n\n* add DISABLE_DENO to turn the Deno runtime off on an instance ([#12962](https://github.com/windmill-labs/windmill/issues/12962",
 "tag": "product_update",
-"url": "https://github.com/windmill-labs/windmill/releases/tag/v1.892.0"
+"url": "https://github.com/windmill-labs/windmill/releases/tag/v1.903.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:30:08Z",
+"checked_at": "2026-12-07T18:34:55Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:30:07Z",
+"checked_at": "2026-12-07T18:34:52Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:30:08Z",
+"checked_at": "2026-12-07T18:34:56Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -234,7 +234,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:44:29Z",
+"checked_at": "2026-12-07T18:50:36Z",
 "cves": 13,
 "source": "nvd",
 "tier": 1
@@ -242,19 +242,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2022-05-05T02:21:17Z",
-"github_forks": 1180,
+"github_forks": 1192,
 "github_language": "Rust",
-"github_open_issues": 867,
-"github_pushed_at": "2026-11-30T17:39:26Z",
-"github_stars": 18778,
+"github_open_issues": 870,
+"github_pushed_at": "2026-12-07T18:22:20Z",
+"github_stars": 19013,
 "github_topic": "ai-agents",
 "homepage": "https://windmill.dev"
 },
 "slug": "windmill-labs-windmill",
 "sources": [
 {
-"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
-"retrieved_at": "2026-11-30T18:17:36Z",
+"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
+"retrieved_at": "2026-12-07T18:22:48Z",
 "system": "github",
 "url": "https://github.com/windmill-labs/windmill"
 }

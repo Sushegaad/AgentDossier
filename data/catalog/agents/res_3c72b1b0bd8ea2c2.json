@@ -21,16 +21,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPF active: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "DPF active: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://discord.com/privacy",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "778720b10c065eca1f0b885c93960710eef7edb62ddbd03d6edd17d2da150e55",
+"next_check": "2026-12-14",
+"payload_hash": "ad81cc2511a886130b1168f83a2f10899aeb9aca52321f238d7fe1a544917d5e",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:34:18Z",
+"retrieved_at": "2026-12-07T18:39:28Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -47,7 +47,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 23.93,
+"adoption": 23.95,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -61,7 +61,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.7,
+"score": 75.8,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -70,7 +70,7 @@
 "external_ids": {
 "github": "JoeanAmier/XHS-Downloader"
 },
-"first_seen": "2026-11-30T18:23:44Z",
+"first_seen": "2026-12-07T18:28:56Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -92,10 +92,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:23:44Z",
+"last_seen": "2026-12-07T18:28:56Z",
 "license": "GPL-3.0",
 "name": "XHS-Downloader",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-06T02:40:12Z",
+"headline": "XHS-Downloader V2.9",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "**项目程序更新内容：**\n\n1. API、MCP、Script 模式新增鉴权机制\n2. GUI 模式支持从任务队列复制作品链接\n3. 修复特殊字符导致 ReaderError 的问题\n4. 修复部分分享链接解析失败的问题\n5. 修复部分作品解析报错的问题\n6. 支持修改内置延时间隔\n7. 优化图集作品处理逻辑\n8. 优化 HTML 提取逻辑\n9. 优化图集封面处理\n10. 优化数据提取逻辑\n\n*****\n\n**用户脚本更新内容：**\n\n**版本号：2.5.8**\n\n1. 修",
+"tag": "product_update",
+"url": "https://github.com/JoeanAmier/XHS-Downloader/releases/tag/2.9"
+},
 {
 "cluster_size": 1,
 "date": "2026-09-12T14:00:19Z",
@@ -111,12 +122,12 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:27Z",
+"checked_at": "2026-12-07T18:33:07Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:26Z",
+"checked_at": "2026-12-07T18:33:06Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -124,7 +135,7 @@
 "evidence_url": "https://discord.com/invite/ZYtmgKud9Y",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:28:27Z",
+"checked_at": "2026-12-07T18:33:08Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -136,7 +147,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:44:55Z",
+"checked_at": "2026-12-07T18:50:58Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -144,19 +155,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2023-08-16T11:03:36Z",
-"github_forks": 1961,
+"github_forks": 1974,
 "github_language": "JavaScript",
 "github_open_issues": 15,
-"github_pushed_at": "2026-11-25T11:57:05Z",
-"github_stars": 13468,
+"github_pushed_at": "2026-12-06T02:40:12Z",
+"github_stars": 13552,
 "github_topic": "mcp-server",
 "homepage": "https://discord.com/invite/ZYtmgKud9Y"
 },
 "slug": "joeanamier-xhs-downloader",
 "sources": [
 {
-"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
-"retrieved_at": "2026-11-30T18:23:44Z",
+"payload_hash": "8584a74eeb55af7dcc16f6675c03502c36c9c3de64924c3f9daa9f2807db7e63",
+"retrieved_at": "2026-12-07T18:28:56Z",
 "system": "github",
 "url": "https://github.com/JoeanAmier/XHS-Downloader"
 }

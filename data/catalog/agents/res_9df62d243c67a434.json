@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 23.31,
+"adoption": 23.43,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -32,7 +32,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 68.2,
+"score": 68.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "miqdadbadjuber/anti-slop"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,47 +65,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:36Z",
+"last_seen": "2026-12-07T18:22:48Z",
 "license": "MIT",
 "name": "anti-slop",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-29T20:22:22Z",
-"headline": "anti-slop: v4.0.1: antislop-pixel Security Fixes",
+"date": "2026-12-06T10:39:46Z",
+"headline": "anti-slop: v4.1.0: Scoped Gate & Design Tokens",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "v4.0.1 is a security patch for `antislop-pixel`. It removes the PowerShell execution-policy override used for Windows OCR, takes stylesheet fetching out of freeze, and narrows what state capture can do. Reference Website builds and `design.",
+"summary": "v4.1.0 makes the Delivery Gate match the size of the change and turns `design.md` into a token block that `antislop-ui` can use directly. New pages, screens, redesigns, and full audits still get the complete report. Bounded edits get a comp",
 "tag": "product_update",
-"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.0.1"
+"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.1.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-29T11:34:05Z",
-"headline": "anti-slop: v4.0.0: New antislop-pixel Skill",
+"date": "2026-12-04T14:35:44Z",
+"headline": "anti-slop: v4.0.2: UI-Scoped Core & Pixel Handoff",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "<img width=\"1911\" height=\"706\" alt=\"antislop-pixel-banner\" src=\"https://github.com/user-attachments/assets/917db192-0ae8-44de-82c5-c224fa585f61\" />\r\n\r\n**antislop-pixel is the seventh antislop skill.** It takes a reference, either screenshot",
+"summary": "v4.0.2 keeps antislop on UI work and connects `antislop-ui` with `antislop-pixel`. The core no longer loads on backend, data, infrastructure, or test-only tasks, and it asks the mode question on the first matching task in a session instead",
 "tag": "product_update",
-"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.0.0"
+"url": "https://github.com/miqdadbadjuber/anti-slop/releases/tag/v4.0.2"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:27:42Z",
+"checked_at": "2026-12-07T18:32:30Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:27:41Z",
+"checked_at": "2026-12-07T18:32:28Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:27:42Z",
+"checked_at": "2026-12-07T18:32:30Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -115,7 +115,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:45:44Z",
+"checked_at": "2026-12-07T18:51:28Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -123,19 +123,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-08-07T10:29:56Z",
-"github_forks": 709,
+"github_forks": 738,
 "github_language": "Python",
-"github_open_issues": 1,
-"github_pushed_at": "2026-11-29T20:20:33Z",
-"github_stars": 10504,
+"github_open_issues": 6,
+"github_pushed_at": "2026-12-06T10:38:11Z",
+"github_stars": 11015,
 "github_topic": "ai-agents",
 "homepage": "https://antislop.ai.id"
 },
 "slug": "miqdadbadjuber-anti-slop",
 "sources": [
 {
-"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
-"retrieved_at": "2026-11-30T18:17:36Z",
+"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
+"retrieved_at": "2026-12-07T18:22:48Z",
 "system": "github",
 "url": "https://github.com/miqdadbadjuber/anti-slop"
 }

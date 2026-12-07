@@ -25,16 +25,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "HIPAA: BAA available (vendor-claimed, 2026-11-30)",
+"display": "HIPAA: BAA available (vendor-claimed, 2026-12-07)",
 "evidence_url": "https://infisical.com/",
 "framework": "hipaa",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "0339ebb15e30c0b4c191a718f15efaa67124e97155289276a51c8a399f57c366",
+"next_check": "2026-12-14",
+"payload_hash": "207e2656c224d3b51512d15d59bd4ba2bff1891fa03396e7b9cc5b94c25847d3",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:34:57Z",
+"retrieved_at": "2026-12-07T18:40:10Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -51,16 +51,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "Vendor-claimed (vendor page, 2026-11-30)",
+"display": "Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://infisical.com/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "0339ebb15e30c0b4c191a718f15efaa67124e97155289276a51c8a399f57c366",
+"next_check": "2026-12-14",
+"payload_hash": "207e2656c224d3b51512d15d59bd4ba2bff1891fa03396e7b9cc5b94c25847d3",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:34:57Z",
+"retrieved_at": "2026-12-07T18:40:10Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -77,7 +77,7 @@
 "domains": {
 "cybersecurity": {
 "components": {
-"adoption": 26.02,
+"adoption": 26.19,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 7.0,
@@ -93,14 +93,14 @@
 },
 "profile": "security",
 "rank": null,
-"score": 70.3,
+"score": 70.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "data": {
 "components": {
-"adoption": 26.02,
+"adoption": 26.19,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 7.0,
@@ -116,14 +116,14 @@
 },
 "profile": "data",
 "rank": null,
-"score": 74.1,
+"score": 74.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "technology": {
 "components": {
-"adoption": 26.02,
+"adoption": 26.19,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 7.0,
@@ -139,7 +139,7 @@
 },
 "profile": "technology",
 "rank": null,
-"score": 76.7,
+"score": 76.9,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -148,7 +148,7 @@
 "external_ids": {
 "github": "Infisical/infisical"
 },
-"first_seen": "2026-11-30T18:17:31Z",
+"first_seen": "2026-12-07T18:22:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -170,31 +170,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:31Z",
+"last_seen": "2026-12-07T18:22:44Z",
 "license": "Other",
 "name": "infisical",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-27T23:00:14Z",
-"headline": "infisical release v0.167.17",
+"date": "2026-12-04T23:20:13Z",
+"headline": "infisical release v0.167.23",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\r\n* fix(frontend): show one toast when quick-add creates a secret across environments by @andrewhuhh in https://github.com/Infisical/infisical/pull/9906\r\n* feat: return importEnv.projectId in POST endpoint by @mathnogueira",
+"summary": "## What's Changed\r\n* feat(api): apply the org's plan write limit to machine identity logins by @Thiago-AS in https://github.com/Infisical/infisical/pull/10241\r\n* chore(release): upgrade impact and Helm chart for v0.167.22 by @github-actions",
 "tag": "product_update",
-"url": "https://github.com/Infisical/infisical/releases/tag/v0.167.17"
+"url": "https://github.com/Infisical/infisical/releases/tag/v0.167.23"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-25T22:16:16Z",
-"headline": "infisical release v0.167.16",
+"date": "2026-12-04T01:17:36Z",
+"headline": "infisical release v0.167.22",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\r\n* chore(release): upgrade impact and Helm chart for v0.167.15 by @github-actions[bot] in https://github.com/Infisical/infisical/pull/9853\r\n* chore: move the event outbox into the platform events domain by @Thiago-AS in ht",
+"summary": "## What's Changed\r\n* feat(mcp): add environment and secret import tools by @DimitrisStaratzis in https://github.com/Infisical/infisical/pull/10128\r\n* feat(mcp): add a stale secrets tool by @DimitrisStaratzis in https://github.com/Infisical/",
 "tag": "product_update",
-"url": "https://github.com/Infisical/infisical/releases/tag/v0.167.16"
+"url": "https://github.com/Infisical/infisical/releases/tag/v0.167.22"
 },
 {
 "cluster_size": 1,
@@ -226,12 +226,12 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:29:00Z",
+"checked_at": "2026-12-07T18:33:42Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:58Z",
+"checked_at": "2026-12-07T18:33:40Z",
 "entries": 96,
 "parser_version": "ard-0.91",
 "sources": [
@@ -242,7 +242,7 @@
 "status": "verified"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:29:00Z",
+"checked_at": "2026-12-07T18:33:42Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -252,7 +252,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:43:53Z",
+"checked_at": "2026-12-07T18:49:19Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -260,19 +260,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2022-08-05T13:50:00Z",
-"github_forks": 2466,
+"github_forks": 2869,
 "github_language": "TypeScript",
-"github_open_issues": 896,
-"github_pushed_at": "2026-11-30T18:09:55Z",
-"github_stars": 30911,
+"github_open_issues": 917,
+"github_pushed_at": "2026-12-07T18:21:56Z",
+"github_stars": 32978,
 "github_topic": "ai-agents",
 "homepage": "https://infisical.com"
 },
 "slug": "infisical-infisical",
 "sources": [
 {
-"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
-"retrieved_at": "2026-11-30T18:17:31Z",
+"payload_hash": "01531df4cb3bf607c2d98c770a22d118430eab87b259d42b49a202ccec706284",
+"retrieved_at": "2026-12-07T18:22:44Z",
 "system": "github",
 "url": "https://github.com/Infisical/infisical"
 }

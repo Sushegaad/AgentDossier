@@ -23,7 +23,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.61,
+"adoption": 26.62,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -46,7 +46,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.61,
+"adoption": 26.62,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -60,7 +60,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 71.5,
+"score": 71.6,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -71,7 +71,7 @@
 "external_ids": {
 "github": "CopilotKit/CopilotKit"
 },
-"first_seen": "2026-11-30T18:21:03Z",
+"first_seen": "2026-12-07T18:26:11Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,31 +93,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:21:03Z",
+"last_seen": "2026-12-07T18:26:11Z",
 "license": "MIT",
 "name": "CopilotKit",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-23T22:54:03Z",
-"headline": "CopilotKit release v1.90.2",
+"date": "2026-12-07T12:59:56Z",
+"headline": "CopilotKit release angular/v0.7.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "This is a maintenance release that keeps all `monorepo` lane packages in sync at version `1.90.2`. There are no functional changes since the previous release.",
+"summary": "This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.\n\n### Features\n\n- **Native generative UI for Angular*",
 "tag": "product_update",
-"url": "https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2"
+"url": "https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-23T22:28:38Z",
-"headline": "CopilotKit release channels/v0.13.0",
+"date": "2026-12-03T21:08:22Z",
+"headline": "CopilotKit release svelte/v0.1.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "This release improves the reliability of approval resumes and interactive pickers across multiple processes and replicas. It also improves resilience when Intelligence thread history fails to replay.",
+"summary": "This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.\n\n### Fixes\n\n#### `CopilotChat` now runs on the shared agent (#8637)\n\nPreviously,",
 "tag": "product_update",
-"url": "https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.0"
+"url": "https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1"
 },
 {
 "cluster_size": 1,
@@ -136,17 +136,17 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:31Z",
+"checked_at": "2026-12-07T18:33:13Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:31Z",
+"checked_at": "2026-12-07T18:33:11Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:28:32Z",
+"checked_at": "2026-12-07T18:33:14Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -156,7 +156,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:43:38Z",
+"checked_at": "2026-12-07T18:48:58Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -164,19 +164,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2023-06-19T04:08:31Z",
-"github_forks": 4871,
+"github_forks": 4885,
 "github_language": "TypeScript",
-"github_open_issues": 502,
-"github_pushed_at": "2026-11-30T15:01:08Z",
-"github_stars": 39064,
+"github_open_issues": 517,
+"github_pushed_at": "2026-12-07T18:20:16Z",
+"github_stars": 39167,
 "github_topic": "ai-agent",
 "homepage": "https://docs.copilotkit.ai"
 },
 "slug": "copilotkit-copilotkit",
 "sources": [
 {
-"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
-"retrieved_at": "2026-11-30T18:21:03Z",
+"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
+"retrieved_at": "2026-12-07T18:26:11Z",
 "system": "github",
 "url": "https://github.com/CopilotKit/CopilotKit"
 }

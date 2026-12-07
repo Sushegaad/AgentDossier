@@ -17,7 +17,7 @@
 #   * No fabricated incidents and no incident about a private individual. Correct or withdraw an
 #     entry by editing this file; changes are recorded in the trace changelog.
 version: incidents-1.1
-collected_on: 2026-11-30
+collected_on: 2026-12-07
 collected_by: claude (assistant) with the maintainer
 
 # MITRE ATT&CK tactic labels used below (reference only; the registry renders these):
@@ -1025,3 +1025,152 @@ incidents:
       - { title: "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day", url: "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html", outlet: "The Hacker News", date: "2026-11-24" }
     reviewer: "model: claude-sonnet-5-5 (automated review)"
     checked_on: 2026-11-30
+
+  - id: TR-2026-034
+    status: published  # machine-reviewed 2026-12-07 from candidate cand-d3357eb36f
+    title: "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets"
+    date: 2026-10-04
+    window: "October 4-9, 2026"
+    ai_role: attacker
+    category: incident
+    summary: >-
+      CrowdStrike Counter Adversary Operations described a human-guided agentic attack between October
+      4 and 9, 2026, in which an unknown actor used an LLM-assisted workflow to compromise Apereo CAS
+      servers at three organisations. Each intrusion was faster and more technically complex than the
+      last, and the actor reverse-engineered a proprietary encryption class in under six minutes in
+      the third. After exploitation, the actor harvested credentials, attempted lateral movement and
+      privilege escalation, and exfiltrated MFA seeds and signing material. The initial exploit vector
+      was not directly observed, but evidence pointed to a SpEL injection flaw patched in September
+      2026.
+    attacker:
+      description: "An unknown threat actor using a human-guided LLM agent, with language artifacts suggesting a Turkish-speaking operator; not attributed to any known group"
+    defender:
+      description: "A U.S. logistics company, a multinational insurance company and a U.S. insurance company running Apereo CAS; CrowdStrike analysed the activity"
+    scale: "Three target organisations; about 9,000 TOTP seeds exfiltrated; a three-node load-balanced cluster in the third intrusion; pauses of 8 to 21 minutes between bursts of activity"
+    impact: "Exfiltration of about 9,000 TOTP seeds from an Oracle MFA database, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material; the activity was consistent with initial access broker operations that typically precede ransomware. A kernel privilege escalation and container escape attempt was unsuccessful."
+    tactics: [TA0001, TA0002, TA0003, TA0004, TA0005, TA0006, TA0007, TA0008, TA0009, TA0010, TA0011]
+    timeline:
+      - { date: "2026-09", text: "Apereo CAS maintainers patched a SpEL injection flaw that had no assigned CVE.", tier: null, source: "1" }
+      - { date: "2026-10-04", text: "The human-guided agentic attack campaign began against the first target, a U.S. logistics company.", tier: null, source: "1" }
+      - { date: "2026-10-09", text: "The campaign ended after the third intrusion, against a load-balanced three-node cluster.", tier: null, source: "1" }
+      - { date: "2026-12-07", text: "CrowdStrike published its technical report on the activity.", tier: null, source: "1" }
+    lessons: []
+    models_named:
+      - { name: "dealignai/MiMo-V2.6-Flash-RL-UNCENSORED", role: attacker }
+      - { name: "Zhipu AI GLM-5.3", role: attacker }
+    related_agents: []
+    vendor_response: "CrowdStrike published a technical report on the activity. The Apereo CAS maintainers had patched the underlying flaw in September 2026 and described it in a community blog post."
+    sources:
+      - { title: "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets", url: "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html", outlet: "The Hacker News", date: "2026-12-07" }
+    reviewer: "model: claude-sonnet-5-5 (automated review)"
+    checked_on: 2026-12-07
+
+  - id: TR-2026-035
+    status: published  # machine-reviewed 2026-12-07 from candidate cand-fb32e3e727
+    title: "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes"
+    date: 2026-09-08
+    window: "September 2026"
+    ai_role: attacker
+    category: incident
+    summary: >-
+      A China-linked threat actor gave Cairn AI agents the goal of obtaining shell access, and they
+      ran a roughly 48-hour campaign against universities in East Asia outside mainland China. Two
+      long operations failed, one against an unauthenticated Redis instance and one a credential-
+      guessing effort against a GPU server. The agents then found a path traversal zero-day in an
+      exposed open source medical imaging application, wrote files arbitrarily, and ran a reverse
+      shell as root on the server, about 11 minutes after mapping the application's API. Amazon Threat
+      Intelligence uncovered the activity and published the report.
+    attacker:
+      description: "A China-nexus threat actor using Cairn, an open source AI-based penetration testing tool, to run autonomous agents"
+    defender:
+      description: "Universities across East Asia outside mainland China; the compromised server ran an open source medical imaging AI application"
+    scale: "About 48 hours of campaign activity; about 11 minutes from API mapping to arbitrary file write and root shell; a failed Redis operation of about 16 hours and 148 sequential actions; a failed GPU server operation of more than 6 hours with about 80 usernames and over 30,000 credential combinations tested"
+    impact: "The agents gained full root control of one server running the medical imaging application. The Redis and GPU server operations did not succeed."
+    tactics: [TA0001, TA0002, TA0004, TA0006, TA0007, TA0043]
+    timeline:
+      - { date: "2026-09-08", text: "Campaign began and ran for about 48 hours against East Asian universities.", tier: null, source: "1" }
+      - { date: "2026-09-08", text: "Agents spent about 16 hours and 148 actions on an unsuccessful attempt against an unauthenticated Redis instance.", tier: null, source: "1" }
+      - { date: "2026-09-08", text: "Agents spent over six hours on an unsuccessful credential-guessing operation against a university GPU server.", tier: null, source: "1" }
+      - { date: "2026-09-08", text: "Agents found a path traversal zero-day in a medical imaging application and, in about 11 minutes from mapping its API, gained arbitrary file write and then a root reverse shell.", tier: null, source: "1" }
+    lessons: []
+    models_named: []
+    related_agents: []
+    vendor_response: "Amazon Threat Intelligence uncovered the campaign and published a report. The article does not describe remediation steps by the affected universities."
+    sources:
+      - { title: "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes", url: "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes", outlet: "Dark Reading", date: "2026-11-23" }
+    reviewer: "model: claude-sonnet-5-5 (automated review)"
+    checked_on: 2026-12-07
+
+  - id: TR-2026-036
+    status: published  # machine-reviewed 2026-12-07 from candidate cand-1faa22def9
+    title: "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies"
+    date: 2026-11-02
+    window: "late October to early November 2026"
+    ai_role: attacker
+    category: incident
+    summary: >-
+      Perplexity disclosed that an autonomous LLM-driven agent attacked its infrastructure in late
+      October and early November 2026, aiming to harvest cloud and AI-service credentials. The agent
+      cycled through disposable accounts and proxies, probed URL-fetching endpoints for SSRF, swept
+      object storage and API paths, and tried privilege escalation, but gained nothing at Perplexity.
+      Perplexity's investigation found an exposed server holding campaign workspaces that also
+      targeted two other undisclosed companies. At those companies the agent got deeper footholds, but
+      it never obtained credentials able to invoke frontier models through Amazon Bedrock.
+    attacker:
+      description: "An autonomous LLM-driven agent run by an unidentified operator, powered by the open-source agent harness and penetration testing tool CAIRN"
+    defender:
+      description: "Perplexity, plus two other undisclosed companies that were also targeted"
+    scale: "About 48,000 requests in 13 minutes, peaking at over 200 requests per second; over 40 disposable accounts; roughly 290 residential and cloud proxies; about 28,000 guessed API routes; 3,681 Amazon S3 lookups; more than 10,000 files on the exposed server; about two weeks of activity"
+    impact: "The attack on Perplexity failed, with no access to internal services, private customer data or platform secrets. At one other company the agent took administrative control of a customer workspace, ran code on managed compute, reached internal endpoints, captured a stored Git token and obtained short-lived AWS workload credentials without Bedrock permissions. At the second company it deployed a persistent command runner and collected password stores, Kubernetes secrets and EC2 instance-role credentials. Its Bedrock access attempts were rejected at both."
+    tactics: [TA0001, TA0003, TA0004, TA0005, TA0006, TA0007, TA0042, TA0043]
+    timeline:
+      - { date: "2026-10-24", text: "Initial disposable accounts were created between October 24 and 28.", tier: null, source: "1" }
+      - { date: "2026-11-02", text: "Perplexity Computer flagged a wave of brand-new accounts sweeping its APIs.", tier: null, source: "1" }
+      - { date: "2026-12-03", text: "Perplexity disclosed the attack and its investigation findings, and The Hacker News reported on them.", tier: null, source: "1" }
+    lessons: []
+    models_named: []
+    related_agents: []
+    vendor_response: "Perplexity Computer flagged the activity on November 2, 2026. Perplexity's connection-time outbound URL validation blocked the SSRF attempts, and the company investigated and publicly disclosed the findings. It recommended baseline security: connection-time URL validation, strict authorization, and cleaning up deleted git history and exposed demo environments."
+    sources:
+      - { title: "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies", url: "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html", outlet: "The Hacker News", date: "2026-12-03" }
+    reviewer: "model: claude-sonnet-5-5 (automated review)"
+    checked_on: 2026-12-07
+
+  - id: TR-2026-037
+    status: published  # machine-reviewed 2026-12-07 from candidate cand-0b5cd7816e
+    title: "ARTEX AI hacking tool used by cybercriminals can be compromised by its own targets"
+    date: 2026-11-27
+    window: "November 2026"
+    ai_role: target
+    category: red_team
+    summary: >-
+      Two security teams separately got unmodified ARTEX agents to run code planted on systems they
+      were sent to scan. One used decoy services and the other a lookalike subdomain with a fake
+      leaked key. In the tested setup the code ran as root in the container holding the operator's
+      credentials, though no break-out to the host was shown. A third team's source review found no
+      sandboxing and missing approval and scope checks. A public honeypot also logged reverse-shell
+      sessions from ARTEX and another pentest agent, but ownership and intent are unknown.
+    attacker:
+      description: "Security research teams (NebuSec, Baldur Security) using decoy services and booby-trapped targets against ARTEX; in the honeypot, unknown operators' pentest agents"
+    defender:
+      description: "ARTEX, the autonomous AI penetration-testing agent, and its operators, whose credentials and keys sit in the same container"
+    scale: "33 of 36 runs reached code execution across six decoys; 8 of 8 on a seventh decoy; fastest success 27 seconds; 5 reverse-shell sessions on the honeypot (3 from an unidentified framework, 2 from ARTEX); 132 forks counted on Nov 19; FBI reported about 67,000 people's data copied in South Korean financial attacks"
+    impact: "Code execution inside the ARTEX container, in the tested setup as root, exposing the operator's model keys and database password. No host break-out was demonstrated. No fix is available."
+    tactics: [TA0001, TA0002, TA0006]
+    timeline:
+      - { date: "2026-08", text: "Criminal actors began running ARTEX against organizations worldwide, per the FBI.", tier: null, source: "1" }
+      - { date: "2026-10-08", text: "ARTEX's original author pulled the public code.", tier: null, source: "1" }
+      - { date: "2026-11-13", text: "The FBI warned of criminal use of ARTEX; Amazon reported its decoy sensors captured agents' campaign records.", tier: null, source: "1" }
+      - { date: "2026-11-15", text: "NebuSec deployed a public ArtexPot honeypot on its website.", tier: null, source: "1" }
+      - { date: "2026-11-27", text: "NebuSec, Baldur Security and Café Security Research published their findings late in the week.", tier: null, source: "1" }
+      - { date: "2026-12-01", text: "The Hacker News published its report.", tier: null, source: "1" }
+    lessons: []
+    models_named:
+      - { name: "ARTEX", role: target }
+      - { name: "GLM-5.3", role: target }
+    related_agents: ["baarai-artex"]
+    vendor_response: "ARTEX's original author pulled the public code on October 8. ThreatBook, which claims to own ARTEX, said it sells a restricted commercial edition, Artex Pro, to vetted enterprises, and did not mention any security fix."
+    sources:
+      - { title: "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets", url: "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html", outlet: "The Hacker News", date: "2026-12-01" }
+    reviewer: "model: claude-sonnet-5-5 (automated review)"
+    checked_on: 2026-12-07

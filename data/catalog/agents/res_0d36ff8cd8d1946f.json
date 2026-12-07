@@ -28,7 +28,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 29.16,
+"adoption": 29.18,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -42,7 +42,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 71.3,
+"score": 71.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -51,7 +51,7 @@
 },
 "data": {
 "components": {
-"adoption": 29.16,
+"adoption": 29.18,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 6.6,
@@ -74,7 +74,7 @@
 },
 "technology": {
 "components": {
-"adoption": 29.16,
+"adoption": 29.18,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -99,7 +99,7 @@
 "external_ids": {
 "github": "D4Vinci/Scrapling"
 },
-"first_seen": "2026-11-30T18:23:44Z",
+"first_seen": "2026-12-07T18:28:56Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -128,10 +128,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:23:44Z",
+"last_seen": "2026-12-07T18:28:56Z",
 "license": "BSD-3-Clause",
 "name": "Scrapling",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-06T21:39:36Z",
+"headline": "Scrapling: Release v0.5.3",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "**A maintenance update with safer browser state files, optional IP checks, Python 3.14 support, and fixes for parsing and crawling 🚀**\n\n> [!NOTE]\n> **[Follow us on X for daily tips and tricks](https://x.com/Scrapling_dev)**\n\n## 🚀 New Stuff",
+"tag": "product_update",
+"url": "https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-29T21:51:20Z",
@@ -142,28 +153,17 @@
 "summary": "**A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**\r\n\r\n> [!NOTE]\r\n> **[Follow us on X for daily tips and tricks](https://x.com/Scrapling_dev)**\r\n\r\n> [!WARNING]\r\n> **Three breaking changes affect s",
 "tag": "product_update",
 "url": "https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-04T20:29:16Z",
-"headline": "Scrapling: Release v0.5.1",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "**Small version bump, big browser upgrade! This version lets AI agents follow motion and control drag and drop, adds dedicated remote browser sessions, and brings fixes across parsing, spiders, proxies, and the shell 🚀**\r\n\r\n**With this upda",
-"tag": "product_update",
-"url": "https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.1"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:29:46Z",
+"checked_at": "2026-12-07T18:34:32Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:45Z",
+"checked_at": "2026-12-07T18:34:31Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -171,7 +171,7 @@
 "evidence_url": "https://scrapling.readthedocs.io/en/latest/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:29:46Z",
+"checked_at": "2026-12-07T18:34:32Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -183,7 +183,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:42:48Z",
+"checked_at": "2026-12-07T18:48:14Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -191,19 +191,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-10-13T20:29:53Z",
-"github_forks": 11279,
+"github_forks": 11419,
 "github_language": "Python",
-"github_open_issues": 21,
-"github_pushed_at": "2026-11-30T17:38:39Z",
-"github_stars": 107252,
+"github_open_issues": 19,
+"github_pushed_at": "2026-12-07T10:06:06Z",
+"github_stars": 108422,
 "github_topic": "mcp-server",
 "homepage": "https://scrapling.readthedocs.io/en/latest/"
 },
 "slug": "d4vinci-scrapling",
 "sources": [
 {
-"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
-"retrieved_at": "2026-11-30T18:23:44Z",
+"payload_hash": "8584a74eeb55af7dcc16f6675c03502c36c9c3de64924c3f9daa9f2807db7e63",
+"retrieved_at": "2026-12-07T18:28:56Z",
 "system": "github",
 "url": "https://github.com/D4Vinci/Scrapling"
 }

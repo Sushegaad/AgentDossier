@@ -35,7 +35,7 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 24.05,
+"adoption": 24.08,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -49,7 +49,7 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 68.8,
+"score": 68.9,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -58,7 +58,7 @@
 },
 "finance": {
 "components": {
-"adoption": 24.05,
+"adoption": 24.08,
 "docs": 7.0,
 "domain_fit": 91.7,
 "ecosystem": 6.6,
@@ -81,7 +81,7 @@
 },
 "regulatory": {
 "components": {
-"adoption": 24.05,
+"adoption": 24.08,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -104,7 +104,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.05,
+"adoption": 24.08,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 6.6,
@@ -129,7 +129,7 @@
 "external_ids": {
 "github": "OpenByteInc/QuantDinger"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -151,7 +151,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:23:44Z",
+"last_seen": "2026-12-07T18:28:56Z",
 "license": "Apache-2.0",
 "merged_ids": [
 "res_6bfe592a58c835b2"
@@ -160,36 +160,36 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T17:55:49Z",
-"headline": "QuantDinger release v6.0.6",
+"date": "2026-12-04T11:56:45Z",
+"headline": "QuantDinger release v6.0.8",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Backend v6.0.6\n\n**Docker image (multi-arch, amd64 + arm64):**\n\n```bash\ndocker pull ghcr.io/openbyteinc/quantdinger-backend:v6.0.6\n```\n\nPin in `docker-compose.ghcr.yml` via `IMAGE_TAG=v6.0.6` in a project-root `.env`.\n\nThe image is signed",
+"summary": "## Backend v6.0.8\n\n**Docker image (multi-arch, amd64 + arm64):**\n\n```bash\ndocker pull ghcr.io/openbyteinc/quantdinger-backend:v6.0.8\n```\n\nPin in `docker-compose.ghcr.yml` via `IMAGE_TAG=v6.0.8` in a project-root `.env`.\n\nThe image is signed",
 "tag": "product_update",
-"url": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.0.6"
+"url": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.0.8"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-30T13:44:35Z",
-"headline": "QuantDinger release v6.0.5",
+"date": "2026-12-03T07:34:42Z",
+"headline": "QuantDinger release v6.0.7",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Backend v6.0.5\n\n**Docker image (multi-arch, amd64 + arm64):**\n\n```bash\ndocker pull ghcr.io/openbyteinc/quantdinger-backend:v6.0.5\n```\n\nPin in `docker-compose.ghcr.yml` via `IMAGE_TAG=v6.0.5` in a project-root `.env`.\n\nThe image is signed",
+"summary": "## Backend v6.0.7\n\n**Docker image (multi-arch, amd64 + arm64):**\n\n```bash\ndocker pull ghcr.io/openbyteinc/quantdinger-backend:v6.0.7\n```\n\nPin in `docker-compose.ghcr.yml` via `IMAGE_TAG=v6.0.7` in a project-root `.env`.\n\nThe image is signed",
 "tag": "product_update",
-"url": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.0.5"
+"url": "https://github.com/OpenByteInc/QuantDinger/releases/tag/v6.0.7"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:27:21Z",
+"checked_at": "2026-12-07T18:32:05Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:27:18Z",
+"checked_at": "2026-12-07T18:32:00Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -197,7 +197,7 @@
 "evidence_url": "https://ai.quantdinger.com",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:27:22Z",
+"checked_at": "2026-12-07T18:32:07Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -209,7 +209,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:44:50Z",
+"checked_at": "2026-12-07T18:50:52Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -217,19 +217,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-12-28T18:39:26Z",
-"github_forks": 2876,
+"github_forks": 2913,
 "github_language": "Python",
-"github_open_issues": 40,
-"github_pushed_at": "2026-11-30T17:55:49Z",
-"github_stars": 14112,
+"github_open_issues": 42,
+"github_pushed_at": "2026-12-07T17:06:38Z",
+"github_stars": 14260,
 "github_topic": "ai-agents",
 "homepage": "https://ai.quantdinger.com"
 },
 "slug": "openbyteinc-quantdinger",
 "sources": [
 {
-"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
-"retrieved_at": "2026-11-30T18:17:36Z",
+"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
+"retrieved_at": "2026-12-07T18:22:48Z",
 "system": "github",
 "url": "https://github.com/OpenByteInc/QuantDinger"
 }

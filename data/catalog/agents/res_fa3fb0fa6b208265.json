@@ -19,12 +19,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+"description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "data": {
 "components": {
-"adoption": 25.13,
+"adoption": 25.14,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -47,7 +47,7 @@
 },
 "technology": {
 "components": {
-"adoption": 25.13,
+"adoption": 25.14,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -72,7 +72,7 @@
 "external_ids": {
 "github": "Evil0ctal/Douyin_TikTok_Download_API"
 },
-"first_seen": "2026-11-30T18:23:44Z",
+"first_seen": "2026-12-07T18:28:56Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -101,10 +101,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:23:44Z",
+"last_seen": "2026-12-07T18:28:56Z",
 "license": "Apache-2.0",
 "name": "Douyin_TikTok_Download_API",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-06T07:25:56Z",
+"headline": "Douyin_TikTok_Download_API release v5.2.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## What's new\n\n**Bilibili is gone.** For copyright reasons the project no longer ships a\nBilibili crawler: the platform that came back in 5.1.6 is removed, along with\neverything that existed only for it. Upgrading deletes what your instance",
+"tag": "product_update",
+"url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API/releases/tag/v5.2.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-20T22:06:41Z",
@@ -115,28 +126,17 @@
 "summary": "## What's new\n\n**Browser signing no longer gets identities cooled for a fault on this side.**\nbrowser-rpc signs under its own browser's User-Agent, but answered with the one\nit was asked for, so an identity on another User-Agent - minted un",
 "tag": "product_update",
 "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API/releases/tag/v5.1.13"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-20T11:23:56Z",
-"headline": "Douyin_TikTok_Download_API release v5.1.12",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## What's new\n\n**TikTok videos download again, and TikTok identities stop going dead after\ntwenty-odd requests.** Every TikTok video link dtk handed out answered 403 to\nevery mirror: TikTok ties a video's links to the device id of the sessi",
-"tag": "product_update",
-"url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API/releases/tag/v5.1.12"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:34Z",
+"checked_at": "2026-12-07T18:33:16Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:33Z",
+"checked_at": "2026-12-07T18:33:14Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -144,7 +144,7 @@
 "evidence_url": "https://douyin.wtf",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:28:35Z",
+"checked_at": "2026-12-07T18:33:17Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -156,7 +156,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:44:22Z",
+"checked_at": "2026-12-07T18:50:27Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -164,25 +164,24 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2021-11-07T01:35:09Z",
-"github_forks": 3002,
+"github_forks": 3026,
 "github_language": "Python",
-"github_open_issues": 4,
-"github_pushed_at": "2026-11-20T22:06:48Z",
-"github_stars": 21645,
+"github_open_issues": 1,
+"github_pushed_at": "2026-12-06T07:26:04Z",
+"github_stars": 21796,
 "github_topic": "mcp-server",
 "homepage": "https://douyin.wtf"
 },
 "slug": "evil0ctal-douyin-tiktok-download-api",
 "sources": [
 {
-"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
-"retrieved_at": "2026-11-30T18:23:44Z",
+"payload_hash": "8584a74eeb55af7dcc16f6675c03502c36c9c3de64924c3f9daa9f2807db7e63",
+"retrieved_at": "2026-12-07T18:28:56Z",
 "system": "github",
 "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API"
 }
 ],
 "tags": [
-"bilibili",
 "crawler",
 "data-collection",
 "douyin",

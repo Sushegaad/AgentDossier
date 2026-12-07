@@ -1,0 +1,23 @@
+{
+ "agent": "res_658593c2dccc97ff",
+ "date": "2026-12-07",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_658593c2dccc97ff_8710c12e",
+ "kind": "self_test",
+ "name": "TransfersCO Fares",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-12-07T18:34:43Z",
+   "errors": [
+    "entries[0]: missing required term 'displayName'",
+    "entries[1]: missing required term 'displayName'"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://www.transfersco.africa/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "transfersco-africa-transfersco-fares"
+}

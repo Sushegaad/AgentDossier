@@ -1,0 +1,130 @@
+{
+"canonical_url": "huggingface.co/spaces/faceonlive/idv-agent",
+"category": "Hugging Face Space",
+"classification": {
+"matched": {
+"technology": [
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [],
+"deployment": "hosted",
+"description": "Self-hosted identity checks for AI agents via MCP and REST",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": 20.96,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 3.9,
+"governance": null,
+"health": 20.0,
+"trust": 16.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 64.6,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"huggingface_space": "FaceOnLive/IDV-Agent"
+},
+"first_seen": "2026-12-07T18:22:40Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_2be8fc349054bf7c",
+"identity": {
+"evidence": [
+"repository_ownership"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:22:40Z",
+"license": null,
+"name": "FaceOnLive IDV-Agent",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"not_checked": "code_host",
+"status": "unknown"
+},
+"ard": {
+"not_checked": "code_host",
+"status": "unknown"
+},
+"mcp": {
+"evidence_url": "https://huggingface.co/spaces/FaceOnLive/IDV-Agent",
+"note": "named in the resource's own description",
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "huggingface.co",
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T18:47:51Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {
+"hf_created_at": "2024-03-01T12:22:10.000Z",
+"hf_last_modified": "2026-12-07T17:41:30.000Z",
+"hf_likes": 413,
+"hf_pinned": true,
+"hf_sdk": "static"
+},
+"slug": "faceonlive-faceonlive-idv-agent",
+"sources": [
+{
+"payload_hash": "1cc9b9ea6acbf85309e9ea71bd5d6a8b89b50474a9141403f7945e9a8a07267e",
+"retrieved_at": "2026-12-07T18:22:40Z",
+"system": "huggingface",
+"url": "https://huggingface.co/spaces/FaceOnLive/IDV-Agent"
+}
+],
+"tags": [
+"static"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 1,
+"protocols": 3,
+"security": 1,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://huggingface.co/spaces/FaceOnLive/IDV-Agent",
+"vendor": "FaceOnLive"
+}

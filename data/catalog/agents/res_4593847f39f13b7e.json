@@ -1,0 +1,143 @@
+{
+"canonical_url": "rakazo.com/blog/digitalocean-sandboxes-and-action-gateway.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Self-hosted Rakazo now supports two parts of DigitalOcean Managed Agents: Harness Runtime sandboxes as bot computers, and Action Gateway as the app catalog behind Integrations.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:blog:digitalocean-sandboxes-and-action-gateway"
+},
+"first_seen": "2026-12-07T18:34:31Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_4593847f39f13b7e",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:34:31Z",
+"license": null,
+"name": "Run Rakazo bots on DigitalOcean sandboxes and connect apps through Action Gateway",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-11-30T00:00:00+00:00",
+"headline": "Run Rakazo bots on DigitalOcean sandboxes and connect apps through Action Gateway",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "rakazo.com (vendor)",
+"summary": "Self-hosted Rakazo now supports two parts of DigitalOcean Managed Agents: Harness Runtime sandboxes as bot computers, and Action Gateway as the app catalog behind Integrations.",
+"tag": "news",
+"url": "https://rakazo.com/blog/digitalocean-sandboxes-and-action-gateway/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:blog:digitalocean-sandboxes-and-action-gateway",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T19:08:25Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-run-rakazo-bots-on-digitalocean-sandboxes-and-connect-apps-through-ac",
+"sources": [
+{
+"payload_hash": "92b061a0652cd00abafc1652b15423ae6f937a8f45a923f10847d6e777acdcef",
+"retrieved_at": "2026-12-07T18:34:31Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_4593847f39f13b7e_30a0e800",
+"checked_on": null,
+"date": "2026-12-07",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_4593847f39f13b7e_30a0e800",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:74d10e447c238460a1bc7aea37ca266c0040c0465c88be6b03eea46fec736d7e",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Run Rakazo bots on DigitalOcean sandboxes and connect apps through Action Gateway's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_4593847f39f13b7e_30a0e800/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/blog/digitalocean-sandboxes-and-action-gateway.md",
+"vendor": "rakazo.com"
+}

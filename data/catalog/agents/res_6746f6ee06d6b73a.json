@@ -24,16 +24,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://www.simular.ai/privacy-policy",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "4f2f15ccd183ce728b12c115d01d8ac9c06fb722cb29078e9b26da563bb38344",
+"next_check": "2026-12-14",
+"payload_hash": "acdbed703bde13a052ffa24ef1aa0f73ab98fe991a4c0ddd5df4d19a8b28f6e2",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:35:57Z",
+"retrieved_at": "2026-12-07T18:41:12Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -50,7 +50,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.86,
+"adoption": 23.87,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -71,7 +71,7 @@
 },
 "data": {
 "components": {
-"adoption": 23.86,
+"adoption": 23.87,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -92,7 +92,7 @@
 },
 "supply_chain": {
 "components": {
-"adoption": 23.86,
+"adoption": 23.87,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -115,7 +115,7 @@
 "external_ids": {
 "github": "simular-ai/Agent-S"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -137,47 +137,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:36Z",
+"last_seen": "2026-12-07T18:22:48Z",
 "license": "Apache-2.0",
 "name": "Agent-S",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T08:39:15Z",
-"headline": "Agent-S release v0.3.12",
+"date": "2026-12-07T13:47:44Z",
+"headline": "Agent-S: Agent S v0.3.17",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## macOS\n\n- Start on your Mac with a local model and a private Linux sandbox. When you need to step away, use **Continue in cloud** to hand off the task to your Sai Computer or Simular Box.\n- Bring multiple agents into a group chat. Open **",
+"summary": "- Group chats can queue handoffs from quoted replies while an agent is busy.\r\n- Group chats show one reply status line and keep typing responsive in long conversations.\r\n- Edit and save email drafts directly in chat, then copy the draft, op",
 "tag": "product_update",
-"url": "https://github.com/simular-ai/Agent-S/releases/tag/v0.3.12"
+"url": "https://github.com/simular-ai/Agent-S/releases/tag/v0.3.17"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-29T23:11:04Z",
-"headline": "Agent-S: Agent S v0.3.11 for macOS and Windows",
+"date": "2026-12-07T03:23:13Z",
+"headline": "Agent-S: Agent S v0.3.16",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## macOS\n\n- Group chats route @mentions to the named agents and use the group description to pick a responder for open-ended messages.\n- Chat activity shows shorter tool descriptions and intermediate replies. The Computer panel remembers it",
+"summary": "## macOS\n\n- Save assignment preferences per group chat and review or clear them from the group header.\n- Choose Wait, Clone, or Steer when a delegated request needs a busy teammate’s reply. Handoffs that can run in the background queue with",
 "tag": "product_update",
-"url": "https://github.com/simular-ai/Agent-S/releases/tag/v0.3.11"
+"url": "https://github.com/simular-ai/Agent-S/releases/tag/v0.3.16"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:29:50Z",
+"checked_at": "2026-12-07T18:34:35Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:48Z",
+"checked_at": "2026-12-07T18:34:34Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:29:50Z",
+"checked_at": "2026-12-07T18:34:36Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -188,19 +188,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-10-09T15:43:12Z",
-"github_forks": 1533,
+"github_forks": 1539,
 "github_language": "Python",
-"github_open_issues": 88,
-"github_pushed_at": "2026-11-30T09:04:16Z",
-"github_stars": 13088,
+"github_open_issues": 87,
+"github_pushed_at": "2026-12-07T15:59:58Z",
+"github_stars": 13135,
 "github_topic": "ai-agents",
 "homepage": "https://www.simular.ai"
 },
 "slug": "simular-ai-agent-s",
 "sources": [
 {
-"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
-"retrieved_at": "2026-11-30T18:17:36Z",
+"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
+"retrieved_at": "2026-12-07T18:22:48Z",
 "system": "github",
 "url": "https://github.com/simular-ai/Agent-S"
 }

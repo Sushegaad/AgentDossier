@@ -1,0 +1,153 @@
+{
+"canonical_url": "github.com/garrytan/gstack",
+"category": "Open-source project",
+"classification": {
+"matched": {
+"technology": [
+"code",
+"coding"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [],
+"deployment": "self-hosted",
+"description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": 29.88,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 1.5,
+"governance": null,
+"health": 20.0,
+"trust": 16.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 73.3,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "garrytan/gstack"
+},
+"first_seen": "2026-12-07T18:22:44Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_89ab2a6b19a926b8",
+"identity": {
+"evidence": [
+"repository_ownership"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:22:44Z",
+"license": "MIT",
+"name": "gstack",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-06T02:25:59Z",
+"headline": "gstack v1.109.0.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## gstack v1.109.0.0\n\n### What's new\n\n- Document daily issue-intake triage, cross-repository `/spec` issue filing, and multi-agent planning guidelines (thanks @ElNeMeR70): - Add a daily issue-intake automation template (`captain/templates/a",
+"tag": "product_update",
+"url": "https://github.com/garrytan/gstack/releases/tag/v1.109.0.0"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-03T21:05:26Z",
+"headline": "gstack v1.107.0.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## gstack v1.107.0.0\n\n### What's new\n\n- **Opt-in `/digital-twin` skill, local E2E verifier, and additive `--add-include` setup:** Added the opt-in `/digital-twin` skill (`dev-tools` pack; install without replacing saved packs via `./setup -",
+"tag": "product_update",
+"url": "https://github.com/garrytan/gstack/releases/tag/v1.107.0.0"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"not_checked": "code_host",
+"status": "unknown"
+},
+"ard": {
+"not_checked": "code_host",
+"status": "unknown"
+},
+"mcp": {
+"not_checked": "code_host",
+"status": "unknown"
+}
+},
+"publisher_domain": "github.com",
+"resource_type": "skill",
+"scope": "public",
+"signals": {
+"github_archived": false,
+"github_created_at": "2026-03-11T21:22:45Z",
+"github_forks": 21261,
+"github_language": "TypeScript",
+"github_open_issues": 46,
+"github_pushed_at": "2026-12-07T18:20:40Z",
+"github_stars": 142809,
+"github_topic": "ai-agents",
+"homepage": null
+},
+"slug": "garrytan-gstack",
+"sources": [
+{
+"payload_hash": "01531df4cb3bf607c2d98c770a22d118430eab87b259d42b49a202ccec706284",
+"retrieved_at": "2026-12-07T18:22:44Z",
+"system": "github",
+"url": "https://github.com/garrytan/gstack"
+}
+],
+"tags": [
+"agent-skills",
+"ai-agents",
+"claude-code",
+"code-review",
+"codex"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 1,
+"protocols": 5,
+"security": null,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://github.com/garrytan/gstack",
+"vendor": "garrytan"
+}
