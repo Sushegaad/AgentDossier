@@ -26,7 +26,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.69,
+"adoption": 26.72,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -40,7 +40,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 69.0,
+"score": 69.1,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -49,7 +49,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.69,
+"adoption": 26.72,
 "docs": 7.0,
 "domain_fit": 94.5,
 "ecosystem": 6.6,
@@ -63,7 +63,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 79.8,
+"score": 79.9,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -74,7 +74,7 @@
 "external_ids": {
 "github": "can1357/oh-my-pi"
 },
-"first_seen": "2026-11-30T18:21:03Z",
+"first_seen": "2026-12-07T18:26:11Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -96,31 +96,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:21:03Z",
+"last_seen": "2026-12-07T18:26:11Z",
 "license": "MIT",
 "name": "oh-my-pi",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T14:24:48Z",
-"headline": "oh-my-pi release v19.4.0",
+"date": "2026-12-07T05:56:19Z",
+"headline": "oh-my-pi release v19.4.8",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## @oh-my-pi/pi-agent-core\n\n### Changed\n\n- Improved context size estimates by using model-specific tokenizers instead of the OpenAI fallback for supported Gemini models, Gemini 4 Argon, Hydrogen, Carbon and Neon (with conservative hard budg",
+"summary": "## @oh-my-pi/pi-agent-core\n\n### Fixed\n\n- Fixed an issue where background job completion notifications and other updates could be lost if a queued follow-up failed to load or was canceled as the agent was stopping ([#22050](https://github.co",
 "tag": "product_update",
-"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.0"
+"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.8"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-29T00:31:19Z",
-"headline": "oh-my-pi release v19.3.0",
+"date": "2026-12-06T20:25:48Z",
+"headline": "oh-my-pi release v19.4.7",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## @oh-my-pi/pi-agent-core\n\n### Added\n\n- Added `Agent.inheritToolDescriptions()` and `Agent.normalizedTools()` so forked agents can reuse their parent’s prompt cache when tool descriptions differ only in wording.\n- Added `CompactionSettings",
+"summary": "## @oh-my-pi/pi-agent-core\n\n### Added\n\n- Added support for a W3C `TRACEPARENT` environment variable: root telemetry spans now join the launching process's trace instead of starting a separate one ([#18494](https://github.com/can1357/oh-my-p",
 "tag": "product_update",
-"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.3.0"
+"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.7"
 },
 {
 "cluster_size": 1,
@@ -147,30 +147,17 @@
 "summary": null,
 "tag": "news",
 "url": "https://doug.sh/posts/tuning-a-local-coding-agent-oh-my-pi/"
-},
-{
-"cluster_size": 1,
-"date": "2026-09-02T17:13:30Z",
-"discussion_url": "https://news.ycombinator.com/item?id=49539332",
-"engagement": 47,
-"headline": "Oh-my-pi – The Harness Playbook",
-"kind": "community",
-"link_confidence": 0.88,
-"outlet": "Hacker News",
-"summary": null,
-"tag": "news",
-"url": "https://stencil.so/blog/harness-playbook"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:29:26Z",
+"checked_at": "2026-12-07T18:34:12Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:25Z",
+"checked_at": "2026-12-07T18:34:10Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -178,7 +165,7 @@
 "evidence_url": "https://omp.sh",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:29:27Z",
+"checked_at": "2026-12-07T18:34:13Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -190,7 +177,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:43:35Z",
+"checked_at": "2026-12-07T18:48:55Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -198,19 +185,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-12-31T14:01:28Z",
-"github_forks": 4686,
+"github_forks": 4770,
 "github_language": "TypeScript",
-"github_open_issues": 1333,
-"github_pushed_at": "2026-11-30T18:11:07Z",
-"github_stars": 40219,
+"github_open_issues": 1308,
+"github_pushed_at": "2026-12-07T18:06:19Z",
+"github_stars": 40687,
 "github_topic": "ai-agent",
 "homepage": "https://omp.sh"
 },
 "slug": "can1357-oh-my-pi",
 "sources": [
 {
-"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
-"retrieved_at": "2026-11-30T18:21:03Z",
+"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
+"retrieved_at": "2026-12-07T18:26:11Z",
 "system": "github",
 "url": "https://github.com/can1357/oh-my-pi"
 }

@@ -20,7 +20,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 25.48,
+"adoption": 25.49,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 2.7,
@@ -45,7 +45,7 @@
 "external_ids": {
 "github": "slopus/happy"
 },
-"first_seen": "2026-11-30T18:17:31Z",
+"first_seen": "2026-12-07T18:22:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -67,10 +67,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:31Z",
+"last_seen": "2026-12-07T18:22:44Z",
 "license": "MIT",
 "name": "happy",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-07T03:36:45Z",
+"headline": "Happy CLI v1.2.8",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "- `happy auth login` now starts the background daemon, so the computer shows up in the app right after you log in.\n- Claude model chip (#2127): the CLI reports the current model, `--model` reaches local Claude, and the session scanner honou",
+"tag": "product_update",
+"url": "https://github.com/slopus/happy/releases/tag/cli-1.2.8"
+},
 {
 "cluster_size": 1,
 "date": "2026-10-09T08:00:27Z",
@@ -81,33 +92,22 @@
 "summary": "- **Offline reconnect fix:** a session started while the Happy server was unreachable now receives messages, Stop and kill from the app after it reconnects (acp, gemini, agy, openclaw). Thanks @rophy (#1858, fixes #1857).\n- **Agent SDK 0.3.",
 "tag": "product_update",
 "url": "https://github.com/slopus/happy/releases/tag/cli-1.2.6-beta.1"
-},
-{
-"cluster_size": 1,
-"date": "2026-10-09T02:43:05Z",
-"headline": "Happy CLI v1.2.6-beta.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## Happy CLI v1.2.6-beta.0\n\n- **Opus 5.5 in app-started sessions**: the Claude Agent SDK floor is raised to `^0.3.283` (bundled Claude Code 2.1.283). Older bundled Claude Code (below 2.1.280) rejects Opus 5.5 with an API 400. (#1881)\n- **Cl",
-"tag": "product_update",
-"url": "https://github.com/slopus/happy/releases/tag/cli-1.2.6-beta.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:55Z",
+"checked_at": "2026-12-07T18:33:32Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:52Z",
+"checked_at": "2026-12-07T18:33:31Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:28:55Z",
+"checked_at": "2026-12-07T18:33:32Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -118,19 +118,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-07-18T05:53:18Z",
-"github_forks": 2153,
+"github_forks": 2174,
 "github_language": "Swift",
-"github_open_issues": 1113,
-"github_pushed_at": "2026-11-30T08:34:29Z",
-"github_stars": 24911,
+"github_open_issues": 1139,
+"github_pushed_at": "2026-12-07T13:20:43Z",
+"github_stars": 24999,
 "github_topic": "ai-agents",
 "homepage": "https://happy.engineering/"
 },
 "slug": "slopus-happy",
 "sources": [
 {
-"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
-"retrieved_at": "2026-11-30T18:17:31Z",
+"payload_hash": "01531df4cb3bf607c2d98c770a22d118430eab87b259d42b49a202ccec706284",
+"retrieved_at": "2026-12-07T18:22:44Z",
 "system": "github",
 "url": "https://github.com/slopus/happy"
 }

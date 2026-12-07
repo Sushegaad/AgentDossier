@@ -1,0 +1,131 @@
+{
+"canonical_url": "kami.tw93.fun/.well-known/mcp/server-card.json",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": null,
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:kami.tw93.fun:mcp-card"
+},
+"first_seen": "2026-12-07T18:33:51Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_71e5cf88621f9f9d",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:33:51Z",
+"license": null,
+"name": "Kami Server Card",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:kami.tw93.fun:mcp-card",
+"manifest_url": "https://kami.tw93.fun/.well-known/ai-catalog.json",
+"media_type": "application/json",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "kami.tw93.fun",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T19:06:59Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "kami-tw93-fun-kami-server-card",
+"sources": [
+{
+"payload_hash": "954be102f1f8dc3c654e3d1c4e2e84fc57859fec1a39454c52ed7e3d96dfa2ec",
+"retrieved_at": "2026-12-07T18:33:51Z",
+"system": "ard",
+"url": "https://kami.tw93.fun/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_71e5cf88621f9f9d_7e8eddda",
+"checked_on": null,
+"date": "2026-12-07",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_71e5cf88621f9f9d_7e8eddda",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:d7a1b86b115b71a59301a60f27eda48a0d1993c4b654379ecaeb32b8ecec491b",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Kami Server Card's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_71e5cf88621f9f9d_7e8eddda/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://kami.tw93.fun/.well-known/mcp/server-card.json",
+"vendor": "kami.tw93.fun"
+}

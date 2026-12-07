@@ -1,10 +1,10 @@
 {
   "version": "incident-source-check-1.0",
-  "checked_on": "2026-11-30",
-  "incidents_checked": 27,
-  "sources_checked": 42,
+  "checked_on": "2026-12-07",
+  "incidents_checked": 31,
+  "sources_checked": 46,
   "summary": {
-    "ok": 35,
+    "ok": 39,
     "moved": 0,
     "gone": 1,
     "unverified": 6,
@@ -183,9 +183,8 @@
     "TR-2026-023": [
       {
         "url": "https://www.darkreading.com/cloud-security/agentcorruption-aws-environments-at-risk-single-prompt",
-        "status": "unverified",
-        "http": 403,
-        "error": "HTTP 403"
+        "status": "ok",
+        "http": 200
       },
       {
         "url": "https://thenextweb.com/news/aws-agentcore-zenity-agentcorruption-one-prompt-agents",
@@ -281,6 +280,35 @@
     "TR-2026-033": [
       {
         "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+        "status": "ok",
+        "http": 200
+      }
+    ],
+    "TR-2026-034": [
+      {
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "status": "ok",
+        "http": 200
+      }
+    ],
+    "TR-2026-035": [
+      {
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+        "status": "unverified",
+        "http": 403,
+        "error": "HTTP 403"
+      }
+    ],
+    "TR-2026-036": [
+      {
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "status": "ok",
+        "http": 200
+      }
+    ],
+    "TR-2026-037": [
+      {
+        "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
         "status": "ok",
         "http": 200
       }

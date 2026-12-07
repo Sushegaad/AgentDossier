@@ -1,0 +1,19 @@
+{
+ "agent": "res_3ef2055980565af7",
+ "date": "2026-12-07",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_3ef2055980565af7_a3447f39",
+ "kind": "self_test",
+ "name": "Gong MCP Server",
+ "protocols": {
+  "ard": {
+   "identifier": "urn:air:gong.io:server:mcp",
+   "manifest_url": "https://www.gong.io:443/.well-known/ard.json",
+   "media_type": "application/mcp-server+json",
+   "parser_version": "ard-0.91",
+   "status": "verified",
+   "trust_manifest": "absent"
+  }
+ },
+ "slug": "gong-io-gong-mcp-server"
+}

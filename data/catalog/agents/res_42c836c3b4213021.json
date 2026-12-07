@@ -22,16 +22,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://career-ops.org/privacy",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "220dd33f1290dbeab90e8be0fab4020d05bea617aa33a55513931ed28847f0f3",
+"next_check": "2026-12-14",
+"payload_hash": "0f9d60f648fd7292cdd5ada6f37e5cffcca9e4d31b2a3e69074fc0ee2e7aacf7",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:33:55Z",
+"retrieved_at": "2026-12-07T18:39:05Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -48,7 +48,7 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 28.59,
+"adoption": 28.63,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -62,14 +62,14 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 70.6,
+"score": 70.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "technology": {
 "components": {
-"adoption": 28.59,
+"adoption": 28.63,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -83,7 +83,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.9,
+"score": 76.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -92,7 +92,7 @@
 "external_ids": {
 "github": "career-ops-hq/career-ops"
 },
-"first_seen": "2026-11-30T18:21:03Z",
+"first_seen": "2026-12-07T18:26:11Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -121,47 +121,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:21:03Z",
+"last_seen": "2026-12-07T18:26:11Z",
 "license": "MIT",
 "name": "career-ops",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-10T18:29:09Z",
-"headline": "career-ops: web: v0.18.0",
+"date": "2026-12-01T12:40:08Z",
+"headline": "career-ops: web: v0.19.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## [0.18.0](https://github.com/career-ops-hq/career-ops/compare/web-v0.17.0...web-v0.18.0) (2026-11-10)\n\n\n### Features\n\n* **cli:** Add Oh My Pi (omp) host support ([#5804](https://github.com/career-ops-hq/career-ops/issues/5804)) ([b273441]",
+"summary": "## [0.19.0](https://github.com/career-ops-hq/career-ops/compare/web-v0.18.0...web-v0.19.0) (2026-12-01)\n\n\n### Features\n\n* **application-details:** add Role Change Radar ([#7234](https://github.com/career-ops-hq/career-ops/issues/7234)) ([b1",
 "tag": "product_update",
-"url": "https://github.com/career-ops-hq/career-ops/releases/tag/web-v0.18.0"
+"url": "https://github.com/career-ops-hq/career-ops/releases/tag/web-v0.19.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-10T18:29:03Z",
-"headline": "career-ops v1.40.0: No Silent Drops",
+"date": "2026-12-01T12:40:01Z",
+"headline": "career-ops v1.41.0: Keep the Receipts",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "<!-- co:release-notes:career-ops-v1.40.0 -->\nThis release is about saying what career-ops did not read or did not keep. A board it read only in part is logged `partial` instead of `reachable`, a template tag the PDF renderer drops gets a wa",
+"summary": "<!-- co:release-notes:career-ops-v1.41.0 -->\nA job posting is a promise nobody keeps a copy of. This release keeps the copy: it checks the posting before you spend time on it, and reads your contract against it before you sign.\n\n### What's",
 "tag": "product_update",
-"url": "https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.40.0"
+"url": "https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.41.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:07Z",
+"checked_at": "2026-12-07T18:32:46Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:06Z",
+"checked_at": "2026-12-07T18:32:45Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:28:07Z",
+"checked_at": "2026-12-07T18:32:47Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -171,7 +171,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:42:53Z",
+"checked_at": "2026-12-07T18:48:26Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -179,19 +179,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-04T18:21:18Z",
-"github_forks": 15660,
+"github_forks": 15909,
 "github_language": "JavaScript",
-"github_open_issues": 464,
-"github_pushed_at": "2026-11-30T18:16:24Z",
-"github_stars": 85725,
+"github_open_issues": 617,
+"github_pushed_at": "2026-12-07T15:17:43Z",
+"github_stars": 87144,
 "github_topic": "ai-agent",
 "homepage": "https://career-ops.org"
 },
 "slug": "career-ops-hq-career-ops",
 "sources": [
 {
-"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
-"retrieved_at": "2026-11-30T18:21:03Z",
+"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
+"retrieved_at": "2026-12-07T18:26:11Z",
 "system": "github",
 "url": "https://github.com/career-ops-hq/career-ops"
 }

@@ -1,0 +1,184 @@
+{
+"canonical_url": "aiengineeringfromscratch.com/openapi.json",
+"capabilities": [
+"getPublicRepresentationV1",
+"getAgentIndex",
+"getSitemap",
+"getCourseLesson",
+"getLesson",
+"getCertification",
+"searchCurriculumV1",
+"searchSiteV1",
+"readResourceV1",
+"getApiIndexV1",
+"getOpenApiDocument",
+"getMcpServerManifest"
+],
+"category": null,
+"classification": {
+"matched": {
+"technology": [
+"api",
+"github",
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Read-only, public machine-readable resources for the AI Engineering from Scratch curriculum. Lesson source remains canonical in the GitHub repository. No authentication is required. REST uses /api/v1/ and X-API-Version: 1. Additive changes preserve v1; breaking changes require a new major path. Retirement requires a migration guide and RFC 9745 Deprecation and RFC 8594 Sunset headers with at least 90 days notice. See /docs for quotas and MCP transport details. Platform errors may be non-JSON and omit application headers; honor Retry-After when present.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": null,
+"docs": 10.0,
+"domain_fit": 71.3,
+"ecosystem": 8.5,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.713,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 37.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:aiengineeringfromscratch.com:api:public-resources"
+},
+"first_seen": "2026-12-07T18:32:45Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_2b491c9a596ea39d",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:32:45Z",
+"license": null,
+"name": "AI Engineering from Scratch public resources",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:aiengineeringfromscratch.com:api:public-resources",
+"manifest_url": "https://aiengineeringfromscratch.com/.well-known/ard.json",
+"media_type": "application/vnd.oai.openapi+json",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent"
+},
+"mcp": {
+"evidence_url": "https://aiengineeringfromscratch.com/openapi.json",
+"note": "named in the resource's own description",
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "aiengineeringfromscratch.com",
+"representative_queries": [
+"search a free AI engineering course for lessons on fine-tuning",
+"list AI engineering lessons and projects with their source links",
+"get the original Markdown of an AI engineering lesson"
+],
+"resource_type": "api",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T19:06:00Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "aiengineeringfromscratch-com-ai-engineering-from-scratch-public-resources",
+"sources": [
+{
+"payload_hash": "76bd6f0d70e98af78aa14b74261cfa4797964f0d7f024b4bb8e8c568bdbefcbe",
+"retrieved_at": "2026-12-07T18:32:45Z",
+"system": "ard",
+"url": "https://aiengineeringfromscratch.com/.well-known/ard.json"
+}
+],
+"tags": [
+"ai-engineering",
+"course",
+"openapi"
+],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_2b491c9a596ea39d_6ba0bfce",
+"checked_on": null,
+"date": "2026-12-07",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_2b491c9a596ea39d_6ba0bfce",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:e285c4fbaa4eabd5b16ceac6b13c9acb291da9198fd2299686a00ba60a7468d0",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of AI Engineering from Scratch public resources's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_2b491c9a596ea39d_6ba0bfce/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://aiengineeringfromscratch.com/openapi.json",
+"vendor": "aiengineeringfromscratch.com"
+}

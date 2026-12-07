@@ -1,5 +1,5 @@
 {
-"canonical_url": "avioverse.aero/regulations",
+"canonical_url": "avioverse.aero/docs/claude-and-chatgpt",
 "capabilities": [],
 "category": "MCP server",
 "classification": {
@@ -19,16 +19,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "Vendor-claimed (vendor page, 2026-11-30)",
+"display": "Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://avioverse.aero/legal/privacy",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "da324dece7b3a7e8ddcfc47ecd8f765be60d650e4111bb60b52dde93eb59755c",
+"next_check": "2026-12-14",
+"payload_hash": "25147ffa1a60264292bcaafa7c3a961983679480b01c01720ed44b7457c2a148",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:33:47Z",
+"retrieved_at": "2026-12-07T18:39:03Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -45,16 +45,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://avioverse.aero/security",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "db07e50072a610f852963dc3b04af95d32ca2a723b6b3b55da4e14ef6830adce",
+"next_check": "2026-12-14",
+"payload_hash": "602461ab7b398db904ba08e20dff28bdbef79d13c1be60506371f7df6e972978",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:33:47Z",
+"retrieved_at": "2026-12-07T18:39:03Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -66,7 +66,7 @@
 }
 ],
 "deployment": null,
-"description": "EASA regulations with AMC and GM, and EASA definitions, read-only, each with its page to cite",
+"description": "EASA, FAA and EMAR rules, ADs, SIBs, TCDS and service difficulty reports; read-only; Avioverse Pro",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "technology": {
@@ -96,7 +96,7 @@
 "external_ids": {
 "mcp_registry": "aero.avioverse/library"
 },
-"first_seen": "2026-11-30T18:16:07Z",
+"first_seen": "2026-12-07T18:21:37Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -118,19 +118,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:16:07Z",
+"last_seen": "2026-12-07T18:21:37Z",
 "license": null,
-"name": "Avioverse EASA library",
-"news": [],
+"name": "Avioverse",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-10-29T00:00:00+00:00",
+"headline": "From Excel and Word to Avioverse",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "avioverse.aero (vendor)",
+"summary": "The forms, templates and tables an aviation organisation already uses can become shared work in Avioverse, from registers and trackers to risks and SPIs.",
+"tag": "news",
+"url": "https://avioverse.aero/articles/from-excel-and-word-to-avioverse"
+},
+{
+"cluster_size": 1,
+"date": "2026-10-24T00:00:00+00:00",
+"headline": "Why Avioverse Starts With Your Own Email",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "avioverse.aero (vendor)",
+"summary": "Avioverse starts on a personal account, and companies can run it on company accounts only. Why a personal subscription is not a Part-IS finding, and who owns the AI.",
+"tag": "opinion",
+"url": "https://avioverse.aero/articles/why-avioverse-starts-with-your-own-email"
+}
+],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:01Z",
+"checked_at": "2026-12-07T18:32:41Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:27:55Z",
+"checked_at": "2026-12-07T18:32:36Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -139,12 +162,12 @@
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://avioverse.aero/mcp"
+"url": "https://mcp.avioverse.aero/mcp"
 }
 ],
 "server_name": "aero.avioverse/library",
 "status": "claimed",
-"version": "1.0.0",
+"version": "2.0.0",
 "via": "mcp_registry"
 }
 },
@@ -153,25 +176,25 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:39:38Z",
+"checked_at": "2026-12-07T18:44:52Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "mcp_packages": 0,
-"mcp_registry_published_at": "2026-11-22T16:11:46.424862Z",
+"mcp_registry_published_at": "2026-12-02T08:55:11.240208Z",
 "mcp_registry_status": "active",
-"mcp_registry_updated_at": "2026-11-22T16:11:46.424862Z",
+"mcp_registry_updated_at": "2026-12-02T08:55:11.240208Z",
 "mcp_transports": [
 "streamable-http"
 ]
 },
-"slug": "avioverse-aero-avioverse-easa-library",
+"slug": "avioverse-aero-avioverse",
 "sources": [
 {
-"payload_hash": "181375c52de5b0d4d0045e22e42443a37b07e4616e94781c29f5cbfde6213f1a",
-"retrieved_at": "2026-11-30T18:16:07Z",
+"payload_hash": "1249560b82c3b94710d3973d4245729dfd18ef246ee20e7c484750604a1e6089",
+"retrieved_at": "2026-12-07T18:21:37Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=aero.avioverse/library"
 }
@@ -188,6 +211,6 @@
 "traces": 5,
 "vendor_compliance": 4
 },
-"url": "https://avioverse.aero/regulations",
+"url": "https://avioverse.aero/docs/claude-and-chatgpt",
 "vendor": "avioverse.aero"
 }

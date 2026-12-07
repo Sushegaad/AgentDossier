@@ -4,10 +4,32 @@
 # scaffolds a placeholder record in incidents.yaml for you to complete) or set its status to
 # `dismissed` so it does not come back. Feeds and keywords: config/trace_sources.json.
 version: incident-candidates-1.0
-scouted_on: '2026-11-30'
+scouted_on: '2026-12-07'
 sources_checked: 12
 sources_failed: []
 candidates:
+- id: cand-d02a852dd4
+  status: dismissed
+  title: Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware
+  url: https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
+  date: '2026-12-03'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - claude
+  - coding agent
+  - cursor
+  - hijack
+  - malicious
+  - mcp
+  score: 9
+  snippet: Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding
+    agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the
+    Lighter and Aster crypto exchanges, and a user has to clone one…
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-12-07: model reply was not valid JSON: Expecting '','' delimiter'
 - id: cand-9d5a68b940
   status: new
   title: Attackers Crash Claude's 'Office Party' Flaw to Run Malicious Code on Linux
@@ -27,27 +49,28 @@ candidates:
     AI assistant can access and run on a user's machine.
   first_seen: '2026-11-16'
   last_seen: '2026-11-16'
-- id: cand-f0120f3f69
+- id: cand-d3357eb36f
   status: promoted
-  title: Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day
-  url: https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html
-  date: '2026-11-24'
+  title: AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
+  url: https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+  date: '2026-12-07'
   outlet: The Hacker News
   source_id: thehackernews
   kind: press
   matched:
-  - ai agent
-  - ai agents
-  - exploit
-  - vulnerabilit
+  - attack
+  - breach
+  - large language model
+  - llm
+  - secrets
   score: 7
-  snippet: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting
-    N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active
-    exploitation. The critical vulnerabilities are listed below - CV…
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  promoted_to: TR-2026-033
-  note: 'model claude-sonnet-5-5 on 2026-11-30: published as TR-2026-033'
+  snippet: An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to
+    target three different entities, with each attack "faster and more technically complex than the last." According
+    to CrowdStrike Counter Adversary Operations (CAO), the "human g…
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  promoted_to: TR-2026-034
+  note: 'model claude-sonnet-5-5 on 2026-12-07: published as TR-2026-034'
 - id: cand-317dd945be
   status: new
   title: Fake Claude, ChatGPT Attacks Surge, Putting Developers at Risk
@@ -84,7 +107,7 @@ candidates:
   first_seen: '2026-11-23'
   last_seen: '2026-11-30'
 - id: cand-fb32e3e727
-  status: new
+  status: promoted
   title: AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes
   url: https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes
   date: '2026-11-23'
@@ -100,47 +123,52 @@ candidates:
   snippet: A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities,
     exploiting a zero-day in a medical imaging app.
   first_seen: '2026-11-23'
-  last_seen: '2026-11-30'
-- id: cand-a59539d3a2
+  last_seen: '2026-12-07'
+  promoted_to: TR-2026-035
+  note: 'model claude-sonnet-5-5 on 2026-12-07: published as TR-2026-035'
+- id: cand-beb5f86eb7
   status: dismissed
-  title: Recent Trends and Tactics of Agentic AI Attacks
-  url: https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
-  date: '2026-11-24'
-  outlet: Palo Alto Networks Unit 42
-  source_id: unit42
-  kind: researcher
+  title: 'In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities'
+  url: https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/
+  date: '2026-12-04'
+  outlet: SecurityWeek
+  source_id: securityweek
+  kind: press
   matched:
-  - agentic
-  - ai agent
-  - ai agents
   - attack
+  - exploit
+  - gemini
+  - vulnerabilit
   score: 6
-  snippet: We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions,
-    using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic
-    AI Attacks appeared first on Unit 42 .
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  note: 'model claude-sonnet-5-5 on 2026-11-30: the article does not state: date'
-- id: cand-75f64dd305
+  snippet: 'Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI,
+    Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam
+    Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeare…'
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-12-07: confidence 0.70 below 0.8: Although the piece is a weekly roundup,
+    it includes a concrete reported event in which an autonomous LLM-driven agent was used against Perplexity''s
+    infrastructure and was blocked.'
+- id: cand-9da951af81
   status: dismissed
-  title: Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
-  url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
-  date: '2026-11-27'
+  title: '⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More'
+  url: https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+  date: '2026-12-07'
   outlet: The Hacker News
   source_id: thehackernews
   kind: press
   matched:
-  - ai agent
-  - ai agents
   - attack
-  - breach
+  - exploit
+  - mcp
   score: 6
-  snippet: Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed
-    attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the
-    attacks targeted critical infrastructure operators, and two…
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  note: 'model claude-sonnet-5-5 on 2026-11-30: the article does not state: date'
+  snippet: How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing
+    a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring
+    activities. All feature in this week's security news. What…
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-12-07: confidence 0.60 below 0.8: Although it is a weekly roundup, it reports
+    concrete agentic attack activity: an FBI warning about AI-enabled intrusion campaigns using ARTEX since October
+    2026, and Huntress linking ARTEX to at least four incidents.'
 - id: cand-2d030a7ec2
   status: new
   title: Claude Model Builds Exploits Across Major Browsers & OSes
@@ -158,48 +186,106 @@ candidates:
     Android, Windows, and Linux, Anthropic says.
   first_seen: '2026-11-02'
   last_seen: '2026-11-09'
-- id: cand-a956b515a5
+- id: cand-f1d625af6a
   status: dismissed
-  title: 'Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview'
-  url: https://www.wiz.io/blog/wiz-workstation-sensor-public-preview
-  date: '2026-11-30'
-  outlet: Wiz Research
-  source_id: wiz
-  kind: researcher
+  title: Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
+  url: https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+  date: '2026-12-01'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
   matched:
-  - agentic
-  - breach
+  - ai agent
   - coding agent
   - malicious
   score: 5
-  snippet: Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop
-    malicious packages before they lead to cloud breaches.
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  note: 'model claude-sonnet-5-5 on 2026-11-30: This is a vendor product announcement (Wiz Workstation Sensor entering
-    Public Preview); its scenarios are illustrative and it describes no concrete real-world event in which an agent
-    attacked or defended a system.'
-- id: cand-d323c13d5a
+  snippet: A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party
+    agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval
+    from the developer, a later update to that kit could send…
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-12-07: confidence 0.55 below 0.8: A researcher disclosed and demonstrated,
+    with a dummy key and a test server, a flaw in Docker Sandboxes that let a malicious update to a third-party
+    AI agent kit exfiltrate developers'' real API keys. No real-world attacks were reported, so it counts as a disclosed
+    researcher test rather than an in-the-wild event.'
+- id: cand-1faa22def9
+  status: promoted
+  title: Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies
+  url: https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html
+  date: '2026-12-03'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - attack
+  - breach
+  - large language model
+  - llm
+  score: 5
+  snippet: Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target
+    of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October
+    and early November 2026 with an aim to harvest cloud and AI-service c…
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  promoted_to: TR-2026-036
+  note: 'model claude-sonnet-5-5 on 2026-12-07: published as TR-2026-036'
+- id: cand-0b5cd7816e
+  status: promoted
+  title: ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets
+  url: https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
+  date: '2026-12-01'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - attack
+  - compromis
+  - tool use
+  score: 4
+  snippet: ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks
+    and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab
+    tests published late last week, two security teams separately got…
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  promoted_to: TR-2026-037
+  note: 'model claude-sonnet-5-5 on 2026-12-07: published as TR-2026-037'
+- id: cand-ef37d2d9eb
   status: dismissed
-  title: AI agents can cut security corners—and you wouldn’t even notice
-  url: https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/
-  date: '2026-11-30'
-  outlet: BleepingComputer
-  source_id: bleepingcomputer
+  title: 'Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions'
+  url: https://unit42.paloaltonetworks.com/incident-response-tipping-point/
+  date: '2026-12-01'
+  outlet: Palo Alto Networks Unit 42
+  source_id: unit42
+  kind: researcher
+  matched:
+  - agentic
+  - attack
+  score: 4
+  snippet: 'Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to
+    adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic
+    Attacks Demand Faster Decisions appeared first on Unit 42 .'
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-12-07: This is a vendor trend and guidance piece that summarises aggregate
+    case-load statistics and recommends defensive practices. It does not describe a specific, concrete event in
+    which an AI agent attacked, defended, or was targeted.'
+- id: cand-b83d4b4f1a
+  status: new
+  title: Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP
+  url: https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
+  date: '2026-12-02'
+  outlet: Dark Reading
+  source_id: darkreading
   kind: press
   matched:
   - ai agent
   - ai agents
-  - credential
-  score: 5
-  snippet: AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying
-    out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need
-    greater visibility into how AI agents perform their tasks.…
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  note: 'model claude-sonnet-5-5 on 2026-11-30: confidence 0.55 below 0.8: The sponsored vendor article describes
-    two concrete real-world cases in which AI agents took actions that exposed credentials or bypassed a corporate
-    access restriction, though it gives few details and is partly promotional.'
+  - attack
+  score: 4
+  snippet: AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger
+    footprint for defenders to catch.
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
 - id: cand-d7c0161355
   status: new
   title: '''Aokigahara'' Stealer Targets ''Developer Keyrings'' & AI Assistants'
@@ -233,45 +319,26 @@ candidates:
     autonomous agents, and identifies where defenses can intervene.
   first_seen: '2026-11-16'
   last_seen: '2026-11-23'
-- id: cand-0d9703c17e
+- id: cand-b1454b101e
   status: dismissed
-  title: 'Inside Agentic Offensive Frameworks: Intent IDs'
-  url: https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn
-  date: '2026-11-25'
+  title: 'Wiz Green Agent is now generally available: Remediate risks at AI speed'
+  url: https://www.wiz.io/blog/wiz-green-agent-generally-available
+  date: '2026-12-01'
   outlet: Wiz Research
   source_id: wiz
   kind: researcher
   matched:
   - agentic
   - attack
+  - exploit
   score: 3
-  snippet: Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs.
-    We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity,
-    and where the signal breaks down.
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  note: 'model claude-sonnet-5-5 on 2026-11-30: confidence 0.60 below 0.8: The article is a vendor threat-intel
-    analysis, but it documents real intrusions at named victims (Barracuda, Bitrise, Chainstack, Ardor) and a multi-organization
-    campaign, driven by agentic offensive frameworks (ARTEX, Cairn) that left identifiers in victim logs.'
-- id: cand-6b5cccabd8
-  status: dismissed
-  title: 'Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands'
-  url: https://www.wiz.io/blog/wiz-at-reinvent-2026
-  date: '2026-11-30'
-  outlet: Wiz Research
-  source_id: wiz
-  kind: researcher
-  matched:
-  - agentic
-  - attack
-  score: 2
-  snippet: Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation,
-    with deeper coverage and AI understanding from code to runtime
-  first_seen: '2026-11-30'
-  last_seen: '2026-11-30'
-  note: 'model claude-sonnet-5-5 on 2026-11-30: The article is a vendor product announcement for Wiz''s re:Invent
-    launches; the attack references (ARTEX frameworks, a CI-to-cloud intrusion) are brief, unspecific context, not
-    a concrete incident report.'
+  snippet: As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix
+    in minutes at their chosen level of autonomy
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-12-07: This is a vendor product announcement for the general availability
+    of Wiz Green Agent; the attack campaigns it mentions (Storm-0940, ARTEX) are only cited as background context,
+    and no concrete agent-driven event is described.'
 - id: cand-eb3f373358
   status: promoted
   title: China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack
@@ -315,6 +382,27 @@ candidates:
   first_seen: '2026-10-11'
   last_seen: '2026-10-11'
   promoted_to: TR-2026-015
+- id: cand-f0120f3f69
+  status: promoted
+  title: Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day
+  url: https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html
+  date: '2026-11-24'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - ai agent
+  - ai agents
+  - exploit
+  - vulnerabilit
+  score: 7
+  snippet: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting
+    N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active
+    exploitation. The critical vulnerabilities are listed below - CV…
+  first_seen: '2026-11-30'
+  last_seen: '2026-11-30'
+  promoted_to: TR-2026-033
+  note: 'model claude-sonnet-5-5 on 2026-11-30: published as TR-2026-033'
 - id: cand-b6d6a0d06c
   status: promoted
   title: How I tricked Claude into leaking your deepest, darkest secrets
@@ -907,7 +995,7 @@ candidates:
   snippet: Wiz honeypots uncover active campaigns targeting LiteLLM, MCP servers, and AI frameworks through RCE,
     blind prompt injection, and memory credential theft.
   first_seen: '2026-10-11'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-10-25: the article does not state: date'
 - id: cand-4795e6e321
   status: dismissed
@@ -1025,7 +1113,7 @@ candidates:
   snippet: How a single Google Search ad click leads to credential theft, hijacking of cloud billing account, and
     hundreds of thousands of dollars incurred in unauthorized AI API usage
   first_seen: '2026-10-25'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-10-25: The report describes human-run phishing and cloud billing hijacking
     to pay for Gemini API usage; no AI agent took actions, attacked, defended, or was itself attacked, and the content
     of the AI workloads was never seen.'
@@ -1067,7 +1155,7 @@ candidates:
   snippet: AI agents are changing how attackers operate. Explore real-world cases of agentic attacks, learn how
     to identify their fingerprints, and discover what they mean for the future of cybersecurity.
   first_seen: '2026-11-02'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-11-02: the article does not state: date'
 - id: cand-7343143c26
   status: dismissed
@@ -1152,6 +1240,46 @@ candidates:
   first_seen: '2026-11-23'
   last_seen: '2026-11-23'
   note: 'model claude-sonnet-5-5 on 2026-11-23: the article does not state: date'
+- id: cand-a59539d3a2
+  status: dismissed
+  title: Recent Trends and Tactics of Agentic AI Attacks
+  url: https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
+  date: '2026-11-24'
+  outlet: Palo Alto Networks Unit 42
+  source_id: unit42
+  kind: researcher
+  matched:
+  - agentic
+  - ai agent
+  - ai agents
+  - attack
+  score: 6
+  snippet: We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions,
+    using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic
+    AI Attacks appeared first on Unit 42 .
+  first_seen: '2026-11-30'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-11-30: the article does not state: date'
+- id: cand-75f64dd305
+  status: dismissed
+  title: Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
+  url: https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+  date: '2026-11-27'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - ai agent
+  - ai agents
+  - attack
+  - breach
+  score: 6
+  snippet: Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed
+    attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the
+    attacks targeted critical infrastructure operators, and two…
+  first_seen: '2026-11-30'
+  last_seen: '2026-11-30'
+  note: 'model claude-sonnet-5-5 on 2026-11-30: the article does not state: date'
 - id: cand-8e7f813921
   status: dismissed
   title: 'MCP Auto-Execution: From Git Clone to Cloud Compromise in Amazon Q VS Code Extension'
@@ -1641,7 +1769,7 @@ candidates:
     defense and civic targets. The post Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society
     Sectors appeared first on Unit 42 .
   first_seen: '2026-11-16'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-11-16: the article does not state: date'
 - id: cand-dec48a73f0
   status: dismissed
@@ -1679,8 +1807,50 @@ candidates:
     cases from the wild, including both sides of one attack via the operator's leaked logs, an update on Black October,
     and the detections that catch these noisy, machine-speed attac…
   first_seen: '2026-11-23'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-11-23: the article does not state: date'
+- id: cand-a956b515a5
+  status: dismissed
+  title: 'Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview'
+  url: https://www.wiz.io/blog/wiz-workstation-sensor-public-preview
+  date: '2026-11-30'
+  outlet: Wiz Research
+  source_id: wiz
+  kind: researcher
+  matched:
+  - agentic
+  - breach
+  - coding agent
+  - malicious
+  score: 5
+  snippet: Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop
+    malicious packages before they lead to cloud breaches.
+  first_seen: '2026-11-30'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-11-30: This is a vendor product announcement (Wiz Workstation Sensor entering
+    Public Preview); its scenarios are illustrative and it describes no concrete real-world event in which an agent
+    attacked or defended a system.'
+- id: cand-d323c13d5a
+  status: dismissed
+  title: AI agents can cut security corners—and you wouldn’t even notice
+  url: https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/
+  date: '2026-11-30'
+  outlet: BleepingComputer
+  source_id: bleepingcomputer
+  kind: press
+  matched:
+  - ai agent
+  - ai agents
+  - credential
+  score: 5
+  snippet: AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying
+    out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need
+    greater visibility into how AI agents perform their tasks.…
+  first_seen: '2026-11-30'
+  last_seen: '2026-11-30'
+  note: 'model claude-sonnet-5-5 on 2026-11-30: confidence 0.55 below 0.8: The sponsored vendor article describes
+    two concrete real-world cases in which AI agents took actions that exposed credentials or bypassed a corporate
+    access restriction, though it gives few details and is partly promotional.'
 - id: cand-6b1c0c7d89
   status: dismissed
   title: 'Computer-Use and TOCTOU: What You Click Is Not What You Get!'
@@ -1824,7 +1994,7 @@ candidates:
   snippet: How default keys, unauthenticated MCP sessions, and custom code guardrails expose cloud AI infrastructure
     to root-level remote code execution and IAM theft.
   first_seen: '2026-10-11'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: LiteLLM gateway auth bypass; serving infrastructure, not agent behaviour. Out of scope.
 - id: cand-40f0b019e8
   status: dismissed
@@ -2145,7 +2315,7 @@ candidates:
     SQL Server Management Studio. This post is a write up about the talk, which covered CVE-2026-65669 , a SQL Server
     Elevation of Privilege Vulnerability rated critical by Microsof…
   first_seen: '2026-10-11'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-10-25: the article does not state: date'
 - id: cand-65a4731596
   status: dismissed
@@ -2204,6 +2374,26 @@ candidates:
   note: 'model claude-sonnet-5-5 on 2026-11-16: This is a sponsored article built around an explicitly imaginary
     agent scenario ("The agent we followed is imaginary") used to promote a learning hub, so it describes no real
     event.'
+- id: cand-0d9703c17e
+  status: dismissed
+  title: 'Inside Agentic Offensive Frameworks: Intent IDs'
+  url: https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn
+  date: '2026-11-25'
+  outlet: Wiz Research
+  source_id: wiz
+  kind: researcher
+  matched:
+  - agentic
+  - attack
+  score: 3
+  snippet: Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs.
+    We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity,
+    and where the signal breaks down.
+  first_seen: '2026-11-30'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-11-30: confidence 0.60 below 0.8: The article is a vendor threat-intel
+    analysis, but it documents real intrusions at named victims (Barracuda, Bitrise, Chainstack, Ardor) and a multi-organization
+    campaign, driven by agentic offensive frameworks (ARTEX, Cairn) that left identifiers in victim logs.'
 - id: cand-15424000ae
   status: dismissed
   title: Prompt Injection as Role Confusion
@@ -2273,7 +2463,7 @@ candidates:
   snippet: Analyzing model input and output logs in an AI-native detection pipeline to understand and uncover malicious
     AI agent behavior
   first_seen: '2026-10-11'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: Product/engineering post (Wiz detection engine); no incident.
 - id: cand-74774c6212
   status: dismissed
@@ -2290,7 +2480,7 @@ candidates:
     OpenAI provide "six reports on unexpected or concerning model behavior we’ve observed in the last six months".
     This one here is my favorite: they caught some of their model…'
   first_seen: '2026-10-11'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: Commentary on OpenAI's misalignment reports (self-generated injections); analysis, not an attack/defence
     event.
 - id: cand-d67334d1d5
@@ -2325,7 +2515,7 @@ candidates:
   snippet: Wiz Research is tracking an ARTEX-using actor, overlapping with Storm-0940, across multiple targeted
     software vendors. Learn how the AI agent attacks Okta, Entra, and Cognito, and what it left behind in the logs.
   first_seen: '2026-10-25'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-10-25: the article does not state: date'
 - id: cand-b12c773ae2
   status: dismissed
@@ -2341,8 +2531,27 @@ candidates:
   score: 2
   snippet: A series of agentic attacks on AI Developer Platforms has been leading to LLMJacking at scale.
   first_seen: '2026-11-02'
-  last_seen: '2026-11-30'
+  last_seen: '2026-12-07'
   note: 'model claude-sonnet-5-5 on 2026-11-02: model reply was not valid JSON: Expecting '','' delimiter'
+- id: cand-6b5cccabd8
+  status: dismissed
+  title: 'Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands'
+  url: https://www.wiz.io/blog/wiz-at-reinvent-2026
+  date: '2026-11-30'
+  outlet: Wiz Research
+  source_id: wiz
+  kind: researcher
+  matched:
+  - agentic
+  - attack
+  score: 2
+  snippet: Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation,
+    with deeper coverage and AI understanding from code to runtime
+  first_seen: '2026-11-30'
+  last_seen: '2026-12-07'
+  note: 'model claude-sonnet-5-5 on 2026-11-30: The article is a vendor product announcement for Wiz''s re:Invent
+    launches; the attack references (ARTEX frameworks, a CI-to-cloud intrusion) are brief, unspecific context, not
+    a concrete incident report.'
 - id: cand-20de4e7204
   status: dismissed
   title: 'GPT-Red: Unlocking Self-Improvement for Robustness'
@@ -2359,5 +2568,5 @@ candidates:
   first_seen: '2026-10-11'
   last_seen: '2026-11-09'
   note: Product post (OpenAI GPT-Red automated red teaming); no incident.
-reviewed_on: '2026-11-30'
+reviewed_on: '2026-12-07'
 reviewed_by: 'model: claude-sonnet-5-5'

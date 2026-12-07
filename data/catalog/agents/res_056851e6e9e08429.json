@@ -1,0 +1,257 @@
+{
+"canonical_url": "browser-use.com/agents.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
+"evidence_url": "https://browser-use.com/",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-14",
+"payload_hash": "07829f755a3b109b729f3944f5f090679db4cb7af0661b4e5c80e580202c7a64",
+"period_end": null,
+"retrieved_at": "2026-12-07T18:39:01Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPA_AVAILABLE"
+},
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "HIPAA: BAA available (vendor-claimed, 2026-12-07)",
+"evidence_url": "https://browser-use.com/",
+"framework": "hipaa",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-14",
+"payload_hash": "07829f755a3b109b729f3944f5f090679db4cb7af0661b4e5c80e580202c7a64",
+"period_end": null,
+"retrieved_at": "2026-12-07T18:39:01Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": null
+},
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-07)",
+"evidence_url": "https://browser-use.com/",
+"framework": "soc2",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-14",
+"payload_hash": "07829f755a3b109b729f3944f5f090679db4cb7af0661b4e5c80e580202c7a64",
+"period_end": null,
+"retrieved_at": "2026-12-07T18:39:01Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "SOC2_TYPE_II"
+}
+],
+"deployment": null,
+"description": "How to use this site as an agent.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:browser-use.com:doc:agents-md"
+},
+"first_seen": "2026-12-07T18:33:06Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_056851e6e9e08429",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 1,
+"incidents": 0,
+"links": [
+{
+"date": "2026-05-28",
+"kind": "cve",
+"title": "CVE-2026-45311",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45311"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:33:06Z",
+"license": null,
+"name": "agents.md",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-09-23T12:15:33Z",
+"discussion_url": "https://news.ycombinator.com/item?id=49814947",
+"engagement": 770,
+"headline": "Claude Code reads AGENTS.md only when telemetry is on [fixed]",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/"
+},
+{
+"cluster_size": 1,
+"date": "2026-09-24T16:31:55Z",
+"discussion_url": "https://news.ycombinator.com/item?id=49833075",
+"engagement": 25,
+"headline": "Agents.md speaks Unix, and you should too",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "opinion",
+"url": "https://www.fmind.dev/articles/agents-md-speaks-unix/"
+},
+{
+"cluster_size": 1,
+"date": "2026-09-18T21:00:32Z",
+"discussion_url": "https://news.ycombinator.com/item?id=49760187",
+"engagement": 1026,
+"headline": "Claude Code now reads AGENTS.md if there is no Claude.md",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://code.claude.com/docs/en/changelog"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:browser-use.com:doc:agents-md",
+"manifest_url": "https://browser-use.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "browser-use.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T19:06:14Z",
+"cves": 1,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "browser-use-com-agents-md",
+"sources": [
+{
+"payload_hash": "458cd4d034f801430650176f9accfc85a533361c9eea256c6deab54037a6f8b6",
+"retrieved_at": "2026-12-07T18:33:06Z",
+"system": "ard",
+"url": "https://browser-use.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_056851e6e9e08429_c390ed5e",
+"checked_on": null,
+"date": "2026-12-07",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_056851e6e9e08429_c390ed5e",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:c4831fdf690eca337bf672841a51685b51e5e66c979333eaae414b2905ae393b",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of agents.md's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_056851e6e9e08429_c390ed5e/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": 4
+},
+"url": "https://browser-use.com/agents.md",
+"vendor": "browser-use.com"
+}

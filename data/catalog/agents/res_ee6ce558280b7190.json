@@ -21,7 +21,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 24.4,
+"adoption": 24.41,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -46,7 +46,7 @@
 "external_ids": {
 "github": "budtmo/docker-android"
 },
-"first_seen": "2026-11-30T18:21:03Z",
+"first_seen": "2026-12-07T18:26:11Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -68,13 +68,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:23:44Z",
+"last_seen": "2026-12-07T18:28:56Z",
 "license": "Other",
 "merged_ids": [
 "res_ee6ce558280b7190"
 ],
 "name": "docker-android",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-01T10:48:21Z",
+"headline": "docker-android release v3.9.1-p3",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "**Changes:**\r\n\r\n- Bump coverage to version 7.17.5\r\n- Bump fastmcp to version 4.2.6\r\n- Support AMD or Intel GPU #648 , credits @AngeloAvv",
+"tag": "product_update",
+"url": "https://github.com/budtmo/docker-android/releases/tag/v3.9.1-p3"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-26T11:54:44Z",
@@ -85,17 +96,6 @@
 "summary": "**Changes:**\r\n\r\n- Bump fastmcp to version 4.2.4\r\n- Support Google Playstore image",
 "tag": "product_update",
 "url": "https://github.com/budtmo/docker-android/releases/tag/v3.9.1-p2"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-24T13:14:44Z",
-"headline": "docker-android release v3.9.1-p1",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "**Changes:**\r\n\r\n- Using the latest base image [v3.9.1-p1](https://github.com/appium/appium-docker-android/releases/tag/v3.9.1-p1)\r\n- Added support to use Nvidia GPU\r\n- Removed support on Android 9 and Android 10\r\n- Disabled Animations on st",
-"tag": "product_update",
-"url": "https://github.com/budtmo/docker-android/releases/tag/v3.9.1-p1"
 }
 ],
 "news_checked": true,
@@ -120,7 +120,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:44:39Z",
+"checked_at": "2026-12-07T18:50:42Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -128,19 +128,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2016-12-22T13:02:48Z",
-"github_forks": 1805,
+"github_forks": 1802,
 "github_language": "Python",
 "github_open_issues": 158,
-"github_pushed_at": "2026-11-30T09:15:56Z",
-"github_stars": 16215,
+"github_pushed_at": "2026-12-07T17:04:50Z",
+"github_stars": 16268,
 "github_topic": "ai-agent",
 "homepage": null
 },
 "slug": "budtmo-docker-android",
 "sources": [
 {
-"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
-"retrieved_at": "2026-11-30T18:21:03Z",
+"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
+"retrieved_at": "2026-12-07T18:26:11Z",
 "system": "github",
 "url": "https://github.com/budtmo/docker-android"
 }

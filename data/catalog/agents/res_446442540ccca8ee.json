@@ -9,7 +9,6 @@
 ],
 "technology": [
 "code",
-"coding",
 "llm",
 "mcp"
 ]
@@ -19,12 +18,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+"description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "business": {
 "components": {
-"adoption": 28.75,
+"adoption": 28.79,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 9.6,
@@ -47,21 +46,21 @@
 },
 "technology": {
 "components": {
-"adoption": 28.75,
+"adoption": 28.79,
 "docs": 7.0,
-"domain_fit": 81.0,
+"domain_fit": 71.3,
 "ecosystem": 9.6,
 "governance": null,
 "health": 20.0,
 "trust": 18.0
 },
 "components_version": "components-from-signals-1.0",
-"confidence": 0.81,
+"confidence": 0.713,
 "evidence_coverage": 1.0,
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 84.3,
+"score": 83.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -72,7 +71,7 @@
 "external_ids": {
 "github": "cheaper-inference/OmniRoute"
 },
-"first_seen": "2026-11-30T18:17:31Z",
+"first_seen": "2026-12-07T18:22:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -113,13 +112,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:25:58Z",
+"last_seen": "2026-12-07T18:30:31Z",
 "license": "MIT",
 "merged_ids": [
 "res_446442540ccca8ee"
 ],
 "name": "OmniRoute",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-06T14:42:39Z",
+"headline": "OmniRoute release v3.8.55",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "# OmniRoute v3.8.55\n\n_Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._\n\n## 📊 Release by the numbers\n\n|",
+"tag": "product_update",
+"url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-17T14:04:45Z",
@@ -130,17 +140,6 @@
 "summary": "## OmniRoute v3.8.54\n\n- **Providers:** official \"Sign in with ChatGPT\" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual au",
 "tag": "product_update",
 "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-06T10:53:35Z",
-"headline": "OmniRoute release v3.8.53",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "# OmniRoute v3.8.53\n\n**1,189 documented changes** from 1,162 commits in the cycle, with **222 people** contributing. Thank you all.\n\n📄 **Complete release notes** (every entry, full description and credit): attached below as `CHANGELOG-v3.8.",
-"tag": "product_update",
-"url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53"
 }
 ],
 "news_checked": true,
@@ -149,14 +148,14 @@
 "evidence_url": "https://omniroute.online",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:29:26Z",
+"checked_at": "2026-12-07T18:34:11Z",
 "status": "not_found"
 },
 "source": "self_description",
 "status": "claimed"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:25Z",
+"checked_at": "2026-12-07T18:34:09Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -164,7 +163,7 @@
 "evidence_url": "https://omniroute.online",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:29:26Z",
+"checked_at": "2026-12-07T18:34:11Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -176,7 +175,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:42:50Z",
+"checked_at": "2026-12-07T18:48:24Z",
 "cves": 3,
 "source": "nvd",
 "tier": 1
@@ -184,19 +183,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-02-13T12:38:31Z",
-"github_forks": 14306,
+"github_forks": 14643,
 "github_language": "TypeScript",
-"github_open_issues": 1032,
-"github_pushed_at": "2026-11-30T18:15:13Z",
-"github_stars": 91438,
-"github_topic": "a2a",
+"github_open_issues": 1160,
+"github_pushed_at": "2026-12-07T18:13:06Z",
+"github_stars": 92781,
+"github_topic": "ai-agents",
 "homepage": "https://omniroute.online"
 },
 "slug": "cheaper-inference-omniroute",
 "sources": [
 {
-"payload_hash": "d4595821282efe32bd0ed14b48fab49a835b0ffa5e88627c0178d405bcfdd4e7",
-"retrieved_at": "2026-11-30T18:25:58Z",
+"payload_hash": "01531df4cb3bf607c2d98c770a22d118430eab87b259d42b49a202ccec706284",
+"retrieved_at": "2026-12-07T18:22:44Z",
 "system": "github",
 "url": "https://github.com/cheaper-inference/OmniRoute"
 }

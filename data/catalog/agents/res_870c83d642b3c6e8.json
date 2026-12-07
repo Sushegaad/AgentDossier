@@ -25,16 +25,42 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-11-30)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
+"evidence_url": "https://paradev.com/",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-14",
+"payload_hash": "7cfd7d16582d14e6cd79e8cfbdacd4cf545bb963739d07555530127ca580b5af",
+"period_end": null,
+"retrieved_at": "2026-12-07T18:41:00Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPA_AVAILABLE"
+},
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-07)",
 "evidence_url": "https://paradev.com/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
-"payload_hash": "0418d5ae769eaa2d7e6e7928d0d6003db7b5047352f0c144eaaa1fcd89ee0f58",
+"next_check": "2026-12-14",
+"payload_hash": "7cfd7d16582d14e6cd79e8cfbdacd4cf545bb963739d07555530127ca580b5af",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:35:39Z",
+"retrieved_at": "2026-12-07T18:41:00Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -51,7 +77,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 24.52,
+"adoption": 24.56,
 "docs": 7.0,
 "domain_fit": 94.5,
 "ecosystem": 12.0,
@@ -77,7 +103,7 @@
 "ard": "urn:air:paradev.com:agent:superset",
 "github": "ParadevAI/Paradev"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -99,7 +125,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:29:37Z",
+"last_seen": "2026-12-07T18:34:23Z",
 "license": "MIT",
 "merged_ids": [
 "res_3943f02a2f41a5e9"
@@ -108,23 +134,23 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T15:29:11Z",
+"date": "2026-12-07T17:23:25Z",
 "headline": "Paradev Desktop Canary",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "**Internal Testing Build**\n\nThis is an automated canary build from `main` branch.\n\n- Commit: bdaac956885293969691003751310d6d93b6aa4f\n- Short SHA: bdaac95688\n- Built: 2026-11-30T15:06:31Z\n\n⚠️ This build is for internal testing only and may",
+"summary": "**Internal Testing Build**\n\nThis is an automated canary build from `main` branch.\n\n- Commit: 484276911fbfd45702e60dcc95c32575e34cd6ae\n- Short SHA: 484276911f\n- Built: 2026-12-07T17:03:49Z\n\n⚠️ This build is for internal testing only and may",
 "tag": "product_update",
 "url": "https://github.com/ParadevAI/Paradev/releases/tag/desktop-canary"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-25T20:10:00Z",
+"date": "2026-12-06T01:05:53Z",
 "headline": "Paradev: Latest Paradev CLI",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Rolling pointer to the latest published CLI release. See [cli-v2.0.12](https://github.com/ParadevAI/Paradev/releases/tag/cli-v2.0.12) for changelog.",
+"summary": "Rolling pointer to the latest published CLI release. See [cli-v2.0.15](https://github.com/ParadevAI/Paradev/releases/tag/cli-v2.0.15) for changelog.",
 "tag": "product_update",
 "url": "https://github.com/ParadevAI/Paradev/releases/tag/cli-latest"
 }
@@ -136,7 +162,7 @@
 "oauth2"
 ],
 "card_url": "https://paradev.com/.well-known/agent-card.json",
-"checked_at": "2026-11-30T18:29:35Z",
+"checked_at": "2026-12-07T18:34:20Z",
 "parser_version": "a2a-0.3+1.0",
 "protocol_version": "0.3.0",
 "signed": false,
@@ -150,7 +176,7 @@
 "version": "1.0.0"
 },
 "ard": {
-"checked_at": "2026-11-30T18:29:34Z",
+"checked_at": "2026-12-07T18:34:19Z",
 "entries": 20,
 "parser_version": "ard-0.91",
 "sources": [
@@ -160,7 +186,7 @@
 },
 "mcp": {
 "card_url": "https://paradev.com/.well-known/mcp.json",
-"checked_at": "2026-11-30T18:29:35Z",
+"checked_at": "2026-12-07T18:34:21Z",
 "parser_version": "mcp-2025-06-18",
 "status": "invalid"
 }
@@ -171,25 +197,25 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-10-21T09:16:51Z",
-"github_forks": 1536,
+"github_forks": 1558,
 "github_language": "TypeScript",
-"github_open_issues": 1310,
-"github_pushed_at": "2026-11-30T16:58:30Z",
-"github_stars": 16996,
+"github_open_issues": 1352,
+"github_pushed_at": "2026-12-07T18:21:18Z",
+"github_stars": 17249,
 "github_topic": "ai-agents",
 "homepage": "https://paradev.com"
 },
 "slug": "paradevai-paradev",
 "sources": [
 {
-"payload_hash": "e79be883fa684500928faf23aeedcb51a407baa3aa258b065dc6fe406b69781c",
-"retrieved_at": "2026-11-30T18:17:36Z",
+"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
+"retrieved_at": "2026-12-07T18:22:48Z",
 "system": "github",
 "url": "https://github.com/ParadevAI/Paradev"
 },
 {
 "payload_hash": "b86ecd909bebc485b200d7d27cf466eacd53e0ceb6253316a4fe16451a5f51b6",
-"retrieved_at": "2026-11-30T18:29:37Z",
+"retrieved_at": "2026-12-07T18:34:23Z",
 "system": "ard",
 "url": "https://paradev.com/.well-known/ai-catalog.json"
 }

@@ -22,12 +22,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+"description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "legal": {
 "components": {
-"adoption": 23.84,
+"adoption": 24.2,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -41,7 +41,7 @@
 "governance_credited": {},
 "profile": "regulated",
 "rank": null,
-"score": 53.6,
+"score": 53.8,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -50,7 +50,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.84,
+"adoption": 24.2,
 "docs": 7.0,
 "domain_fit": 94.5,
 "ecosystem": 6.6,
@@ -64,7 +64,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 77.0,
+"score": 77.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -75,7 +75,7 @@
 "external_ids": {
 "github": "kajisho5/ffmpeg-skill"
 },
-"first_seen": "2026-11-30T18:17:36Z",
+"first_seen": "2026-12-07T18:22:48Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -97,7 +97,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:23:44Z",
+"last_seen": "2026-12-07T18:28:56Z",
 "license": "MIT",
 "merged_ids": [
 "res_761be138c8ff1e29"
@@ -106,25 +106,25 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T06:42:17Z",
-"headline": "ffmpeg-skill release v4.37.2",
+"date": "2026-12-07T01:13:49Z",
+"headline": "ffmpeg-skill release v4.40.11",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "_Automated release: version and notes generated from pull requests merged since 4.37.1._\n\n### Fixed\n\n- A first-try round on the options of 4.32.0 to 4.37.0 (12 requests an agent wrote blind from each tool's one line): `loudness.py`'s line",
+"summary": "_Automated release: version and notes generated from pull requests merged since 4.40.10._\n\n### Fixed\n\n- `_common/timeline.py` now refuses negative `transition.duration` values (which previously emitted inverted transition/source ranges acr",
 "tag": "product_update",
-"url": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.37.2"
+"url": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.40.11"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-30T02:17:40Z",
-"headline": "ffmpeg-skill release v4.37.1",
+"date": "2026-12-07T00:48:20Z",
+"headline": "ffmpeg-skill release v4.40.10",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "_Automated release: version and notes generated from pull requests merged since 4.37.0._\n\n### Fixed\n\n- `loudness.py --measure-only --bands` with an `--end` past the end of the sound measured nothing (`--end 100000`: every band null) or fai",
+"summary": "_Automated release: version and notes generated from pull requests merged since 4.40.9._\n\n### Fixed\n\n- `sync.py` and `multicam.py` now compute the full overlap range in `refine()` when correlating unequal-length clips, instead of truncatin",
 "tag": "product_update",
-"url": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.37.1"
+"url": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.40.10"
 }
 ],
 "news_checked": true,
@@ -149,7 +149,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:44:59Z",
+"checked_at": "2026-12-07T18:50:48Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -157,19 +157,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-09-03T14:33:38Z",
-"github_forks": 1032,
+"github_forks": 1155,
 "github_language": "Python",
-"github_open_issues": 15,
-"github_pushed_at": "2026-11-30T06:42:26Z",
-"github_stars": 12958,
+"github_open_issues": 14,
+"github_pushed_at": "2026-12-07T01:13:54Z",
+"github_stars": 14959,
 "github_topic": "mcp-server",
 "homepage": "https://www.npmjs.com/package/ffmpeg-skill"
 },
 "slug": "kajisho5-ffmpeg-skill",
 "sources": [
 {
-"payload_hash": "540258b017404776c27dc57b8946c10af8c0fed7c67fea36b78d8d9816a2e80c",
-"retrieved_at": "2026-11-30T18:23:44Z",
+"payload_hash": "8584a74eeb55af7dcc16f6675c03502c36c9c3de64924c3f9daa9f2807db7e63",
+"retrieved_at": "2026-12-07T18:28:56Z",
 "system": "github",
 "url": "https://github.com/kajisho5/ffmpeg-skill"
 }

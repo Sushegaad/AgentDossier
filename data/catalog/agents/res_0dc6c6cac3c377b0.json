@@ -14,16 +14,16 @@
 "fedramp_status": "FedRAMP Authorized",
 "impact_level": "High"
 },
-"display": "FedRAMP High: FedRAMP Authorized (FedRAMP Marketplace, 2026-11-30)",
+"display": "FedRAMP High: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-07)",
 "evidence_url": "https://marketplace.fedramp.gov/products/F1211011660",
 "framework": "fedramp",
 "issued": "2019-11-14",
 "issuer": "JAB / 3PAO Fortreum, LLC",
 "match_confidence": 1.0,
-"next_check": "2026-12-07",
+"next_check": "2026-12-14",
 "payload_hash": "1a6ddb44e526a42b57a26d5b8c719ca6a836347034e9fccd25550c59d0f34976",
 "period_end": null,
-"retrieved_at": "2026-11-30T18:30:36Z",
+"retrieved_at": "2026-12-07T18:35:24Z",
 "review_reason": "vendor authorization for IBM Cloud for Government; entity 1.00",
 "reviewer": null,
 "scope": "entity",
@@ -90,7 +90,7 @@
 "external_ids": {
 "github": "i-am-bee/beeai-framework"
 },
-"first_seen": "2026-11-30T18:16:07Z",
+"first_seen": "2026-12-07T18:21:37Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -112,38 +112,38 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:16:07Z",
+"last_seen": "2026-12-07T18:21:37Z",
 "license": "Apache-2.0",
 "name": "BeeAI Framework",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-02T18:31:22Z",
-"headline": "beeai-framework release typescript_v0.1.32",
+"date": "2026-12-04T18:19:03Z",
+"headline": "beeai-framework release typescript_v0.1.33",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### ⚠ BREAKING CHANGES\r\n\r\n- **tools:** GoogleSearchTool has been removed as Google's Custom Search JSON API is\r\n  discontinued for new users and sunsets on January 1, 2027. Downstream agents should use\r\n  DuckDuckGoSearchTool or WikipediaTo",
+"summary": "> ⚠️ This release has breaking changes. Read the **Breaking changes** section before upgrading.\n\n## Breaking changes\n\n### AgentStack integration removed (#1870)\n\n`beeai-framework/adapters/agentstack` (`AgentStackAgent`) has been removed. Us",
 "tag": "product_update",
-"url": "https://github.com/i-am-bee/beeai-framework/releases/tag/typescript_v0.1.32"
+"url": "https://github.com/i-am-bee/beeai-framework/releases/tag/typescript_v0.1.33"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-02T18:06:53Z",
-"headline": "beeai-framework release python_v0.1.86",
+"date": "2026-12-04T17:52:05Z",
+"headline": "beeai-framework release python_v0.1.87",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### BREAKING CHANGE\r\n\r\n- `beeai-framework[transformers]` (and `[all]`) no longer installs torch, peft or\r\noutlines. Users of TransformersChatModel must install them separately, e.g. the PyTorch build for\r\ntheir hardware followed by `pip ins",
+"summary": "> ⚠️ This release has breaking changes. Read the **Breaking changes** section before upgrading.\n\n## Highlights\n\n- **Python 3.14** is supported (#1842).\n- **MCP Python SDK 2.x**: `beeai-framework[mcp]` now installs next to packages that need",
 "tag": "product_update",
-"url": "https://github.com/i-am-bee/beeai-framework/releases/tag/python_v0.1.86"
+"url": "https://github.com/i-am-bee/beeai-framework/releases/tag/python_v0.1.87"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
 "card_url": "https://framework.beeai.dev/.well-known/agent-card.json",
-"checked_at": "2026-11-30T18:28:44Z",
+"checked_at": "2026-12-07T18:33:24Z",
 "errors": [
 "missing 'description'"
 ],
@@ -157,13 +157,13 @@
 "version": "1.0.0"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:42Z",
+"checked_at": "2026-12-07T18:33:22Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
 "card_url": "https://framework.beeai.dev/.well-known/mcp.json",
-"checked_at": "2026-11-30T18:28:45Z",
+"checked_at": "2026-12-07T18:33:24Z",
 "parser_version": "mcp-2025-06-18",
 "remotes": [
 {
@@ -179,7 +179,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:38:46Z",
+"checked_at": "2026-12-07T18:44:14Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -200,10 +200,10 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-08-23T14:03:06Z",
-"github_forks": 563,
+"github_forks": 570,
 "github_language": "Python",
 "github_open_issues": 25,
-"github_pushed_at": "2026-11-27T14:49:09Z",
+"github_pushed_at": "2026-12-06T11:34:11Z",
 "github_stars": 3461,
 "homepage": "http://framework.beeai.dev",
 "observed_popularity": "Not captured",
@@ -220,7 +220,7 @@
 "sources": [
 {
 "payload_hash": "fb31e3b311a8d69e6c1ebc6eab527eeb3a7666605a1dba32e956bb5a5a3e3524",
-"retrieved_at": "2026-11-30T18:16:07Z",
+"retrieved_at": "2026-12-07T18:21:37Z",
 "system": "seed_xlsx",
 "url": "https://github.com/i-am-bee/beeai-framework"
 }

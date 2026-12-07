@@ -12163,6 +12163,89 @@
    "url": "https://aibotoffice.ai/mcp/server-card"
   },
   {
+   "identifier": "urn:air:aiengineeringfromscratch.com:mcp:ai-engineering-from-scratch",
+   "displayName": "AI Engineering from Scratch",
+   "type": "application/mcp-server-card+json",
+   "url": "https://aiengineeringfromscratch.com/.well-known/mcp.json",
+   "description": "Search free AI engineering lessons and projects and read their original Markdown.",
+   "version": "1.0.0",
+   "capabilities": [
+    "search_curriculum",
+    "read_resource"
+   ],
+   "tags": [
+    "ai-engineering",
+    "course",
+    "mcp"
+   ],
+   "metadata": {
+    "endpoint": "https://aiengineeringfromscratch.com/mcp",
+    "transport": "streamable-http"
+   },
+   "representativeQueries": [
+    "explain how self-attention works with a lesson built from scratch",
+    "find a free lesson on retrieval-augmented generation",
+    "read the Markdown of an AI engineering lesson about transformers"
+   ]
+  },
+  {
+   "identifier": "urn:air:aiengineeringfromscratch.com:api:public-resources",
+   "displayName": "AI Engineering from Scratch public resources",
+   "type": "application/vnd.oai.openapi+json",
+   "url": "https://aiengineeringfromscratch.com/openapi.json",
+   "description": "Read-only, public machine-readable resources for the AI Engineering from Scratch curriculum. Lesson source remains canonical in the GitHub repository. No authentication is required. REST uses /api/v1/ and X-API-Version: 1. Additive changes preserve v1; breaking changes require a new major path. Retirement requires a migration guide and RFC 9745 Deprecation and RFC 8594 Sunset headers with at least 90 days notice. See /docs for quotas and MCP transport details. Platform errors may be non-JSON and omit application headers; honor Retry-After when present.",
+   "version": "1.5.0",
+   "capabilities": [
+    "getPublicRepresentationV1",
+    "getAgentIndex",
+    "getSitemap",
+    "getCourseLesson",
+    "getLesson",
+    "getCertification",
+    "searchCurriculumV1",
+    "searchSiteV1",
+    "readResourceV1",
+    "getApiIndexV1",
+    "getOpenApiDocument",
+    "getMcpServerManifest"
+   ],
+   "tags": [
+    "ai-engineering",
+    "course",
+    "openapi"
+   ],
+   "metadata": {
+    "search": "https://aiengineeringfromscratch.com/.well-known/search?q={query}",
+    "llmsTxt": "https://aiengineeringfromscratch.com/llms.txt",
+    "documentation": "https://aiengineeringfromscratch.com/docs"
+   },
+   "representativeQueries": [
+    "search a free AI engineering course for lessons on fine-tuning",
+    "list AI engineering lessons and projects with their source links",
+    "get the original Markdown of an AI engineering lesson"
+   ]
+  },
+  {
+   "identifier": "urn:air:aiengineeringfromscratch.com:skill:ai-engineering-from-scratch",
+   "displayName": "ai-engineering-from-scratch",
+   "type": "application/agent-skills+md",
+   "url": "https://aiengineeringfromscratch.com/.well-known/agent-skills/ai-engineering-from-scratch/SKILL.md",
+   "description": "Search and read AI Engineering from Scratch, a free open-source AI engineering curriculum with lessons, glossary terms, practice tasks, interview questions, cheat sheets, projects and manuals. Use when the user asks how an AI or machine learning technique works, wants a lesson, a definition, an exercise or an interview question on AI engineering, or asks about this course.",
+   "tags": [
+    "ai-engineering",
+    "course",
+    "agent-skill"
+   ],
+   "metadata": {
+    "digest": "sha256:7cc9bff7248af35ddd6dd59706e70f2c02a7fed8794507a0ef892155d4a9b4c7"
+   },
+   "representativeQueries": [
+    "teach me how embeddings work from first principles",
+    "find a practice exercise on gradient descent",
+    "give me interview questions on serving large language models"
+   ]
+  },
+  {
    "identifier": "urn:air:aitmpl.com:mcp:aitmpl",
    "type": "application/mcp-server-card+json",
    "url": "https://mcp.aitmpl.com/mcp/server-card"
@@ -12417,200 +12500,6 @@
    }
   },
   {
-   "identifier": "urn:air:annsa.ai:server:annsa",
-   "displayName": "Annsa",
-   "type": "application/mcp-server-card+json",
-   "url": "https://annsa.ai/.well-known/mcp/server-card.json",
-   "description": "Project management and customer feedback software for founders and small teams working with AI agents. Choose what to build from your goals and customer feedback, give every agent one shared plan, and learn from what ships. One remote MCP server: Streamable HTTP, OAuth with PKCE, nothing to install.",
-   "capabilities": [
-    "annsa.priorities",
-    "annsa.spec",
-    "annsa.ask",
-    "annsa.work",
-    "annsa.file",
-    "annsa.decide",
-    "annsa.board",
-    "annsa.share"
-   ],
-   "tags": [
-    "product-direction",
-    "agents",
-    "mcp",
-    "prioritization",
-    "specs",
-    "customer-feedback"
-   ],
-   "representativeQueries": [
-    "what should we build next",
-    "why is this priority ranked above that one",
-    "give me the spec for this priority",
-    "what are customers saying about the export being slow",
-    "did what we shipped actually resolve it"
-   ],
-   "trustManifest": {
-    "identity": "did:web:annsa.ai",
-    "privacyPolicyUrl": "https://annsa.ai/privacy",
-    "termsOfServiceUrl": "https://annsa.ai/terms"
-   }
-  },
-  {
-   "identifier": "urn:air:annsa.ai:api:rest",
-   "displayName": "Annsa API",
-   "type": "application/openapi",
-   "url": "https://annsa.ai/openapi.json",
-   "description": "Send customer feedback and call transcripts into Annsa. OpenAPI 3.1, typed request and response schemas, one typed error shape. Reading priorities and specs is done over MCP rather than REST.",
-   "tags": [
-    "api",
-    "openapi",
-    "ingest",
-    "feedback"
-   ],
-   "representativeQueries": [
-    "send customer feedback to annsa programmatically",
-    "upload a call transcript to annsa",
-    "annsa api authentication"
-   ],
-   "trustManifest": {
-    "identity": "did:web:annsa.ai",
-    "privacyPolicyUrl": "https://annsa.ai/privacy",
-    "termsOfServiceUrl": "https://annsa.ai/terms"
-   }
-  },
-  {
-   "identifier": "urn:air:apatero.ai:mcp:studio",
-   "displayName": "Apatero Studio MCP server",
-   "description": "Remote MCP server (streamable HTTP) with 20 generation, character and story tools.",
-   "type": "application/mcp-server-card+json",
-   "url": "https://apatero.ai/.well-known/mcp/server-card.json",
-   "representativeQueries": [
-    "generate a product photo of my water bottle on a marble counter",
-    "make a 5 second video of a foggy forest at sunrise",
-    "create a consistent AI character and put her in three new scenes",
-    "animate this portrait so it reads my script"
-   ]
-  },
-  {
-   "identifier": "urn:air:apatero.ai:a2a:studio",
-   "displayName": "Apatero Studio A2A agent",
-   "description": "A2A JSON-RPC endpoint that turns a prompt into a rendered image or video task.",
-   "type": "application/json",
-   "url": "https://apatero.ai/.well-known/agent-card.json",
-   "representativeQueries": [
-    "send this prompt to an image generation agent and return the file",
-    "render a short video from a text description"
-   ]
-  },
-  {
-   "identifier": "urn:air:apatero.ai:openapi:studio-api",
-   "displayName": "Apatero Studio REST API",
-   "description": "OpenAPI 3 description of the generation, gallery, billing and account endpoints.",
-   "type": "application/vnd.oai.openapi",
-   "url": "https://api.apatero.ai/api/schema/",
-   "representativeQueries": [
-    "what models can I generate with and what do they cost",
-    "check the status of my generation job",
-    "how many credits are left on my account"
-   ]
-  },
-  {
-   "identifier": "urn:air:apatero.ai:skills:index",
-   "displayName": "Apatero agent skills",
-   "description": "SKILL.md documents for generating with Apatero and for authenticating as an agent.",
-   "type": "application/json",
-   "url": "https://apatero.ai/.well-known/agent-skills/index.json",
-   "representativeQueries": [
-    "how do I authenticate an agent to Apatero",
-    "which Apatero transport should my agent use"
-   ]
-  },
-  {
-   "identifier": "urn:air:apatero.ai:doc:llms-txt",
-   "displayName": "Apatero site summary for language models",
-   "description": "llms.txt overview of apatero.ai with the key pages as markdown links.",
-   "type": "text/markdown",
-   "url": "https://apatero.ai/llms.txt",
-   "representativeQueries": [
-    "what is Apatero Studio",
-    "where is the Apatero journal"
-   ]
-  },
-  {
-   "identifier": "urn:air:apiant.ai:mcp:apiant",
-   "displayName": "APIANT",
-   "type": "application/mcp-server-card+json",
-   "description": "Remote MCP server for APIANT.ai, a hosted integration and automation platform operated by AI agents. Connect apps, build connectors from API documentation, build and test automations, and read execution history from your AI client. OAuth sign-in with PKCE; scopes mcp:tools and mcp:automation_builder.",
-   "representativeQueries": [
-    "connect HubSpot to Slack and test the automation before it runs",
-    "build a connector for an app from its API documentation",
-    "find out why my automation failed today and retry it",
-    "keep contacts in sync between two apps in both directions"
-   ],
-   "tags": [
-    "integration",
-    "automation",
-    "mcp",
-    "connectors"
-   ],
-   "updatedAt": "2026-10-24T00:00:00Z",
-   "data": {
-    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
-    "name": "ai.apiant/apiant",
-    "title": "APIANT",
-    "version": "v0.0.1",
-    "description": "Build, test and run integrations and automations across your apps from your AI client.",
-    "websiteUrl": "https://apiant.ai/mcp",
-    "remotes": [
-     {
-      "type": "streamable-http",
-      "url": "https://mcp.apiant.ai"
-     }
-    ]
-   }
-  },
-  {
-   "identifier": "urn:air:apiant.ai:docs:llms-txt",
-   "displayName": "APIANT.ai llms.txt",
-   "type": "text/markdown",
-   "url": "https://apiant.ai/llms.txt",
-   "description": "What APIANT.ai is, when to use it and when not to, and links to the main pages, their Markdown versions and the documentation.",
-   "representativeQueries": [
-    "what is APIANT.ai",
-    "when should I use APIANT for an integration"
-   ],
-   "updatedAt": "2026-10-24T00:00:00Z"
-  },
-  {
-   "identifier": "urn:air:apiant.ai:docs:agents-md",
-   "displayName": "APIANT.ai agents.md",
-   "type": "text/markdown",
-   "url": "https://apiant.ai/agents.md",
-   "description": "How an AI agent connects to APIANT.ai: the remote MCP server, OAuth with PKCE and its scopes, what to read, and the Markdown version of every page.",
-   "representativeQueries": [
-    "how do I connect my AI client to APIANT",
-    "which OAuth scopes does the APIANT MCP server use"
-   ],
-   "updatedAt": "2026-10-24T00:00:00Z"
-  },
-  {
-   "identifier": "urn:air:appdeploy.ai:mcp:deploy-app",
-   "type": "application/mcp-server-card+json",
-   "url": "https://api-v2.appdeploy.ai/mcp/server-card"
-  },
-  {
-   "identifier": "urn:air:appdeploy.ai:skill:appdeploy-claude-code",
-   "displayName": "AppDeploy for Claude Code",
-   "type": "text/markdown",
-   "url": "https://appdeploy.ai/.well-known/agent-skills/appdeploy-claude-code/d44a0f1359f03558ef15672613611c027f3b0ed2f4860cd5d7d89963da4185ac/SKILL.md",
-   "digest": "sha256:d44a0f1359f03558ef15672613611c027f3b0ed2f4860cd5d7d89963da4185ac"
-  },
-  {
-   "identifier": "urn:air:appdeploy.ai:skill:appdeploy-codex",
-   "displayName": "AppDeploy for Codex",
-   "type": "text/markdown",
-   "url": "https://appdeploy.ai/.well-known/agent-skills/appdeploy-codex/36e20e413fdfbe6c3714bd759afde951073d8fcb4cc3810e1aed768293e40e9d/SKILL.md",
-   "digest": "sha256:36e20e413fdfbe6c3714bd759afde951073d8fcb4cc3810e1aed768293e40e9d"
-  },
-  {
    "identifier": "urn:air:bev-cuvee.org:library",
    "displayName": "agent-bev Library",
    "type": "application/mcp-server+json",
@@ -12620,6 +12509,39 @@
     "list_countries"
    ],
    "description": "The trade rulebook for beverage alcohol, country by country, each section with its official sources."
+  },
+  {
+   "identifier": "urn:air:browser-use.com:doc:llms-txt",
+   "displayName": "llms.txt",
+   "type": "text/plain",
+   "url": "https://browser-use.com/llms.txt",
+   "description": "Index of this site's pages for agents."
+  },
+  {
+   "identifier": "urn:air:browser-use.com:doc:agents-md",
+   "displayName": "agents.md",
+   "type": "text/markdown",
+   "url": "https://browser-use.com/agents.md",
+   "description": "How to use this site as an agent."
+  },
+  {
+   "identifier": "urn:air:browser-use.com:doc:sitemap",
+   "displayName": "Sitemap",
+   "type": "application/xml",
+   "url": "https://browser-use.com/sitemap.xml",
+   "description": "Full page list."
+  },
+  {
+   "identifier": "urn:air:browser-use.com:api:openapi",
+   "displayName": "browser-use.com API",
+   "type": "application/vnd.oai.openapi+json",
+   "url": "https://browser-use.com/openapi.json"
+  },
+  {
+   "identifier": "urn:air:browser-use.com:mcp:ask",
+   "displayName": "browser-use.com",
+   "type": "application/mcp-server-card+json",
+   "url": "https://browser-use.com/mcp/server-card"
   },
   {
    "identifier": "urn:air:context7.com:mcp:context7",
@@ -12736,6 +12658,7 @@
     "delete_project_file",
     "list_captures",
     "get_capture",
+    "get_chat",
     "open_capture_as_project",
     "add_project_asset",
     "resolve_matterport_source",
@@ -12757,6 +12680,12 @@
     "search_project_chats",
     "read_project_chat",
     "list_project_members",
+    "get_capture_brief",
+    "list_capture_evidence",
+    "read_capture_evidence",
+    "get_building_layout",
+    "get_site_file",
+    "bind_capture_places",
     "list_workspace_connections",
     "add_mcp_connection",
     "get_mcp_connection",
@@ -12866,6 +12795,19 @@
    "displayName": "Events.Aero event discovery",
    "type": "application/mcp-server-card+json",
    "url": "https://events.aero/mcp/events/server-card"
+  },
+  {
+   "identifier": "urn:air:gong.io:server:mcp",
+   "displayName": "Gong MCP Server",
+   "type": "application/mcp-server+json",
+   "url": "https://mcp.gong.io/mcp",
+   "description": "The Gong MCP server lets external AI agents, such as Claude, ChatGPT, or Microsoft Copilot, access Gong insights: ask questions about accounts and deals, generate summaries, and retrieve AI-generated insights directly within external AI workflows. Requires a Gong account; access depends on your assigned seat.",
+   "representativeQueries": [
+    "ask questions about my accounts and deals in Gong",
+    "generate a summary of an account from Gong",
+    "get AI-generated insights from Gong in Claude",
+    "connect ChatGPT or Microsoft Copilot to Gong"
+   ]
   },
   {
    "identifier": "urn:air:infisical.com:server:mcp",
@@ -13494,6 +13436,42 @@
     ],
     "privacyPolicyUrl": "https://justidea.agency/en/privacy-policy/"
    }
+  },
+  {
+   "identifier": "urn:air:kami.tw93.fun:llms",
+   "displayName": "Kami Product Index (llms.txt)",
+   "type": "text/plain",
+   "url": "https://kami.tw93.fun/llms.txt"
+  },
+  {
+   "identifier": "urn:air:kami.tw93.fun:overview-md",
+   "displayName": "Kami Markdown Overview",
+   "type": "text/markdown",
+   "url": "https://kami.tw93.fun/index.md"
+  },
+  {
+   "identifier": "urn:air:kami.tw93.fun:agent-skills",
+   "displayName": "Kami Agent Skills Index",
+   "type": "application/json",
+   "url": "https://kami.tw93.fun/.well-known/agent-skills/index.json"
+  },
+  {
+   "identifier": "urn:air:kami.tw93.fun:mcp-card",
+   "displayName": "Kami Server Card",
+   "type": "application/json",
+   "url": "https://kami.tw93.fun/.well-known/mcp/server-card.json"
+  },
+  {
+   "identifier": "urn:air:kami.tw93.fun:catalog-jsonld",
+   "displayName": "Kami JSON-LD Catalog",
+   "type": "application/ld+json",
+   "url": "https://kami.tw93.fun/feeds/catalog.jsonld"
+  },
+  {
+   "identifier": "urn:air:kami.tw93.fun:sitemap",
+   "displayName": "Kami Sitemap",
+   "type": "application/xml",
+   "url": "https://kami.tw93.fun/sitemap.xml"
   },
   {
    "identifier": "urn:air:kortix.com:mcp:kortix",
@@ -14149,6 +14127,20 @@
    "description": "Features, model choices, self-hosting, and common questions."
   },
   {
+   "identifier": "urn:air:rakazo.com:mcp:server",
+   "displayName": "Rakazo MCP server",
+   "type": "application/json",
+   "url": "https://rakazo.com/.well-known/mcp/server-card.json",
+   "description": "Server card for the Streamable HTTP MCP server at https://app.rakazo.com/api/mcp."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:api:openapi",
+   "displayName": "Rakazo API",
+   "type": "application/json",
+   "url": "https://app.rakazo.com/api/v1/openapi.json",
+   "description": "OpenAPI description of the task API and the OpenAI-compatible chat endpoint."
+  },
+  {
    "identifier": "urn:air:rakazo.com:docs:self-host",
    "displayName": "Self-hosting guide",
    "type": "text/html",
@@ -14167,7 +14159,7 @@
    "displayName": "Getting started",
    "type": "text/markdown",
    "url": "https://rakazo.com/docs.md",
-   "description": "Rakazo gives you persistent AI bots. Each one has its own conversations, memory, routines, and computer, and keeps working on the web, desktop, and mobile apps."
+   "description": "Rakazo gives you AI bots that each do a job for you. Each one has its own conversations, memory, routines, and computer, and you can reach it from the web, desktop, and mobile apps."
   },
   {
    "identifier": "urn:air:rakazo.com:doc:troubleshooting",
@@ -14480,6 +14472,27 @@
    "type": "text/markdown",
    "url": "https://rakazo.com/docs/self-host-restricted-network.md",
    "description": "Use a mirror you control or pre-copy files when GitHub or container registries are unreachable. These settings change downloads; model and remote-computer providers still need network access."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:install-pages-as-desktop-apps",
+   "displayName": "Turn a page your bot built into its own desktop app",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/install-pages-as-desktop-apps.md",
+   "description": "Ask a Rakazo bot for a dashboard, tracker or tool, then install the page as its own app on Mac, Windows or Linux, with its own icon and window. It keeps updating as the bot changes it."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:rakazo-affiliate-program",
+   "displayName": "The Rakazo affiliate program: 25% for 12 months",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/rakazo-affiliate-program.md",
+   "description": "Share Rakazo with your audience and earn 25% of what each customer you refer pays for their first 12 months. The program runs on Dub."
+  },
+  {
+   "identifier": "urn:air:rakazo.com:blog:digitalocean-sandboxes-and-action-gateway",
+   "displayName": "Run Rakazo bots on DigitalOcean sandboxes and connect apps through Action Gateway",
+   "type": "text/markdown",
+   "url": "https://rakazo.com/blog/digitalocean-sandboxes-and-action-gateway.md",
+   "description": "Self-hosted Rakazo now supports two parts of DigitalOcean Managed Agents: Harness Runtime sandboxes as bot computers, and Action Gateway as the app catalog behind Integrations."
   },
   {
    "identifier": "urn:air:rakazo.com:blog:rakazo-cli",
@@ -14823,6 +14836,26 @@
    ]
   },
   {
+   "identifier": "urn:air:signal.granek.agency:server:signal",
+   "displayName": "Granek Signal MCP server",
+   "type": "application/mcp-server-card+json",
+   "url": "https://signal.granek.agency/.well-known/mcp/server-card.json",
+   "representativeQueries": [
+    "Find companies that recently hired a sales leader",
+    "Research a target account and find its decision makers"
+   ]
+  },
+  {
+   "identifier": "urn:air:transfersco.africa:mcp:transfers",
+   "type": "application/mcp-server-card+json",
+   "url": "https://www.transfersco.africa/v1/mcp/server-card"
+  },
+  {
+   "identifier": "urn:air:transfersco.africa:mcp:fares",
+   "type": "application/mcp-server-card+json",
+   "url": "https://www.transfersco.africa/v1/mcp/public/server-card"
+  },
+  {
    "identifier": "urn:air:worldmonitor.app:mcp:worldmonitor",
    "displayName": "World Monitor MCP server",
    "type": "application/mcp-server-card+json",
@@ -14949,7 +14982,7 @@
     "endpoint": "https://mcp.zapier.com/api/v1/connect",
     "auth": "oauth2",
     "documentationUrl": "https://docs.zapier.com/mcp/home.md",
-    "repository": "https://github.com/zapier/zapier-mcp"
+    "repository": "https://github.com/zapier/mcp"
    },
    "updatedAt": "2026-07-02T00:00:00Z"
   },

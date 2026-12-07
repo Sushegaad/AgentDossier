@@ -1,0 +1,173 @@
+{
+"canonical_url": "rakazo.com/blog/install-pages-as-desktop-apps.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"data": [
+"dashboard"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Ask a Rakazo bot for a dashboard, tracker or tool, then install the page as its own app on Mac, Windows or Linux, with its own icon and window. It keeps updating as the bot changes it.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"data": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": null,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.55,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 28.6,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:blog:install-pages-as-desktop-apps"
+},
+"first_seen": "2026-12-07T18:34:31Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_a39df7fdfdcb7d2e",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-07T18:34:31Z",
+"license": null,
+"name": "Turn a page your bot built into its own desktop app",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-04T00:00:00+00:00",
+"headline": "Turn a page your bot built into its own desktop app",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "rakazo.com (vendor)",
+"summary": "Ask a Rakazo bot for a dashboard, tracker or tool, then install the page as its own app on Mac, Windows or Linux, with its own icon and window. It keeps updating as the bot changes it.",
+"tag": "news",
+"url": "https://rakazo.com/blog/install-pages-as-desktop-apps/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:blog:install-pages-as-desktop-apps",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-07T19:08:24Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-turn-a-page-your-bot-built-into-its-own-desktop-app",
+"sources": [
+{
+"payload_hash": "8fad5ee20deee55d264241d63bd8edd713bab149857db3585f6426c581a3ec78",
+"retrieved_at": "2026-12-07T18:34:31Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_a39df7fdfdcb7d2e_fd1b12d7",
+"checked_on": null,
+"date": "2026-12-07",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_a39df7fdfdcb7d2e_fd1b12d7",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:bbf1701db49491a07e005fc56b39c3b01fcdcf6d0e742f43618b6c0066277e0e",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Turn a page your bot built into its own desktop app's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_a39df7fdfdcb7d2e_fd1b12d7/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 1,
+"vendor_compliance": null
+},
+"url": "https://rakazo.com/blog/install-pages-as-desktop-apps.md",
+"vendor": "rakazo.com"
+}

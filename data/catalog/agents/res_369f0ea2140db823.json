@@ -97,7 +97,7 @@
 "external_ids": {
 "github": "EKKOLearnAI/ekko-studio"
 },
-"first_seen": "2026-11-30T18:21:03Z",
+"first_seen": "2026-12-07T18:26:11Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -126,47 +126,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:21:03Z",
+"last_seen": "2026-12-07T18:26:11Z",
 "license": "Other",
 "name": "ekko-studio",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-30T05:56:59Z",
-"headline": "ekko-studio release v1.1.1",
+"date": "2026-12-05T11:03:27Z",
+"headline": "ekko-studio: Ekko Studio v0.8.39",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "仅用于存放 Ekko Studio Android 安装包 `EkkoStudio.apk`（版本 1.1.1，版本代码 178）。此标签仅用作 GitHub Release 的技术性锚点。",
+"summary": "- 普通用户登录 Studio 后，可以在「Agent 管理」中为 Grok、Claude Code 等内置 Agent 绑定共享账号或重新登录。支持登录的插件 Agent 也可以这样操作。 (#3974)\n- 如果有人正在登录同一个 Agent，Studio 会提示稍后再试。旧版网页会话如需重新验证，会提示你用当前账号再登录一次 Studio。 (#3974)",
 "tag": "product_update",
-"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v1.1.1"
+"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.39"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-26T04:12:38Z",
-"headline": "ekko-studio: Ekko Studio v0.8.32",
+"date": "2026-12-05T07:54:23Z",
+"headline": "ekko-studio: Ekko Studio v0.8.38",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Studio 0.8.32\n\n本版基于 `d7112d69c70043367755c8e7561ecf0937cee72c`，上一正式版为 `v0.8.31`。\n\n- 修复模型网关转换请求协议时丢失提示缓存配置的问题，覆盖 Claude、Qwen OAuth 和官方 OpenAI Chat。OpenCode Go 和 Zen 的连续请求可复用同一会话标识。 (#3913)\n- 修复 Moonshot 的缓存命中数可能被记为零的问题。流式、非流式响应和 Ekko 用量统计会",
+"summary": "- Agents 列表会随窗口宽度调整账号、额度和操作按钮的位置。在窄屏上也能看清额度周期和剩余百分比。 (#3970)\n- 单聊和群聊输入框会随长消息增高，手动调整后也能保留高度。手机上更容易点按附件按钮，单聊的斜杠命令菜单会在输入框上方展开。 (#3971)\n- 可信插件现在可扩展普通单聊和历史详情页。管理员可按需安装并启用「思路与调用」示例插件，在单聊中逐行阅读模型返回的可见推理。向上翻阅会保留位置，回到底部后继续跟随新内容。 (#3972)",
 "tag": "product_update",
-"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.32"
+"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.38"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:38Z",
+"checked_at": "2026-12-07T18:33:20Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:36Z",
+"checked_at": "2026-12-07T18:33:17Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:28:38Z",
+"checked_at": "2026-12-07T18:33:21Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -176,7 +176,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:45:24Z",
+"checked_at": "2026-12-07T18:51:17Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -184,19 +184,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-11T07:38:18Z",
-"github_forks": 1476,
+"github_forks": 1481,
 "github_language": "TypeScript",
-"github_open_issues": 617,
-"github_pushed_at": "2026-11-30T13:15:55Z",
-"github_stars": 11843,
+"github_open_issues": 611,
+"github_pushed_at": "2026-12-07T06:07:44Z",
+"github_stars": 11867,
 "github_topic": "ai-agent",
 "homepage": "https://ekkostudio.xyz"
 },
 "slug": "ekkolearnai-ekko-studio",
 "sources": [
 {
-"payload_hash": "8d67e163623ee6eecf8fdfc677de13ea2eec4666e75db52359f5e0ddb4d56729",
-"retrieved_at": "2026-11-30T18:21:03Z",
+"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
+"retrieved_at": "2026-12-07T18:26:11Z",
 "system": "github",
 "url": "https://github.com/EKKOLearnAI/ekko-studio"
 }

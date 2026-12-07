@@ -14,7 +14,7 @@
 "external_ids": {
 "github": "deepseek-ai/deepseek-harness"
 },
-"first_seen": "2026-11-30T18:17:31Z",
+"first_seen": "2026-12-07T18:22:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -73,10 +73,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:17:31Z",
+"last_seen": "2026-12-07T18:22:44Z",
 "license": "MIT",
 "name": "deepseek-harness",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-05T14:16:33Z",
+"headline": "deepseek-harness release dsh-v0.2.3-alpha.4",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)\n\n<h3 id=\"cn-v0.2.3-alpha.4\">新增功能</h3>\n\n- 新增 Environment 插件（实验性），可通过 SSH 让工具（文件读写、搜索、Shell 与程序化调用）在远端主机上遵循沙箱策略运行。 @turtle2099, @turtle1999\n- 新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。 @turt",
+"tag": "product_update",
+"url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-28T12:36:49Z",
@@ -90,14 +101,16 @@
 },
 {
 "cluster_size": 1,
-"date": "2026-11-22T11:00:39Z",
-"headline": "deepseek-harness release dsh-v0.2.3-alpha.2",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "[中文](#cn-v0.2.3-alpha.2) | [English](#en-v0.2.3-alpha.2)\r\n\r\n<h3 id=\"cn-v0.2.3-alpha.2\">其他变更</h3>\r\n\r\n- 调整 Node.js 版本要求为 24.22.3，26.13.1 及以上版本。 @imccyu\r\n\r\n<h3 id=\"en-v0.2.3-alpha.2\">Chores</h3>\r\n\r\n- DSH now requires Node.js 24.22.3 or later i",
-"tag": "product_update",
-"url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2"
+"date": "2026-12-03T07:16:09Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50741946",
+"engagement": 5,
+"headline": "DeepSeek Harness: From Your Files to the Model",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://www.akashtandon.in/interactive-explainers/deepseek-harness/"
 },
 {
 "cluster_size": 1,
@@ -124,35 +137,22 @@
 "summary": null,
 "tag": "news",
 "url": "https://news.ycombinator.com/item?id=49770744"
-},
-{
-"cluster_size": 2,
-"date": "2026-09-11T04:40:22Z",
-"discussion_url": "https://news.ycombinator.com/item?id=49653633",
-"engagement": 5,
-"headline": "DeepSeek Harness",
-"kind": "community",
-"link_confidence": 0.95,
-"outlet": "Hacker News",
-"summary": null,
-"tag": "news",
-"url": "https://www.deepseek.com/harness/en/"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-11-30T18:28:21Z",
+"checked_at": "2026-12-07T18:33:02Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-11-30T18:28:20Z",
+"checked_at": "2026-12-07T18:33:01Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-11-30T18:28:22Z",
+"checked_at": "2026-12-07T18:33:02Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -162,7 +162,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-11-30T18:42:42Z",
+"checked_at": "2026-12-07T18:48:08Z",
 "cves": 6,
 "source": "nvd",
 "tier": 1
@@ -170,19 +170,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-08-13T11:56:32Z",
-"github_forks": 36188,
+"github_forks": 36670,
 "github_language": "TypeScript",
 "github_open_issues": 0,
-"github_pushed_at": "2026-11-28T12:36:09Z",
-"github_stars": 289193,
+"github_pushed_at": "2026-12-05T14:05:59Z",
+"github_stars": 291903,
 "github_topic": "ai-agents",
 "homepage": "https://deepseek.com/harness"
 },
 "slug": "deepseek-ai-deepseek-harness",
 "sources": [
 {
-"payload_hash": "eacc1f5e3f5432462c013a89cc446bd869c3f8476b4c7f2c79974558efd7ccb7",
-"retrieved_at": "2026-11-30T18:17:31Z",
+"payload_hash": "01531df4cb3bf607c2d98c770a22d118430eab87b259d42b49a202ccec706284",
+"retrieved_at": "2026-12-07T18:22:44Z",
 "system": "github",
 "url": "https://github.com/deepseek-ai/deepseek-harness"
 }

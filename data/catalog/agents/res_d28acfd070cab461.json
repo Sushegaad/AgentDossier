@@ -22,7 +22,7 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 24.81,
+"adoption": 24.86,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 9.6,
@@ -45,7 +45,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.81,
+"adoption": 24.86,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 9.6,
@@ -59,7 +59,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 81.8,
+"score": 81.9,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -70,7 +70,7 @@
 "external_ids": {
 "github": "a2ui-project/a2ui"
 },
-"first_seen": "2026-11-30T18:25:58Z",
+"first_seen": "2026-12-07T18:30:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -92,31 +92,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-11-30T18:25:58Z",
+"last_seen": "2026-12-07T18:30:31Z",
 "license": "Apache-2.0",
 "name": "a2ui",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-23T19:31:23Z",
-"headline": "A2UI CLI v0.5.0",
+"date": "2026-12-01T23:52:50Z",
+"headline": "a2ui-adk 0.4.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- **Breaking:** Requires `a2ui_core` `^0.9.0` (`a2ui_cli` exposes `a2ui_core`\n  types in its public API).\n\n- Raises the minimum Dart SDK bound from `sdk: \">=3.10.0 <4.0.0\"` to `sdk: \">=3.13.0 <4.0.0\"` for building from source (compiled CLI",
+"summary": "- `A2uiEventConverter`, `A2uiSubagentMap`, `a2ui_rpc_callback` and\n  `a2ui_rpc_interceptor` work with `a2a-sdk` 1.x as well as 0.3. The `a2a`\n  extra now needs `a2ui-a2a>0.4.0`; with `a2a-sdk` 1.x, use\n  `google-adk>=2.14.0`.\n  [#4418](http",
 "tag": "product_update",
-"url": "https://github.com/a2ui-project/a2ui/releases/tag/cli-v0.5.0"
+"url": "https://github.com/a2ui-project/a2ui/releases/tag/python/a2ui-adk/v0.4.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-23T19:24:48Z",
-"headline": "a2ui: Swift 0.12.0",
+"date": "2026-12-01T23:52:48Z",
+"headline": "a2ui-a2a 0.5.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- **BREAKING CHANGE**: Make `EnvironmentValues.a2uiCatalogs`,\n  `EnvironmentValues.a2uiDefaultCatalogID`, and `EnvironmentValues.a2uiSurfaceMetadata` read-only\n  (`public internal(set)`) in `A2UISwiftUI`, and remove `A2UICatalogsKey` and",
+"summary": "- Add `a2a-sdk` 1.x support alongside 0.3 (`a2a-sdk>=0.3.0,<2`). Add\n  `get_a2ui_data`, which returns a part's A2UI message as a dict, and update\n  `get_a2ui_datapart`, `get_a2ui_messages`, `renderer_capabilities_from_message`\n  and the ext",
 "tag": "product_update",
-"url": "https://github.com/a2ui-project/a2ui/releases/tag/v0.12.0%2Bswift"
+"url": "https://github.com/a2ui-project/a2ui/releases/tag/python/a2ui-a2a/v0.5.0"
 }
 ],
 "news_checked": true,
@@ -125,14 +125,14 @@
 "evidence_url": "https://a2ui.org/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:26:53Z",
+"checked_at": "2026-12-07T18:31:29Z",
 "status": "not_found"
 },
 "source": "self_description",
 "status": "claimed"
 },
 "ard": {
-"checked_at": "2026-11-30T18:26:53Z",
+"checked_at": "2026-12-07T18:31:28Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -140,7 +140,7 @@
 "evidence_url": "https://a2ui.org/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-11-30T18:26:54Z",
+"checked_at": "2026-12-07T18:31:29Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -153,19 +153,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-09-24T23:14:02Z",
-"github_forks": 1520,
+"github_forks": 1556,
 "github_language": "TypeScript",
-"github_open_issues": 531,
-"github_pushed_at": "2026-11-30T18:04:55Z",
-"github_stars": 19090,
+"github_open_issues": 522,
+"github_pushed_at": "2026-12-07T18:24:47Z",
+"github_stars": 19483,
 "github_topic": "a2a",
 "homepage": "https://a2ui.org/"
 },
 "slug": "a2ui-project-a2ui",
 "sources": [
 {
-"payload_hash": "d4595821282efe32bd0ed14b48fab49a835b0ffa5e88627c0178d405bcfdd4e7",
-"retrieved_at": "2026-11-30T18:25:58Z",
+"payload_hash": "de2e6a34112bed975a6a0db798d209dc30597bd982cf3e918ab4b800e5f50098",
+"retrieved_at": "2026-12-07T18:30:31Z",
 "system": "github",
 "url": "https://github.com/a2ui-project/a2ui"
 }
