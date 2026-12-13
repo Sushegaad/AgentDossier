@@ -13,8 +13,27 @@ updates:
   - package-ecosystem: npm
     directory: /web
     schedule: { interval: weekly }
+    # Minor and patch bumps travel together and merge green. A major of the framework or toolchain
+    # (Astro, its integrations, TypeScript, Vitest, React) is a deliberate migration — the grouped PR
+    # that bundled Astro 5→7 with TypeScript 5→7 and Vitest 3→5 failed `npm ci` on every regeneration
+    # and could never merge — so majors come one dependency at a time and do not block the rest.
     groups:
-      npm: { patterns: ["*"] }
+      npm-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    ignore:
+      - dependency-name: astro
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@astrojs/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      - dependency-name: vitest
+        update-types: ["version-update:semver-major"]
+      - dependency-name: react
+        update-types: ["version-update:semver-major"]
+      - dependency-name: react-dom
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: docker
     directory: /deploy
     schedule: { interval: weekly }
