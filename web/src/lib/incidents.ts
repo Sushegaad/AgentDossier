@@ -4,6 +4,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { load as yamlLoad } from "js-yaml";
+import type { IncidentRow } from "./incident-filter";
 
 export type AiRole = "attacker" | "defender" | "target";
 
@@ -270,4 +271,29 @@ function uuidFrom(s: string): string {
   out[8] = (out[8] & 0x3f) | 0x80;
   const hex = out.map((b) => b.toString(16).padStart(2, "0"));
   return `${hex.slice(0, 4).join("")}-${hex.slice(4, 6).join("")}-${hex.slice(6, 8).join("")}-${hex.slice(8, 10).join("")}-${hex.slice(10, 16).join("")}`;
+}
+
+/** The slim row the /traces/ island renders (build time → props). */
+export function toIncidentRow(inc: Incident, attention: Set<string>): IncidentRow {
+  return {
+    id: inc.id,
+    title: inc.title,
+    date: String(inc.date),
+    window: inc.window ?? null,
+    ai_role: inc.ai_role,
+    category: inc.category ?? "incident",
+    summary: inc.summary,
+    attacker: inc.attacker?.description ?? "",
+    defender: inc.defender?.description ?? "",
+    scale: inc.scale ?? null,
+    impact: inc.impact ?? null,
+    tactics: inc.tactics ?? [],
+    sources: (inc.sources ?? []).map((s) => ({ title: s.title, url: s.url, outlet: s.outlet ?? null })),
+    machine: machineReviewed(inc),
+    cves: inc.cves ?? [],
+    models_named: (inc.models_named ?? []).map((m) => ({ name: m.name, role: m.role })),
+    lessons: inc.lessons ?? [],
+    related_agents: inc.related_agents ?? [],
+    attention: attention.has(inc.id),
+  };
 }

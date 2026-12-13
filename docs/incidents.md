@@ -42,6 +42,27 @@ Each incident is downloadable as raw JSON (`/traces/<id>.json`) and as a **STIX 
 attacker/defender identities, so the registry is usable in threat-intel tooling. The whole
 registry is at `/traces/export.json`.
 
+## On the site
+
+`/traces/` is a React island (`web/src/components/TracesApp.tsx`) over the registry, rendered at
+build time from `incidents.yaml` (`toIncidentRow`). It opens with **the shape of the record**, each
+mark a filter: incidents per month, the agent's role as a proportional bar (attacker / target /
+defender), category chips, and the **14 ATT&CK tactics as a heat strip** (two-letter tiles in
+kill-chain order, shaded by how many incidents involve the tactic). Below: word search over title,
+attacker, defender, agents named and CVE ids; **preset views** (Agent as attacker · Red-team
+disclosures · Exfiltration · Named a CVE · New since last refresh — `?view=<key>`); Table /
+**Tactic matrix** (one dot per tactic per incident, coloured by role — a small ATT&CK Navigator) /
+**Timeline** (one mark per incident by date in a lane per role). The ledger has a role gutter,
+monospace id and date, a red dot on rows published since the last refresh, the headline, one line
+"attacker → defender", tactic tiles, source count and whether the row is machine-reviewed or
+hand-curated, and a flag when a source link needs attention. A row opens a **drawer**: a kill-chain
+ribbon with the incident's tactics lit, the summary, when / attacker / defender / scale / impact /
+models named / CVEs on record, lessons as a pull quote, sources, and buttons to the full page and
+the STIX export. Keys: `/` search, `j`/`k` move, `Enter` open, `Esc` close, `c` copy id.
+Filters live in the query string (`?role=attacker&tactic=TA0010`, `?month=2026-10`, `?view=cve`).
+Model: `web/src/lib/incident-filter.ts`, tested in `web/tests/traces-app.test.ts`. The tactic tiles
+cover exactly the 14 ids the site labels, and the review only emits those.
+
 ## Where new entries come from
 
 - Curated from public reports — the first thirteen (ForcedLeak, EchoLeak, CamoLeak, the Gemini CLI

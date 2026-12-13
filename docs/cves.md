@@ -84,15 +84,26 @@ advisories) to this registry instead of filing them as incident candidates.
 
 ## On the site
 
-- `/cves/` — the list: a React island over `/cves/list.json` (one slim row per CVE, ~0.9 MB
-  uncompressed; the full 3.5 MB index is `/cves/export.json`). Facets: KEV, reviewed, severity,
-  attack surface, category, product, year, fix status; word search over id, products, CWE and
-  description; sort by published, last modified, CVSS score or id; CSV export of the visible rows.
-  Filters live in the query string (`/cves/?surface=prompt_injection&kev=1`), so a view is a link.
-  With no query string the page opens on **critical** rows (`DEFAULT_FILTERS`); "Show all
-  severities" clears that and is written as `?all=1` so a reload keeps it. The home page shows the
-  six newest critical CVEs with a link to the tab.
-  Facet counts are computed against the *other* filters, so a count says what choosing it gives.
+- `/cves/` — the list: a React island (`CveApp.tsx`) over `/cves/list.json` (one slim row per CVE,
+  ~1 MB uncompressed; the full index is `/cves/export.json`). It opens with **the shape of the
+  record** — a strip of charts over the whole registry, each a filter: CVEs published per month
+  since 2025 (red caps mark months with a KEV entry), the severity split as a proportional bar,
+  category chips, and a **surface × severity heatmap** (11 × 4; a cell sets both filters). Below:
+  word search over id, products, CWE and description; **preset views** (In CISA KEV · Critical this
+  quarter · Prompt injection · MCP servers & clients · Critical, no fix stated · New since last
+  refresh — `?view=<key>`); Table / **By product** (severity-mix bars, click to filter) / **Timeline**
+  (one mark per CVE by date and severity lane, KEV enlarged); sort; KEV-only and fix-known chips;
+  copy-as-CSV of the visible rows. The ledger has a severity gutter, monospace id and date, a red
+  dot on rows published since the previous refresh, CWE chips linking to MITRE, product chips with
+  a two-letter mark, surface tags, the official severity pill and "fix known"; hover tools copy the
+  id or open NVD. A row opens a **drawer** (the summary, a four-stop life-line published → modified
+  → KEV → fix, products, CWE, cross-links, buttons to the full page, CVE.org and NVD). Keys: `/`
+  search, `j`/`k` move, `Enter` open, `Esc` close, `c` copy id, `o` open NVD.
+  Filters live in the query string (`?surface=prompt_injection&severity=CRITICAL`, `?month=2026-10`,
+  `?view=kev`), so a view is a link. With no query string the page opens on **critical** rows
+  (`DEFAULT_FILTERS`); "show all" is written as `?all=1` so a reload keeps it. The home page shows
+  the six newest critical CVEs with a link to the tab. Model and URL round-trip:
+  `web/src/lib/cve-filter.ts`, tested in `web/tests/cves.test.ts` and `traces-app.test.ts`.
 - `/cves/<id>/` and `/cves/<id>.json` — one record: the official description, CVSS (version,
   score, vector, who scored it), CWE, NVD status, CNA, affected products with fixed-in versions,
   KEV details, deduplicated references, links to dossiers and traces, and *why it is listed here*

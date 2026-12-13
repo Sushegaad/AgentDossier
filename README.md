@@ -46,12 +46,19 @@ the agent:
 
 [![Gemini Enterprise agents dossier: identity T4, FedRAMP 20x registry match, protocol cards found but invalid](docs/screenshots/dossier-gemini.png)](https://sushegaad.github.io/AgentDossier/agents/google-gemini-enterprise-agents/)
 
+The incident registry opens with the shape of the record — incidents per month, the
+agent's role, the 14 ATT&CK tactics as a heat strip — and every mark is a filter; the
+ruled ledger beneath it, a tactic matrix and a timeline show the same rows:
+
+[![The Traces registry: a strip of clickable charts (incidents by month, AI role, ATT&CK tactic tiles), preset views, and a ruled ledger with one incident per row — id and date, headline, attacker → defender, tactic tiles, sources](docs/screenshots/traces-registry.png)](https://sushegaad.github.io/AgentDossier/traces/)
+
 Every official CVE that touches an agent — product, framework, protocol implementation
 or the infrastructure agents call through — is one filterable list, with the official
 severity and this registry's attack-surface tags, exploited-in-the-wild flag and links
-to dossiers and traces:
+to dossiers and traces. The strip above the table (CVEs per month with KEV marks, the
+severity split, a surface × severity heatmap) filters it:
 
-[![The CVE registry filtered to prompt-injection CVEs of critical and high severity: facets on the left, one row per CVE with severity, products, the official description and surface tags](docs/screenshots/cves-prompt-injection.png)](https://sushegaad.github.io/AgentDossier/cves/)
+[![The CVE registry filtered to critical prompt-injection CVEs: the chart strip with the heatmap cell selected, preset chips, and the ledger with one CVE per row — id, official description, CWE, products, surface tags, severity](docs/screenshots/cves-prompt-injection.png)](https://sushegaad.github.io/AgentDossier/cves/)
 
 ## Example use case
 
@@ -219,8 +226,9 @@ decide.
   dossiers and incidents, with a maintainer's include/exclude layer — rebuilt
   every Monday (`data/cves/`, [`docs/cves.md`](docs/cves.md)). On the site:
   [`/cves/`](https://sushegaad.github.io/AgentDossier/cves/) — opens on the critical
-  rows; filter by severity,
-  attack surface, category, product, year and KEV; search; a page and JSON per
+  rows under a strip of clickable charts (per month with KEV marks, severity split,
+  surface × severity heatmap); preset views, search, sort, table / by-product /
+  timeline views, a detail drawer per row, keyboard navigation; a page and JSON per
   CVE; CSV and JSON export; every filtered view is a link. Each dossier's
   Security row and a CVE band show what the registry links to that agent;
   incident pages list the CVEs their sources name. A CVE count never changes

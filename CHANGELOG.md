@@ -6,6 +6,24 @@ listed in `docs/methodology.md`.
 
 ## [Unreleased]
 
+### Changed — the Traces and CVEs registries redesigned for researchers
+- Both pages open with **the shape of the record**: a strip of small charts over the whole registry,
+  each of which is a filter. Traces: incidents per month, the agent's role, category chips and the
+  14 ATT&CK tactics as a heat strip. CVEs: CVEs published per month with KEV months marked, the
+  severity split, category chips and a surface × severity heatmap.
+- The tables became **ruled ledgers** with a meaning-bearing gutter (role; severity), monospace ids
+  and dates, a headline with detail beneath ("attacker → defender"; the official description with
+  CWE and category chips), tactic / surface tiles, product chips, a red dot on rows new since the
+  last refresh, and hover tools (copy id; page / NVD).
+- **Views:** Traces — table, tactic matrix (a small ATT&CK Navigator), timeline. CVEs — table, by
+  product (severity-mix bars), timeline by severity lane with KEV enlarged.
+- **Preset views** as chips (shareable `?view=…` links), a **detail drawer** per row (kill-chain
+  ribbon and lessons for an incident; a published → modified → KEV → fix life-line for a CVE), and
+  keyboard navigation (`/`, `j`/`k`, `Enter`, `Esc`, `c`, `o`). Copy-as-CSV replaces the download.
+- `/traces/` is now a React island (`TracesApp.tsx`; `web/src/lib/incident-filter.ts`); `CveApp.tsx`
+  was rewritten on the same shared pieces (`components/registry/`). Facet counts: 40 vitest tests.
+  README gains a traces screenshot; the CVE screenshot is re-shot. axe 0 on both pages.
+
 ### Changed — critical CVEs first
 - `/cves/` opens on rows rated *critical* (official CVSS); "Show all severities" lifts that, and the
   choice survives a reload (`?all=1`). The home page gains a "Critical CVEs behind agents" section:

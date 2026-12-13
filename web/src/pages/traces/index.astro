@@ -1,7 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { loadIndex, loadTraceStore } from "../../lib/catalog";
-import { TACTIC_LABEL, incidentSlug, loadCandidates, loadIncidents, loadSourceCheck, machineReviewed } from "../../lib/incidents";
+import TracesApp from "../../components/TracesApp";
+import { TACTIC_LABEL, loadCandidates, loadIncidents, loadSourceCheck, machineReviewed, toIncidentRow } from "../../lib/incidents";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const index = loadIndex();
@@ -19,6 +20,9 @@ const candidatesUrl = "https://github.com/Sushegaad/AgentDossier/blob/main/data/
 const check = loadSourceCheck();
 const attention = new Set(check?.needs_attention ?? []);
 const machine = incidents.filter(machineReviewed).length;
+const rows = incidents.map((i) => toIncidentRow(i, attention));
+// rows on or after the last refresh date carry the "new" mark
+const lastRefresh = cands?.reviewedOn ?? cands?.scoutedOn ?? (set?.collected_on ? String(set.collected_on) : "9999");
 ---
 
 <Base title="Traces" description="Public traces of AI agents attacking or defending systems — an incident registry with tactics, timelines and sources.">
@@ -28,7 +32,8 @@ const machine = incidents.filter(machineReviewed).length;
     <p class="body" style="max-width: 72ch">
       The public traces of AI agents attacking or defending systems that this registry has found and
       curated from post-mortems, advisories, filings and the press. Each row is one incident — open it
-      for the timeline, what defenders can take from it, the tactics and the sources. "Defenders can't
+      for the timeline, what defenders can take from it, the tactics and the sources. The strip is the
+      shape of the record so far; click any mark to filter. "Defenders can't
       learn from what they can't see," so this is the record so far, and
       <a href={`${base}/methodology/#traces`}>how it is collected</a>.
     </p>
@@ -43,39 +48,10 @@ const machine = incidents.filter(machineReviewed).length;
       <a class="btn small" href={`${base}/traces/export.json`} style="margin-left: auto">Export registry (JSON)</a>
     </div>
 
-    <div class="scroll-x" tabindex="0">
-      <table>
-        <thead>
-          <tr>
-            <th>ID</th>
-            <th>Incident</th>
-            <th>AI role</th>
-            <th>Attacker</th>
-            <th>Defender</th>
-            <th>Tactics</th>
-            <th>Sources</th>
-          </tr>
-        </thead>
-        <tbody>
-          {incidents.map((inc) => (
-            <tr>
-              <td style="white-space: nowrap; font-weight: 800"><a href={`${base}/traces/${incidentSlug(inc.id)}/`} style="color: var(--ink)">{inc.id}</a><div class="tiny muted">{inc.date}</div></td>
-              <td>
-                <a href={`${base}/traces/${incidentSlug(inc.id)}/`} style="font-weight: 700; color: var(--ink)">{inc.title}</a>
-                {inc.window && <div class="tiny muted">{inc.window}</div>}
-              </td>
-              <td class="small">{inc.ai_role}</td>
-              <td class="small">{inc.attacker.description}</td>
-              <td class="small">{inc.defender.description}</td>
-              <td class="tiny" style="white-space: nowrap">{(inc.tactics ?? []).join(" · ") || "—"}</td>
-              <td class="small">{inc.sources.length}{machineReviewed(inc) ? <div class="tiny muted">machine-reviewed</div> : inc.reviewer ? "" : <div class="tiny muted">unreviewed</div>}{attention.has(inc.id) && <div class="tiny" style="color: var(--danger)" title="a source link moved or no longer answers">⚠ source link</div>}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <TracesApp client:load rows={rows} lastRefresh={String(lastRefresh)} />
+
     <p class="tiny muted" style="margin-top: 10px">
-      {tacticsUsed.map((t) => `${t} ${TACTIC_LABEL[t] ?? ""}`).join(" · ")} (MITRE ATT&CK). Compiled from the linked public sources, as reported — not attributions, findings of fault or legal conclusions. Rows marked <em>machine-reviewed</em> were read and published by the weekly review ({cands?.reviewedBy ?? "a model"}) from their sources, with every decision on record; the first rows were written by hand.{check && <> Source links re-checked {check.checked_on}: {check.summary.ok} of {check.sources_checked} answer{attention.size ? `; ${attention.size} flagged below` : ""}.</>}
+      Tactic tiles: {tacticsUsed.map((t) => `${TACTIC_LABEL[t] ?? t} (${t})`).join(" · ")} (MITRE ATT&CK). Compiled from the linked public sources, as reported — not attributions, findings of fault or legal conclusions. Rows marked <em>machine-reviewed</em> were read and published by the weekly review ({cands?.reviewedBy ?? "a model"}) from their sources, with every decision on record; the first rows were written by hand.{check && <> Source links re-checked {check.checked_on}: {check.summary.ok} of {check.sources_checked} answer{attention.size ? `; ${attention.size} flagged below` : ""}.</>}
     </p>
 
     <section style="border-top: 2px solid var(--rule); margin-top: 40px; padding-top: 20px; max-width: 76ch">

@@ -1,7 +1,6 @@
 ---
 import CveApp from "../../components/CveApp";
 import Base from "../../layouts/Base.astro";
-import { CATEGORY_LABEL, CATEGORY_ORDER } from "../../lib/cve-filter";
 import { loadCves, productNames } from "../../lib/cves";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -11,9 +10,10 @@ const asOf = idx?.built_at ? idx.built_at.slice(0, 10) : "the last build";
 const names = productNames();
 const listed = Object.keys(names).length;
 const kev = records.filter((r) => r.kev).length;
-const byCategory = Object.fromEntries(CATEGORY_ORDER.map((c) => [c, records.filter((r) => r.category === c).length]));
 const years = [...new Set(records.map((r) => r.published.slice(0, 4)))].sort();
 const span = years.length ? `${years[0]}–${years[years.length - 1]}` : "";
+// rows published on or after the previous weekly run carry the "new" mark
+const lastRefresh = idx?.built_at ? new Date(new Date(idx.built_at).getTime() - 7 * 86400000).toISOString().slice(0, 10) : "9999-12-31";
 const configUrl = "https://github.com/Sushegaad/AgentDossier/blob/main/config/cve_products.json";
 const docsUrl = "https://github.com/Sushegaad/AgentDossier/blob/main/docs/cves.md";
 ---
@@ -31,16 +31,11 @@ const docsUrl = "https://github.com/Sushegaad/AgentDossier/blob/main/docs/cves.m
       ours, no exploit details, ever.
     </p>
 
-    <div class="stats" style="margin: 18px 0 6px">
-      <div class="stat"><div class="n">{records.length.toLocaleString()}</div><div class="l">CVEs listed, {span}</div></div>
-      <div class="stat"><div class="n">{kev}</div><div class="l">in CISA's Known Exploited Vulnerabilities</div></div>
-      <div class="stat"><div class="n">{idx?.products_matched.length ?? 0}</div><div class="l">of {listed} listed products with a CVE</div></div>
-    </div>
-    <p class="tiny muted" style="margin: 0 0 18px">
-      {CATEGORY_ORDER.map((c) => `${byCategory[c]} ${CATEGORY_LABEL[c].toLowerCase()}`).join(" · ")} · as of {asOf}. Rows are listed by the matching rules; a wrong listing is fixed with a one-line override, never by editing the record.
+    <p class="tiny muted" style="margin: 18px 0 14px">
+      <b>{records.length.toLocaleString()}</b> CVEs listed, {span} · <b>{kev}</b> in CISA's Known Exploited Vulnerabilities · <b>{idx?.products_matched.length ?? 0}</b> of {listed} listed products with a CVE · as of {asOf}, rebuilt every Monday. The strip below is the shape of the record — click a bar, a segment or a cell to filter; the list opens on the critical rows. Rows are listed by the matching rules; a wrong listing is fixed with a one-line override, never by editing the record.
     </p>
 
-    <CveApp client:load productNames={names} />
+    <CveApp client:load productNames={names} lastRefresh={lastRefresh} />
 
     <section style="border-top: 2px solid var(--rule); margin-top: 40px; padding-top: 20px; max-width: 76ch">
       <h2>How a CVE gets on this list</h2>
