@@ -22,7 +22,7 @@ dependencies = []
 [project.optional-dependencies]
 connectors = ["openpyxl>=3.1.5", "feedparser>=6.0.14", "rapidfuzz>=3.14.7", "dnspython>=2.9.2"]
 server = [
-  "fastapi>=0.166.0", "uvicorn[standard]>=0.56.0", "pydantic>=2.14.4", "pydantic-settings>=2.16.4",
+  "fastapi>=0.167.0", "uvicorn[standard]>=0.56.0", "pydantic>=2.14.4", "pydantic-settings>=2.16.4",
   "authlib>=1.9.11", "apscheduler>=3.11.3", "itsdangerous>=2.2",
 ]
 mcp = ["mcp>=2.3.0"]
@@ -30,7 +30,7 @@ mcp = ["mcp>=2.3.0"]
 # and the success check; we run the agent against them and record the trace. Heavy and optional.
 harness = ["agentdojo>=0.1.35"]
 dev = [
-  "pytest>=9.2.0", "pytest-cov>=7.1.0", "hypothesis>=6.170.40", "ruff>=0.17.6", "mypy>=2.4.1",
+  "pytest>=9.2.0", "pytest-cov>=7.1.0", "hypothesis>=6.170.40", "ruff>=0.17.7", "mypy>=2.4.1",
   "openpyxl>=3.1.5", "jsonschema>=4.26.0", "pyyaml>=6.0.4",
 ]
 
