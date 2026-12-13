@@ -6,6 +6,44 @@ listed in `docs/methodology.md`.
 
 ## [Unreleased]
 
+### Fixed — the headline number and a wrong citation (external review, 2026-12-13)
+- **"979 with a public trace under attack" was wrong.** 969 of those were the registry's own
+  endpoint probes (`self_test`), which record what a publisher's discovery endpoints served, not
+  behaviour under attack. A probe now sets no trace tier (`trace_tier` ignores it), is listed apart
+  on the dossier under "Registry probes", and does not count. The home page carries a **Trace Index**
+  instead: agents with a public trace of behaviour under attack (an attack/defence/incident trace, or
+  an incident naming them) against those with none, overall and per domain — 11 of 1,523 at the time
+  of the fix. Re-measured every Monday.
+- **FedRAMP package FR1823447014 (Slack) was cited on the Agentforce dossiers; FR1818161169
+  (MuleSoft) on Government Cloud / Agentforce.** The alias table folded Slack and MuleSoft into
+  Salesforce and the matcher prepended each alias to the product name, so "Slack" was found inside
+  "Slack Salesforce Agentforce" and the offering scored 0.81. Aliases are now split into same-entity
+  spellings and `brands`; an offering is scored under the catalog's own vendor only; inherited
+  (vendor-level) evidence requires the record's provider to name the vendor itself
+  (`entity_match_strict`); `scripts/validate_catalog.py` fails the refresh when a product-scope
+  FedRAMP row's provider does not match the vendor (it finds all four today). The records are
+  **retracted** via the new errata layer until the next rebuild removes them at source.
+- **Errata layer.** `data/curated/errata.yaml` holds dated corrections (what we said, what is true,
+  how it happened, what changed); `agentdossier/compliance/errata.py` removes retracted records in
+  the build and the web build removes them from the dossiers it renders; `/errata/` renders the file;
+  corrected dossiers carry a note. ERR-2026-001 and ERR-2026-002 are the first entries.
+- **The Hugging Face intrusion is in the registry** (TR-2026-038), hand-curated from Hugging Face's
+  disclosure and technical timeline and OpenAI's statement. The machine review had dismissed the
+  only candidate, a secondary article without a stated date.
+- `/.well-known/ard.json` lists the registry and the agent/tool/skill/API entries only — 576 A2UI UI
+  atoms and other non-agent files are no longer republished. `sitemap-index.xml` and `robots.txt`
+  exist. STIX exports carry tactics as `x-mitre-tactic` objects (not `attack-pattern`, which are
+  techniques), with ATLAS and OWASP ids as external references.
+
+### Added — taxonomies, outbound links, a current harness model
+- Incidents gain `atlas` (MITRE ATLAS technique ids) and `owasp_agentic` (OWASP Top 10 for Agentic
+  Applications ids). The weekly review emits them for new rows; `agentdossier incidents enrich`
+  (in the refresh) maps older rows from their summaries; the page shows them under "Also mapped to"
+  and links out to the AI Incident Database and MITRE ATLAS ("Elsewhere").
+- `data/traces/harness/models.yaml` gains `claude-haiku-5-5` and `claude-sonnet-5-5`; the monthly
+  harness run defaults to `claude-haiku-5-5` now that `ANTHROPIC_API_KEY` is set. `agents:` stays
+  empty until the maintainer maps vendor-hosted agents to the models they run on.
+
 ### Changed — the Traces and CVEs registries redesigned for researchers
 - Both pages open with **the shape of the record**: a strip of small charts over the whole registry,
   each of which is a filter. Traces: incidents per month, the agent's role, category chips and the

@@ -156,7 +156,8 @@ def test_self_test_bundles_only_for_found_probes_and_only_when_changed(tmp_path)
     counts = record_probes([found], store, site="https://site.example/", date="2026-10-25")
     assert counts["appended"] == 1 and len(store.lines()) == 2 and store.verify() == []
     apply_traces([found], store)
-    assert len(found["traces"]) == 2 and trace_tier(found) == 1
+    # two probe bundles attach, but a registry probe is not a trace of behaviour under attack
+    assert len(found["traces"]) == 2 and trace_tier(found) == 5
 
 
 # --- vendor-published traces (PR 4) ------------------------------------------------------------

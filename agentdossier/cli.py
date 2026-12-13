@@ -447,6 +447,33 @@ def cmd_incidents(args: argparse.Namespace) -> int:
             f"{len(rr.errors)} errors{' (dry run)' if args.dry_run else ''}"
         )
         return 1 if rr.errors and not rr.published and not rr.dismissed else 0
+    if args.action == "enrich":
+        from .incidents import review as rv  # noqa: PLC0415
+
+        model = args.model or rv.DEFAULT_MODEL
+        if args.offline:
+            completer = rv.offline_completer(Path(args.offline))
+        else:
+            key = os.environ.get("ANTHROPIC_API_KEY")
+            if not key:
+                print("incidents enrich: ANTHROPIC_API_KEY is not set — nothing mapped", file=sys.stderr)
+                return 0 if args.allow_missing_key else 2
+            completer = rv.anthropic_completer(key, model)
+        out = rv.enrich(
+            completer=completer,
+            model=model,
+            incidents_path=Path(args.incidents),
+            limit=args.limit,
+            dry_run=args.dry_run,
+        )
+        for row in out["enriched"]:
+            print(f"  {row['id']}: ATLAS {row['atlas'] or '—'} · OWASP {row['owasp_agentic'] or '—'}")
+        for err in out["errors"]:
+            print(f"  error {err}", file=sys.stderr)
+        print(
+            f"incidents enrich ({model}): {len(out['enriched'])} rows mapped, {len(out['errors'])} errors{' (dry run)' if args.dry_run else ''}"
+        )
+        return 0
     if args.action == "recheck":
         from .incidents import recheck as rc  # noqa: PLC0415
 
@@ -685,8 +712,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     p.add_argument(
         "action",
-        choices=["scout", "review", "draft", "dismiss", "recheck"],
-        help="scout: read the feeds and update the candidates file; review: read every new candidate's source with a model and publish or dismiss it (ANTHROPIC_API_KEY); draft: scaffold a placeholder incident from a candidate by hand; dismiss: drop a candidate (or retract) for good; recheck: re-fetch every published incident's sources and record which still answer",
+        choices=["scout", "review", "enrich", "draft", "dismiss", "recheck"],
+        help="scout: read the feeds and update the candidates file; review: read every new candidate's source with a model and publish or dismiss it (ANTHROPIC_API_KEY); enrich: map published rows to MITRE ATLAS and the OWASP Agentic Top 10 from their summaries; draft: scaffold a placeholder incident from a candidate by hand; dismiss: drop a candidate (or retract) for good; recheck: re-fetch every published incident's sources and record which still answer",
     )
     p.add_argument("id", nargs="?", help="candidate id (draft, dismiss)")
     p.add_argument("--sources", default=str(CONFIG_DIR / "trace_sources.json"))

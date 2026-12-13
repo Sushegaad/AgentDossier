@@ -40,6 +40,16 @@
       "description": "MITRE ATT&CK tactic ids the maintainer mapped from the public reports",
       "items": { "type": "string", "pattern": "^TA[0-9]{4}$" }
     },
+    "atlas": {
+      "type": "array",
+      "description": "MITRE ATLAS technique ids (AML.Txxxx or AML.Txxxx.xxx) the reviewer mapped from the reports",
+      "items": { "type": "string", "pattern": "^AML\\.T[0-9]{4}(\\.[0-9]{3})?$" }
+    },
+    "owasp_agentic": {
+      "type": "array",
+      "description": "OWASP Top 10 for Agentic Applications ids (ASI01–ASI10) the reviewer mapped from the reports",
+      "items": { "type": "string", "pattern": "^ASI(0[1-9]|10)$" }
+    },
     "timeline": {
       "type": "array",
       "items": {

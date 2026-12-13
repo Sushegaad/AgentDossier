@@ -22,6 +22,7 @@ what to take from it, and sources.
 | `timeline` | dated lines, each with an evidence tier and a source index |
 | `lessons` | what a defender can take from it (the maintainer's reading) |
 | `related_agents` | catalog slugs; the registry and the dossier cross-link both ways |
+| `atlas`, `owasp_agentic` | MITRE ATLAS technique ids (`AML.Txxxx`) and OWASP Top 10 for Agentic Applications ids (`ASI01`–`ASI10`) the reviewer mapped; the review emits them for new rows and `agentdossier incidents enrich` fills them for older rows from the summary; shown on the page and in the STIX external references |
 | `cves` | official CVE ids the sources name (`CVE-YYYY-NNNN`); the incident page links each to its registry page (or the official record when it is not listed there), and the CVE registry links back (`related_incidents`) |
 | `sources` | at least one public https source with a date |
 | `reviewer` / `checked_on` | null until a person has checked the entry |
@@ -38,7 +39,7 @@ what to take from it, and sources.
 ## Export
 
 Each incident is downloadable as raw JSON (`/traces/<id>.json`) and as a **STIX 2.1** bundle
-(`/traces/<id>/stix.json`) — an `incident` object, an `attack-pattern` per tactic, and the
+(`/traces/<id>/stix.json`) — an `incident` object, an `x-mitre-tactic` per tactic (ATT&CK tactics are not `attack-pattern`s, which are techniques), and the
 attacker/defender identities, so the registry is usable in threat-intel tooling. The whole
 registry is at `/traces/export.json`.
 

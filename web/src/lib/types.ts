@@ -149,6 +149,8 @@ export interface ProtocolBlock {
 }
 
 export interface Resource {
+  /** errata ids that corrected this dossier (web build; see data/curated/errata.yaml) */
+  errata?: string[];
   id: string;
   slug: string;
   name: string;

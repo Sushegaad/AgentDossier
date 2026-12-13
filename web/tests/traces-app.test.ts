@@ -16,6 +16,8 @@ const inc = (over: Partial<IncidentRow>): IncidentRow => ({
   scale: null,
   impact: null,
   tactics: ["TA0001", "TA0010"],
+  atlas: [],
+  owasp_agentic: [],
   sources: [{ title: "t", url: "https://a.example/", outlet: "A" }],
   machine: true,
   cves: [],

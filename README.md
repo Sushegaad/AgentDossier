@@ -185,7 +185,15 @@ decide.
 - **Security and GRC teams.** Read the publisher-identity tier, the protocol
   posture (verified / documented / none), the CVE keyword check, and — the part
   the market lacks most — public **traces** of the agent under prompt injection
-  and tool abuse. "No public trace found" is stated plainly rather than hidden.
+  and tool abuse. "No public trace found" is stated plainly rather than hidden; the
+  registry's own endpoint probes are listed apart and never count as a trace. The
+  home page's **Trace Index** says how many agents have a public trace under attack
+  and how many have none, overall and per domain, re-measured every Monday.
+- **Errata, on the record.** [`/errata/`](https://sushegaad.github.io/AgentDossier/errata/)
+  lists every correction with a date — what we said, what is true, how it happened,
+  what changed — and a retraction is applied by the build itself
+  (`data/curated/errata.yaml`). A build-time citation check fails the refresh when a
+  product-scope FedRAMP row's provider does not match the agent's vendor.
 - **Platform and enterprise architecture.** Run the same engine against your
   own network to inventory the agents already deployed, qualify them against a
   policy, and route them through a decision workflow whose approval can be

@@ -153,7 +153,12 @@ def run(
                 cl_report.produced += len(recs)
     reports["vendor_claims"] = cl_report.as_dict()
 
-    # 5. Finalize per resource: dedupe, freshness, wording, credit
+    # 5. Errata: retracted records never come back, whatever the matcher decided
+    from . import errata  # noqa: PLC0415
+
+    reports["errata"] = {"source": "errata", "retracted": errata.apply(resources)}
+
+    # 6. Finalize per resource: dedupe, freshness, wording, credit
     for res in resources:
         raw = res.pop("compliance_raw", [])
         res["compliance"] = finalize(raw, int(res.get("identity", {}).get("tier", 5)))

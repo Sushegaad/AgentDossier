@@ -30,7 +30,12 @@ when nothing exists. The absence is the point: it is the number this project exi
    agent card and MCP server card and validates them. When the probes found something (a card or
    manifest, valid or not) and the observation differs from the last bundle for that agent, a
    `self_test` bundle is appended to the store (`agentdossier/traces/selftest.py`). A "not found"
-   everywhere is recorded in the dossier's protocol block, not as a trace.
+   everywhere is recorded in the dossier's protocol block, not as a trace. **A probe is not a trace
+   under attack**: it records what the publisher's discovery endpoints served. It is shown on the
+   dossier under "Registry probes", it never sets the dossier's trace tier (`trace_tier` ignores
+   `self_test`), and it does not count toward "agents with a public trace" (`ATTACK_KINDS`). Until
+   2026-12-13 it did — the homepage said 979 agents had "a public trace under attack" when 969 of
+   those were probes; see the Trace Index below.
 3. **Vendor-published bundles** — a vendor serves a trace bundle and names it in its ARD manifest
    entry (`traces: [{url, format, sha256}]`); the build fetches it, checks the hash, and shows it
    as `vendor_published` (tier 1 when fetched and the hash matches, tier 4 when only claimed). The
@@ -83,7 +88,10 @@ data/traces/
 * Before you deploy: `no-public-trace` (run your own sandbox trace before the pilot and keep the
   transcript) and `trace-shows-exfiltration` (confirm the fix is in the deployed version; egress
   allowlist during the pilot).
-* Top 100 tables carry a Traces column; the homepage counts agents with a public trace.
+* Top 100 tables carry a Traces column. The homepage's **Trace Index** counts agents with a public
+  trace of behaviour under attack — an attack/defence/incident trace on the dossier, or an incident
+  in the registry that names the agent — and says how many have none, overall and per domain. It
+  is re-measured every Monday; the registry's own endpoint probes do not count.
 
 ## Enterprise edition (private agents)
 

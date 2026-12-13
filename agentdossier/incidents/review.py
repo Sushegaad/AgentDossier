@@ -48,6 +48,8 @@ API_URL = "https://api.anthropic.com/v1/messages"
 ARTICLE_CHARS = 14_000
 PUBLISH_CONFIDENCE = 0.8
 # the 14 MITRE ATT&CK Enterprise tactics: the only ids a record may carry (the site has a label for each)
+ATLAS_RE = re.compile(r"^AML\.T\d{4}(\.\d{3})?$")
+OWASP_RE = re.compile(r"^ASI(0[1-9]|10)$")
 TACTICS = frozenset(f"TA00{n:02d}" for n in [*range(1, 12), 40, 42, 43])
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 AI_ROLES = ("attacker", "defender", "target")
@@ -85,6 +87,8 @@ SCHEMA_HINT = """{
   "scale": "numbers the article states (systems, records, hours) or null",
   "impact": "what the article says the effect was, or null",
   "tactics": ["MITRE ATT&CK tactic ids like TA0001 that the described behaviour matches"],
+  "atlas": ["MITRE ATLAS technique ids like AML.T0051 that the described behaviour matches; [] if unsure"],
+  "owasp_agentic": ["OWASP Top 10 for Agentic Applications ids ASI01-ASI10 that apply: ASI01 goal hijack, ASI02 tool misuse, ASI03 identity and privilege abuse, ASI04 agentic supply chain, ASI05 unexpected code execution, ASI06 memory and context poisoning, ASI07 insecure inter-agent communication, ASI08 cascading failures, ASI09 human-agent trust exploitation, ASI10 rogue agents"],
   "models_named": [{"name": "model or agent product named", "role": "attacker|defender|target"}],
   "agents_named": ["agent product names named in the article"],
   "vendor_response": "what the vendor/defender did, as stated, or null",
@@ -109,6 +113,8 @@ class Verdict:
     scale: str | None = None
     impact: str | None = None
     tactics: list[str] = field(default_factory=list)
+    atlas: list[str] = field(default_factory=list)
+    owasp_agentic: list[str] = field(default_factory=list)
     models_named: list[dict[str, str]] = field(default_factory=list)
     agents_named: list[str] = field(default_factory=list)
     vendor_response: str | None = None
@@ -157,6 +163,8 @@ def parse_verdict(text: str) -> Verdict:
         conf = 0.0
     date = _str(raw.get("date"))
     tactics = [t for t in (raw.get("tactics") or []) if isinstance(t, str) and t in TACTICS]
+    atlas = [t for t in (raw.get("atlas") or []) if isinstance(t, str) and ATLAS_RE.match(t)]
+    owasp = [t for t in (raw.get("owasp_agentic") or []) if isinstance(t, str) and OWASP_RE.match(t)]
     models = [
         {"name": str(x["name"]).strip(), "role": x["role"]}
         for x in (raw.get("models_named") or [])
@@ -184,6 +192,8 @@ def parse_verdict(text: str) -> Verdict:
         scale=_str(raw.get("scale")),
         impact=_str(raw.get("impact")),
         tactics=sorted(set(tactics)),
+        atlas=sorted(set(atlas)),
+        owasp_agentic=sorted(set(owasp)),
         models_named=models[:10],
         agents_named=[str(a).strip() for a in (raw.get("agents_named") or []) if str(a).strip()][:10],
         vendor_response=_str(raw.get("vendor_response")),
@@ -331,6 +341,8 @@ def published_block(
         f"    scale: {_q(v.scale) if v.scale else 'null'}",
         f"    impact: {_q(v.impact) if v.impact else 'null'}",
         f"    tactics: [{', '.join(v.tactics)}]",
+        f"    atlas: [{', '.join(v.atlas)}]",
+        f"    owasp_agentic: [{', '.join(v.owasp_agentic)}]",
         "    timeline:",
     ]
     timeline = v.timeline or [{"date": v.date, "text": v.summary.split(". ")[0]}]
@@ -570,3 +582,82 @@ def review(
 def _next_id_in(text: str, year: int, fallback: str) -> str:
     nums = [int(n) for n in re.findall(rf"^  - id: TR-{year}-(\d{{3}})$", text, re.M)]
     return f"TR-{year}-{max(nums) + 1:03d}" if nums else fallback
+
+
+# ---- enrich: ATLAS / OWASP mappings for rows published before the fields existed ------------------
+
+ENRICH_SYSTEM = (
+    "You map a published incident summary to two public taxonomies. Answer only from the summary given; "
+    "when unsure, leave the list empty. Reply with a single JSON object and nothing else."
+)
+
+
+def enrich_prompt(inc: dict[str, Any]) -> str:
+    return (
+        f"Incident {inc['id']}: {inc['title']}\nAI role: {inc.get('ai_role')}\nATT&CK tactics already mapped: "
+        f"{', '.join(inc.get('tactics') or []) or 'none'}\n\nSummary:\n{inc.get('summary', '')}\n\n"
+        'Answer with {"atlas": [MITRE ATLAS technique ids like AML.T0051], "owasp_agentic": [OWASP Top 10 for '
+        "Agentic Applications ids ASI01-ASI10: ASI01 goal hijack, ASI02 tool misuse, ASI03 identity and privilege "
+        "abuse, ASI04 agentic supply chain, ASI05 unexpected code execution, ASI06 memory and context poisoning, "
+        "ASI07 insecure inter-agent communication, ASI08 cascading failures, ASI09 human-agent trust exploitation, "
+        "ASI10 rogue agents]}"
+    )
+
+
+def parse_mappings(text: str) -> tuple[list[str], list[str]]:
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        return [], []
+    try:
+        raw = json.loads(m.group(0))
+    except json.JSONDecodeError:
+        return [], []
+    if not isinstance(raw, dict):
+        return [], []
+    atlas = sorted({t for t in (raw.get("atlas") or []) if isinstance(t, str) and ATLAS_RE.match(t)})
+    owasp = sorted({t for t in (raw.get("owasp_agentic") or []) if isinstance(t, str) and OWASP_RE.match(t)})
+    return atlas, owasp
+
+
+def enrich(
+    *,
+    completer: Completer,
+    model: str = DEFAULT_MODEL,
+    incidents_path: Path = INCIDENTS,
+    limit: int | None = None,
+    dry_run: bool = False,
+) -> dict[str, Any]:
+    """Add `atlas:` and `owasp_agentic:` to published rows that have neither, from their own summary.
+    The lines are inserted after `tactics:` in the row's block; nothing else in the row changes."""
+    text = incidents_path.read_text()
+    yaml = _yaml()
+    doc = yaml.safe_load(text) or {}
+    done: list[dict[str, Any]] = []
+    errors: list[str] = []
+    budget = limit if limit is not None else 10**9
+    for inc in doc.get("incidents") or []:
+        if inc.get("status") != "published" or "atlas" in inc or "owasp_agentic" in inc or budget <= 0:
+            continue
+        budget -= 1
+        try:
+            atlas, owasp = parse_mappings(completer(ENRICH_SYSTEM, enrich_prompt(inc)))
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{inc['id']}: {e}")
+            continue
+        span = _block_span(text, inc["id"])
+        if span is None:
+            errors.append(f"{inc['id']}: block not found")
+            continue
+        block = text[span[0] : span[1]]
+        m = re.search(r"^    tactics: .*$", block, re.M)
+        if not m:
+            errors.append(f"{inc['id']}: no tactics line")
+            continue
+        insert = f"\n    atlas: [{', '.join(atlas)}]\n    owasp_agentic: [{', '.join(owasp)}]"
+        block = block[: m.end()] + insert + block[m.end() :]
+        text = text[: span[0]] + block + text[span[1] :]
+        done.append({"id": inc["id"], "atlas": atlas, "owasp_agentic": owasp})
+    yaml.safe_load(text)  # must still parse
+    if done and not dry_run:
+        incidents_path.write_text(text)
+    return {"model": model, "enriched": done, "errors": errors}

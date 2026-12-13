@@ -40,6 +40,22 @@ from .traces.store import STORE_ROOT
 from .traces.vendor import fetch_vendor_traces
 from .util import ROOT, Deadline, NetPolicy, domain_of, load_config, now_iso
 
+# ARD entry types the registry republishes in its own /.well-known/ard.json (agents, tool servers,
+# skills, APIs). Everything else a publisher lists (A2UI atoms, markdown, JSON blobs) is kept on the
+# dossier as a discovery observation but is not an agent.
+ARD_REPUBLISH_TYPES = frozenset(
+    {
+        "application/a2a-agent-card+json",
+        "application/mcp-server-card+json",
+        "application/ai-agent+json",
+        "application/ai-skill+md",
+        "application/agent-skills+md",
+        "application/openapi+json",
+        "application/vnd.oai.openapi+json",
+    }
+)
+
+
 ALL_SOURCES = ("seed", "marketplaces", "mcp_registry", "huggingface", "github", "ard_web")
 DISCLAIMER = (
     "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the "
@@ -652,9 +668,12 @@ def write_outputs(
             "version": __version__,
         }
     ]
+    # Only entries that describe an agent, a tool server, a skill or an API are republished. A
+    # publisher's manifest also lists UI atoms, markdown and plain files; those are not agents and
+    # made the registry's own manifest unreadable (576 of 884 entries were A2UI "Heading"/"Divider").
     for r in resources:
         entry = ((r.get("raw") or {}).get("ard_entry")) if isinstance(r.get("raw"), dict) else None
-        if entry:
+        if entry and str(entry.get("type") or "") in ARD_REPUBLISH_TYPES:
             ard_entries.append(entry)
     (out / "ard.json").write_text(json.dumps({"entries": ard_entries}, ensure_ascii=False, indent=1))
 

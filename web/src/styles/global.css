@@ -459,6 +459,10 @@ main {
   font-weight: 800;
 }
 /* the home-page trace index: one incident per ruled row, the whole row a link */
+.trace-gap { border: 1.5px solid var(--rule); padding: 12px 14px; margin: 0 0 18px; }
+.trace-gap-head { font-size: 0.9rem; color: var(--body); max-width: 80ch; }
+.trace-gap-head b { color: var(--accent-ink); }
+.trace-gap-agents { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .cve-index .ledger-row {
   grid-template-columns: 150px minmax(0, 1fr) 160px 200px auto;
 }

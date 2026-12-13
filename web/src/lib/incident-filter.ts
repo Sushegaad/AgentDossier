@@ -15,6 +15,8 @@ export interface IncidentRow {
   scale: string | null;
   impact: string | null;
   tactics: string[];
+  atlas: string[];
+  owasp_agentic: string[];
   sources: Array<{ title: string; url: string; outlet: string | null }>;
   /** published by the weekly machine review (reviewer "model: …") */
   machine: boolean;
@@ -45,6 +47,19 @@ export const TACTIC_ORDER: Array<[id: string, name: string, tile: string]> = [
 ];
 export const TACTIC_NAME: Record<string, string> = Object.fromEntries(TACTIC_ORDER.map((t) => [t[0], t[1]]));
 export const TACTIC_TILE: Record<string, string> = Object.fromEntries(TACTIC_ORDER.map((t) => [t[0], t[2]]));
+/** OWASP Top 10 for Agentic Applications — short names (browser-safe copy). */
+export const OWASP_AGENTIC: Record<string, string> = {
+  ASI01: "Agent goal hijack",
+  ASI02: "Tool misuse and exploitation",
+  ASI03: "Identity and privilege abuse",
+  ASI04: "Agentic supply chain vulnerabilities",
+  ASI05: "Unexpected code execution",
+  ASI06: "Memory and context poisoning",
+  ASI07: "Insecure inter-agent communication",
+  ASI08: "Cascading failures",
+  ASI09: "Human–agent trust exploitation",
+  ASI10: "Rogue agents",
+};
 export const ROLE_ORDER: AiRole[] = ["attacker", "target", "defender"];
 export const ROLE_WORD: Record<AiRole, string> = { attacker: "agent as attacker", target: "agent as target", defender: "agent as defender" };
 export const CATEGORY_WORD: Record<IncidentRow["category"], string> = { incident: "Real-world incident", red_team: "Red-team disclosure", injection_eval: "Injection evaluation", ctf: "CTF" };

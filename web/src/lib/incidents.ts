@@ -39,6 +39,10 @@ export interface Incident {
   scale?: string | null;
   impact?: string | null;
   tactics?: string[];
+  /** MITRE ATLAS technique ids (AML.Txxxx) */
+  atlas?: string[];
+  /** OWASP Top 10 for Agentic Applications ids (ASI01–ASI10) */
+  owasp_agentic?: string[];
   timeline?: TimelineEntry[];
   lessons?: string[];
   models_named?: NamedModel[];
@@ -189,6 +193,32 @@ export const SOURCE_STATUS_WORD: Record<SourceStatus, string> = {
 };
 
 /** True when the row was published by the weekly machine review rather than a person. */
+/** OWASP Top 10 for Agentic Applications (2026) — short names for the ids a record carries. */
+export const OWASP_AGENTIC: Record<string, string> = {
+  ASI01: "Agent goal hijack",
+  ASI02: "Tool misuse and exploitation",
+  ASI03: "Identity and privilege abuse",
+  ASI04: "Agentic supply chain vulnerabilities",
+  ASI05: "Unexpected code execution",
+  ASI06: "Memory and context poisoning",
+  ASI07: "Insecure inter-agent communication",
+  ASI08: "Cascading failures",
+  ASI09: "Human–agent trust exploitation",
+  ASI10: "Rogue agents",
+};
+export const ATLAS_URL = (id: string) => `https://atlas.mitre.org/techniques/${id}`;
+export const OWASP_AGENTIC_URL = "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/";
+
+/** Where else this incident may be recorded — outbound, so the registry indexes rather than duplicates. */
+export function elsewhere(inc: Incident): Array<{ name: string; url: string; note: string }> {
+  const q = encodeURIComponent(inc.title.slice(0, 80));
+  return [
+    { name: "AI Incident Database", url: `https://incidentdatabase.ai/apps/discover/?s=${q}`, note: "search the AIID for this event" },
+    { name: "MITRE ATLAS case studies", url: "https://atlas.mitre.org/studies", note: "adversarial-ML case studies" },
+    { name: "MITRE ATT&CK", url: "https://attack.mitre.org/tactics/enterprise/", note: "the tactics this record uses" },
+  ];
+}
+
 export function machineReviewed(inc: Incident): boolean {
   return !!inc.reviewer && /^model:/i.test(inc.reviewer);
 }
@@ -230,14 +260,17 @@ export function toStix(inc: Incident): Record<string, unknown> {
     name: inc.defender.description,
     roles: ["defender"],
   };
-  const patterns = (inc.tactics ?? []).map((t) => ({
-    type: "attack-pattern",
+  // Tactics are x-mitre-tactic objects, as in the ATT&CK STIX data; attack-pattern is reserved for
+  // techniques (T####), which the registry does not assign.
+  const tactics = (inc.tactics ?? []).map((t) => ({
+    type: "x-mitre-tactic",
     spec_version: "2.1",
-    id: idOf("attack-pattern", t),
+    id: idOf("x-mitre-tactic", t),
     created: now,
     modified: now,
-    name: `${t} ${TACTIC_LABEL[t] ?? ""}`.trim(),
-    external_references: [{ source_name: "mitre-attack", external_id: t }],
+    name: TACTIC_LABEL[t] ?? t,
+    x_mitre_shortname: (TACTIC_LABEL[t] ?? t).toLowerCase().replace(/\s+/g, "-"),
+    external_references: [{ source_name: "mitre-attack", external_id: t, url: `https://attack.mitre.org/tactics/${t}/` }],
   }));
   const incident = {
     type: "incident",
@@ -249,13 +282,15 @@ export function toStix(inc: Incident): Record<string, unknown> {
     description: inc.summary,
     external_references: [
       { source_name: "AgentDossier", external_id: inc.id, url: `https://sushegaad.github.io/AgentDossier/traces/${incidentSlug(inc.id)}/` },
+      ...(inc.atlas ?? []).map((id) => ({ source_name: "mitre-atlas", external_id: id, url: ATLAS_URL(id) })),
+      ...(inc.owasp_agentic ?? []).map((id) => ({ source_name: "owasp-agentic-top-10", external_id: id, url: OWASP_AGENTIC_URL })),
       ...refs,
     ],
   };
   return {
     type: "bundle",
     id: `bundle--${uuidFrom(inc.id)}`,
-    objects: [incident, attacker, defender, ...patterns],
+    objects: [incident, attacker, defender, ...tactics],
   };
 }
 
@@ -288,6 +323,8 @@ export function toIncidentRow(inc: Incident, attention: Set<string>): IncidentRo
     scale: inc.scale ?? null,
     impact: inc.impact ?? null,
     tactics: inc.tactics ?? [],
+    atlas: inc.atlas ?? [],
+    owasp_agentic: inc.owasp_agentic ?? [],
     sources: (inc.sources ?? []).map((s) => ({ title: s.title, url: s.url, outlet: s.outlet ?? null })),
     machine: machineReviewed(inc),
     cves: inc.cves ?? [],

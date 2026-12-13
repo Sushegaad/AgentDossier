@@ -1,8 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
 import HeroResult from "../components/HeroResult.astro";
-import { loadDomains, loadIndex, loadSearchDocs } from "../lib/catalog";
-import { FRAMEWORKS, domainLabel } from "../lib/labels";
+import { loadDomains, loadIndex, loadResources, loadSearchDocs } from "../lib/catalog";
+import { FRAMEWORKS, domainLabel, underAttack } from "../lib/labels";
 import { Catalog, HERO_QUERIES, heroPick } from "../lib/search";
 import { incidentSlug, loadIncidents } from "../lib/incidents";
 import { SURFACE_LABEL } from "../lib/cve-filter";
@@ -17,7 +17,16 @@ const sorted = [...domains].sort((a, b) => order.indexOf(a.domain) - order.index
 const profiles = (scoring as { domain_profiles: Record<string, string> }).domain_profiles;
 const frameworks = Object.keys(FRAMEWORKS).length;
 const withEvidence = index?.records.filter((r) => r.compliance_summary.some((c) => c.status === "active")).length ?? 0;
-const withTrace = index?.records.filter((r) => (r.trust.traces ?? 5) < 5).length ?? 0;
+// Agents with a public trace of behaviour under attack: an attack/defence/incident trace on the dossier
+// (the registry's own endpoint probes do not count), or an incident in the registry that names them.
+const resources = loadResources();
+const incidentAgents = new Set((loadIncidents()?.incidents ?? []).flatMap((i) => i.related_agents ?? []));
+const traced = new Set(resources.filter((r) => underAttack(r.traces).length > 0 || incidentAgents.has(r.slug)).map((r) => r.slug));
+const withTrace = traced.size;
+const total = index?.records.length ?? resources.length;
+// the agents that have one, by name: the list is short enough to show whole
+const byId = new Map((index?.records ?? []).map((r) => [r.slug, r.name]));
+const tracedAgents = [...traced].map((slug) => ({ slug, name: byId.get(slug) ?? slug })).sort((a, b) => a.name.localeCompare(b.name));
 const snapshot = index?.snapshot_date ?? "—";
 const asOf = index?.built_at ? index.built_at.slice(0, 10) : "—";
 // the specimen result: the real #1 for an example query, chosen so it carries evidence when the catalog has any
@@ -77,7 +86,7 @@ const tiers = [
   <div class="stats">
     <div class="stat"><div class="n">{index?.records.length ?? "—"}</div><div class="l">Agents in the catalog</div></div>
     <div class="stat"><div class="n">{withEvidence}</div><div class="l">With evidence on file</div></div>
-    <div class="stat"><div class="n">{withTrace}</div><div class="l"><a href={`${base}/traces/`} style="color: inherit">With a public trace under attack</a></div></div>
+    <div class="stat"><div class="n">{withTrace}</div><div class="l"><a href={`${base}/traces/`} style="color: inherit">With a public trace under attack</a> · {total - withTrace} have none</div></div>
     <div class="stat"><div class="n">{frameworks}</div><div class="l">Frameworks tracked</div></div>
     <div class="stat"><div class="n">{domains.length || 12}</div><div class="l">Domains, Top 100 each</div></div>
   </div>
@@ -111,6 +120,16 @@ const tiers = [
     <p class="body" style="max-width: 70ch; margin: 0 0 20px">
       Curated from post-mortems, advisories, researcher disclosures and the press — timeline, tactics, lessons and sources on every one. Defenders can't learn from what they can't see.
     </p>
+    <div class="trace-gap" aria-label="Trace Index">
+      <div class="trace-gap-head">
+        <b>Trace Index</b> · <span class="tn">{withTrace}</span> of {total.toLocaleString()} agents have a public trace of their behaviour under attack — an incident, a red-team disclosure, an evaluation run or a vendor-published transcript. <span class="tn">{(total - withTrace).toLocaleString()}</span> have none — including most of the <a href={`${base}/domains/cybersecurity/`}>Cybersecurity Top 100</a>. Re-measured every Monday; the registry's own endpoint probes do not count. The ones that do:
+      </div>
+      <div class="trace-gap-agents">
+        {tracedAgents.map((a) => (
+          <a class="chip" href={`${base}/agents/${a.slug}/`}>{a.name}</a>
+        ))}
+      </div>
+    </div>
     {recentIncidents.length === 0 ? (
       <p class="notice warn">No incident registry is bundled with this build.</p>
     ) : (

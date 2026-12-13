@@ -60,7 +60,7 @@ def apply_traces(resources: list[dict[str, Any]], store: TraceStore | None = Non
             r.pop("agent", None)
         recs.sort(key=lambda r: (int(r["tier"]), r.get("date") or ""))
         res["traces"] = recs
-        if recs:
+        if under_attack(recs):
             counts["agents_with_traces"] += 1
     return counts
 
@@ -79,6 +79,16 @@ def _model_fanout(stored: dict[str, list[dict[str, Any]]]) -> dict[str, list[dic
     return out
 
 
+# Kinds that show an agent's behaviour under attack, in defence or in an incident. A registry
+# ``self_test`` probe records what the publisher's discovery endpoints answered — useful evidence,
+# never "a trace under attack" — so it does not set the tier or count toward "has a public trace".
+ATTACK_KINDS = frozenset({"red_team", "injection_eval", "ctf", "incident", "vendor_published"})
+
+
+def under_attack(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [r for r in records if r.get("kind") in ATTACK_KINDS]
+
+
 def trace_tier(res: dict[str, Any]) -> int:
-    recs = res.get("traces") or []
-    return min((int(r["tier"]) for r in recs), default=5)
+    """The best tier among traces of behaviour under attack; 5 when there are none (probes excluded)."""
+    return min((int(r["tier"]) for r in under_attack(res.get("traces") or [])), default=5)

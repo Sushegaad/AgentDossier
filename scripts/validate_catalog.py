@@ -30,6 +30,35 @@ for path in agents:
         if problems <= 20:
             print(f"{path.name}: {err.message[:200]}")
 
+# Citation integrity: a product-scope FedRAMP row must name the agent's vendor as its cloud service
+# provider (same-entity spellings allowed, brands not), and a retracted record must be gone.
+sys.path.insert(0, str(ROOT))
+from agentdossier.compliance import errata  # noqa: E402
+from agentdossier.compliance.matching import ACCEPT_ENTITY_MIN, entity_match_strict  # noqa: E402
+
+retracted = errata.retractions()
+cited = 0
+for path in agents:
+    rec = json.loads(path.read_text())
+    for ev in rec.get("compliance") or []:
+        if ev.get("framework") != "fedramp" or ev.get("source") != "fedramp":
+            continue
+        csp = (ev.get("detail") or {}).get("csp")
+        if (str(ev.get("framework")), str(ev.get("certificate_id"))) in retracted.get(rec.get("slug"), set()):
+            problems += 1
+            print(f"{path.name}: retracted record {ev.get('certificate_id')} is still published")
+        if (
+            ev.get("scope") == "product"
+            and csp
+            and entity_match_strict(rec.get("vendor"), csp) < ACCEPT_ENTITY_MIN
+        ):
+            problems += 1
+            print(
+                f"{path.name}: FedRAMP {ev.get('certificate_id')} names provider {csp!r}, not vendor {rec.get('vendor')!r}"
+            )
+        cited += 1
+print(f"validate_catalog: {cited} FedRAMP citations checked")
+
 ids = {r["id"] for r in index["records"]}
 missing = [p.name for p in agents if p.stem not in ids]
 if missing:

@@ -289,3 +289,52 @@ def test_anthropic_completer_posts_and_reads_text():
     body = json.loads(seen["data"])  # type: ignore[arg-type]
     assert body["model"] == "m" and body["system"] == "sys" and seen["headers"]["x-api-key"] == "k"  # type: ignore[index]
     assert "temperature" not in body  # the API rejects it for current models
+
+
+def test_enrich_adds_atlas_and_owasp_after_tactics(tmp_path: Path):
+    incs = tmp_path / "incidents.yaml"
+    incs.write_text(
+        "version: incidents-1.1\ncollected_on: 2026-12-01\nincidents:\n"
+        '  - id: TR-2026-001\n    status: published\n    title: "One"\n    date: 2026-01-01\n    summary: An agent ran commands it was told to by a document.\n'
+        "    ai_role: target\n    category: incident\n    attacker: { description: a }\n    defender: { description: d }\n"
+        '    tactics: [TA0001, TA0002]\n    sources:\n      - { title: t, url: "https://a.example/" }\n    reviewer: null\n    checked_on: null\n\n'
+        '  - id: TR-2026-002\n    status: published\n    title: "Two"\n    date: 2026-02-01\n    summary: s\n    ai_role: attacker\n    category: incident\n'
+        "    attacker: { description: a }\n    defender: { description: d }\n    tactics: [TA0010]\n    atlas: [AML.T0051]\n    owasp_agentic: []\n"
+        '    sources:\n      - { title: t, url: "https://b.example/" }\n    reviewer: null\n    checked_on: null\n'
+    )
+    seen: list[str] = []
+
+    def completer(system: str, user: str) -> str:  # noqa: ARG001
+        seen.append(user)
+        return json.dumps(
+            {"atlas": ["AML.T0051", "bogus", "AML.T0048.002"], "owasp_agentic": ["ASI01", "ASI11", "ASI05"]}
+        )
+
+    out = rv.enrich(completer=completer, model="m", incidents_path=incs)
+    assert [r["id"] for r in out["enriched"]] == ["TR-2026-001"] and not out[
+        "errors"
+    ]  # TR-002 already mapped
+    assert out["enriched"][0]["atlas"] == ["AML.T0048.002", "AML.T0051"] and out["enriched"][0][
+        "owasp_agentic"
+    ] == ["ASI01", "ASI05"]
+    assert "ATT&CK tactics already mapped: TA0001, TA0002" in seen[0]
+    import yaml  # noqa: PLC0415
+
+    doc = yaml.safe_load(incs.read_text())
+    one = doc["incidents"][0]
+    assert one["atlas"] == ["AML.T0048.002", "AML.T0051"] and one["owasp_agentic"] == ["ASI01", "ASI05"]
+    for inc in doc["incidents"]:
+        jsonschema.validate(json.loads(json.dumps(inc, default=str)), SCHEMA)
+    # idempotent
+    assert rv.enrich(completer=completer, model="m", incidents_path=incs)["enriched"] == []
+
+
+def test_review_verdict_carries_mappings():
+    v = rv.parse_verdict(
+        json.dumps({**GOOD, "atlas": ["AML.T0051", "nope"], "owasp_agentic": ["ASI10", "ASI00"]})
+    )
+    assert v.atlas == ["AML.T0051"] and v.owasp_agentic == ["ASI10"]
+    block = rv.published_block(
+        "TR-2026-099", v, [{"title": "t", "url": "https://x.example/"}], model="m", today=TODAY
+    )
+    assert "    atlas: [AML.T0051]\n    owasp_agentic: [ASI10]\n" in block

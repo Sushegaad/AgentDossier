@@ -1,6 +1,7 @@
 // Build-time access to the catalog written by `agentdossier build` (server only).
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
+import { applyErrata } from "./errata";
 import type { CatalogIndex, ChangelogEvent, DomainFile, IndexRecord, Resource, SearchDoc, TraceRecord } from "./types";
 
 export const CATALOG_DIR = resolve(process.env.CATALOG_DIR ?? "../data/catalog");
@@ -36,11 +37,13 @@ export function loadResources(): Resource[] {
     .filter((f) => f.endsWith(".json"))
     .map((f) => readJson<Resource>(resolve(dir, f)))
     .filter((r): r is Resource => !!r)
+    .map(applyErrata)
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 
 export function loadResource(id: string): Resource | null {
-  return readJson<Resource>(resolve(CATALOG_DIR, "agents", `${id}.json`));
+  const res = readJson<Resource>(resolve(CATALOG_DIR, "agents", `${id}.json`));
+  return res ? applyErrata(res) : null;
 }
 
 export function loadDomain(id: string): DomainFile | null {

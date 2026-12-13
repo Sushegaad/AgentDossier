@@ -3,7 +3,7 @@ import Base from "../../../layouts/Base.astro";
 import { loadIndex } from "../../../lib/catalog";
 import { SEVERITY_WORD } from "../../../lib/cve-filter";
 import { cveById, cvesForIncident } from "../../../lib/cves";
-import { AI_ROLE_WORD, SOURCE_STATUS_WORD, TACTIC_LABEL, incidentSlug, loadIncidents, loadSourceCheck, machineReviewed, sourceStatus } from "../../../lib/incidents";
+import { AI_ROLE_WORD, ATLAS_URL, OWASP_AGENTIC, OWASP_AGENTIC_URL, SOURCE_STATUS_WORD, TACTIC_LABEL, elsewhere, incidentSlug, loadIncidents, loadSourceCheck, machineReviewed, sourceStatus } from "../../../lib/incidents";
 
 export function getStaticPaths() {
   return (loadIncidents()?.incidents ?? []).map((inc) => ({ params: { id: incidentSlug(inc.id) }, props: { inc } }));
@@ -109,6 +109,29 @@ const flagged = (s: { url: string }) => {
             <p class="tiny muted" style="margin-top: 6px">Mapped by the maintainer from the reports.</p>
           </div>
         )}
+        {((inc.atlas?.length ?? 0) > 0 || (inc.owasp_agentic?.length ?? 0) > 0) && (
+          <div class="panel small" style="margin-top: 12px">
+            <div class="label" style="margin-bottom: 8px">Also mapped to</div>
+            {(inc.atlas?.length ?? 0) > 0 && (
+              <div class="tiny" style="margin-top: 4px">
+                <b>MITRE ATLAS</b> · {inc.atlas!.map((id, i) => <><a href={ATLAS_URL(id)} rel="noopener"><code>{id}</code></a>{i < inc.atlas!.length - 1 ? ", " : ""}</>)}
+              </div>
+            )}
+            {(inc.owasp_agentic?.length ?? 0) > 0 && (
+              <div class="tiny" style="margin-top: 4px">
+                <b><a href={OWASP_AGENTIC_URL} rel="noopener">OWASP Agentic Top 10</a></b> · {inc.owasp_agentic!.map((id, i) => <><code>{id}</code> {OWASP_AGENTIC[id] ?? ""}{i < inc.owasp_agentic!.length - 1 ? "; " : ""}</>)}
+              </div>
+            )}
+            <p class="tiny muted" style="margin: 6px 0 0">The reviewer's mapping of the reports to public taxonomies; check the sources.</p>
+          </div>
+        )}
+        <div class="panel small" style="margin-top: 12px">
+          <div class="label" style="margin-bottom: 8px">Elsewhere</div>
+          {elsewhere(inc).map((e) => (
+            <div class="tiny" style="margin-top: 4px"><a href={e.url} rel="noopener">{e.name}</a> <span class="muted">— {e.note}</span></div>
+          ))}
+          <p class="tiny muted" style="margin: 6px 0 0">This registry indexes which named agents have a public trace; the incident databases hold the wider record.</p>
+        </div>
         {cves.length > 0 && (
           <div class="panel small" style="margin-top: 12px">
             <div class="label" style="margin-bottom: 8px">CVEs on record</div>

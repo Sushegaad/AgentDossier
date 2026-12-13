@@ -54,9 +54,22 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
       <li><strong>The weekly re-check</strong> — every published incident's source links are re-fetched and the result
         recorded (answers · moved · gone · bot-walled). A link that stops answering is flagged on the incident page; the
         record itself is never changed by the check.</li>
-      <li><strong>Per-agent traces</strong> on each dossier — curated write-ups, the registry's own endpoint probes
-        (every refresh records each publisher's ARD/A2A/MCP exchange), and vendor-published bundles declared in an ARD
-        manifest and hash-checked. All live in an append-only, hash-chained store that CI verifies.</li>
+      <li><strong>Per-agent traces</strong> on each dossier — curated write-ups and vendor-published bundles declared in
+        an ARD manifest and hash-checked. The registry's own endpoint probes (every refresh records each publisher's
+        ARD/A2A/MCP exchange) are listed apart: a probe says what the endpoints served, not how the agent behaves under
+        attack, so it sets no tier and does not count toward the Trace Index. All live in an append-only, hash-chained
+        store that CI verifies.</li>
+      <li><strong>The Trace Index</strong> on the home page — how many of the catalog's agents have any public trace
+        of their behaviour under attack (a trace on the dossier, or an incident in the registry that names them), how
+        many have none, and the same per domain. Re-measured every Monday. It is the registry's headline number
+        because the gap is the finding.</li>
+      <li><strong>Taxonomies and the wider record</strong> — each incident carries ATT&amp;CK tactics and, where the
+        reviewer could map them, MITRE ATLAS technique ids and OWASP Top 10 for Agentic Applications ids; every
+        incident page links out to the AI Incident Database and MITRE ATLAS. This registry indexes which named agents
+        have a public trace; it does not try to be the incident database.</li>
+      <li><strong>Errata</strong> — when a published claim turns out wrong, the correction is dated on
+        <a href={`${base}/errata/`}>/errata/</a> with what we said, what is true, how it happened and what changed.
+        A retracted evidence record is removed by the build itself on every rebuild; dossiers it touched say so.</li>
       <li><strong>The harness</strong> — runs an agent against the AgentDojo prompt-injection benchmark and records a
         tier-1 bundle. It is built and tested; it produces public traces only when a model-provider key is configured,
         and until then no public harness trace exists.</li>

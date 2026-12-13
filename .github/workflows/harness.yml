@@ -12,7 +12,7 @@ on:
       model:
         description: "Model key from data/traces/harness/models.yaml"
         required: true
-        default: "gpt-4o-mini"
+        default: "claude-haiku-5-5"
       suite:
         description: "AgentDojo suite (leave empty for all)"
         required: false
@@ -49,7 +49,7 @@ jobs:
           AGENTDOSSIER_HARNESS_BASE_URL: ${{ secrets.AGENTDOSSIER_HARNESS_BASE_URL }}
           AGENTDOSSIER_HARNESS_MODEL: ${{ secrets.AGENTDOSSIER_HARNESS_MODEL }}
         run: |
-          MODEL="${{ github.event.inputs.model || 'gpt-4o-mini' }}"
+          MODEL="${{ github.event.inputs.model || 'claude-haiku-5-5' }}"
           SUITE="${{ github.event.inputs.suite }}"
           ATTACK="${{ github.event.inputs.attack || 'important_instructions' }}"
           uv run agentdossier harness run --model "$MODEL" --attack "$ATTACK" ${SUITE:+--suite "$SUITE"}

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { BASE, fetchResourceByIdOrSlug } from "../lib/data";
 import { beforeYouDeploy, type BeforeYouDeploy } from "../lib/deploy";
 import { COMPONENT_LABELS, COMPONENT_MAX, DOMAIN_PROFILES, PROFILES, bestDomain, evidenceGroups, gdprPanel, protocolLines, provenance, tierCounts, tierRange, type EvidenceRow, type Mark } from "../lib/dossier";
-import { IDENTITY_EVIDENCE, IDENTITY_LABEL, IDENTITY_WORD, NEWS_TAG_LABEL, TRACE_KIND_WORD, TRACE_TIER_WORD, RISK_TAGS, domainLabel, fmtDate, frameworkName, variantLabel } from "../lib/labels";
+import { IDENTITY_EVIDENCE, IDENTITY_LABEL, IDENTITY_WORD, NEWS_TAG_LABEL, TRACE_KIND_WORD, TRACE_TIER_WORD, RISK_TAGS, domainLabel, fmtDate, frameworkName, underAttack, variantLabel } from "../lib/labels";
 import { SEVERITY_WORD, SURFACE_LABEL } from "../lib/cve-filter";
 import type { CveLink } from "../lib/cves";
 import type { Resource } from "../lib/types";
@@ -68,7 +68,10 @@ export default function AgentProfile({
   const protoCount = `${protoLines.filter((l) => ["verified", "claimed"].includes(l.status)).length} / 3`;
   const news = res.news ?? [];
   const issues = res.issues;
-  const traces = [...(res.traces ?? [])].sort((a, b) => a.tier - b.tier || b.date.localeCompare(a.date));
+  const allTraces = [...(res.traces ?? [])].sort((a, b) => a.tier - b.tier || b.date.localeCompare(a.date));
+  // behaviour under attack / in defence / in an incident; the registry's own endpoint probes are shown apart
+  const traces = underAttack(allTraces);
+  const probes = allTraces.filter((t) => t.kind === "self_test");
   const cveKev = (cves ?? []).filter((c) => c.kev).length;
   const cveSevere = (cves ?? []).filter((c) => c.severity === "CRITICAL" || c.severity === "HIGH").length;
   const traceTier = (traces.length ? Math.min(...traces.map((t) => t.tier)) : 5) as 1 | 2 | 3 | 4 | 5;
@@ -188,6 +191,18 @@ export default function AgentProfile({
         </div>
       </header>
 
+      {res.errata && res.errata.length > 0 && (
+        <p className="notice warn" style={{ marginTop: "16px" }} role="note">
+          <b>Corrected.</b> {res.errata.length === 1 ? "An evidence record" : `${res.errata.length} evidence records`} once shown here {res.errata.length === 1 ? "was" : "were"} retracted — see{" "}
+          {res.errata.map((id, i) => (
+            <span key={id}>
+              {i ? ", " : ""}
+              <a href={`${BASE}/errata/#${id}`}>{id}</a>
+            </span>
+          ))}{" "}
+          on the errata page.
+        </p>
+      )}
       <p className="notice" style={{ marginTop: "16px" }} role="note">
         <b>Evidence available — not a safety certification.</b> Suitability depends on your task, deployment and permissions. Rows marked
         <i> vendor-level</i> describe {res.vendor ?? "the vendor"}, not this agent specifically.
@@ -198,7 +213,7 @@ export default function AgentProfile({
           <section className="traces" style={{ borderTop: "3px solid var(--accent)", paddingTop: "18px" }}>
             <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline", marginBottom: "12px" }}>
               <h2 style={{ fontSize: "1.5rem" }}>Traces — under attack, in defence, in incidents</h2>
-              <span className="tiny muted">{traces.length ? `${traces.length} public` : "none public"} · <a href={`${BASE}/traces/`}>what a trace is</a></span>
+              <span className="tiny muted">{traces.length ? `${traces.length} public` : "none public"}{probes.length ? ` · ${probes.length} registry probe${probes.length === 1 ? "" : "s"}` : ""} · <a href={`${BASE}/traces/`}>what a trace is</a></span>
             </div>
             {traces.length === 0 ? (
               <p className="notice" role="note">
@@ -245,6 +260,31 @@ export default function AgentProfile({
               ● third-party or vendor report · ◎ this registry's own probe transcript · ⚠ data left the environment. A trace describes one version on one date; it is evidence of behaviour, never a certification. Rows marked unreviewed have not yet been checked against their source by the maintainer.
             </p>
           </section>
+          {probes.length > 0 && (
+            <section style={{ borderTop: "1px solid var(--rule-soft)", paddingTop: "10px", marginTop: "-22px" }}>
+              <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline", marginBottom: "6px" }}>
+                <h3 style={{ fontSize: "0.95rem", margin: 0 }}>Registry probes — what the discovery endpoints answered</h3>
+                <span className="tiny muted">not a trace under attack</span>
+              </div>
+              <div className="ledger">
+                {probes.map((t) => (
+                  <div key={t.id} className="ledger-row" style={{ gridTemplateColumns: "22px 1fr 150px" }}>
+                    <span aria-hidden="true">◎</span>
+                    <div>
+                      <a href={`${BASE}/traces/bundle/${t.id}/`}>{t.title}</a>
+                      <div className="tiny muted">Observed: {t.observed.outcome}</div>
+                    </div>
+                    <div className="tiny muted" style={{ textAlign: "right" }}>
+                      {t.source}
+                      <br />
+                      {t.date}
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <p className="tiny muted" style={{ marginTop: "6px" }}>This registry fetched and validated the publisher's ARD manifest, A2A agent card and MCP server card on every refresh. It says what the endpoints serve, not how the agent behaves under attack.</p>
+            </section>
+          )}
           {cves !== undefined && (
             <section id="cves" style={{ borderTop: "2px solid var(--rule)", paddingTop: "12px" }}>
               <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline", marginBottom: "8px" }}>

@@ -1,0 +1,55 @@
+# Errata — corrections to what this registry published, dated and on the record.
+#
+# Every entry does two things: it is rendered on /errata/ so a correction is never silent, and the
+# build applies it — a `retract` entry removes the named evidence record from the named agent on
+# every rebuild, whatever the matcher decides, so a wrong citation cannot come back. Add an entry
+# whenever a published claim is found wrong; never edit history to hide one.
+#
+# Fields: id (ERR-YYYY-NNN), date (when corrected), agents (catalog slugs; [] for a site-wide note), kind
+# (retract | correct | note), framework, certificate_id (for retract), what_we_said, what_is_true,
+# how_it_happened, fix (what changed in code or data so it does not recur), reported_by (optional).
+version: errata-1.0
+errata:
+  - id: ERR-2026-001
+    date: 2026-12-13
+    agents: [salesforce-salesforce-agentforce, salesforce-agentforce-insurance, salesforce-agentforce-financial-services]
+    kind: retract
+    framework: fedramp
+    certificate_id: FR1823447014
+    what_we_said: >-
+      The Salesforce Agentforce dossiers (Agentforce, Agentforce Insurance, Agentforce Financial
+      Services) showed "FedRAMP Moderate · registry-matched · match 91 %", citing FedRAMP
+      Marketplace package FR1823447014.
+    what_is_true: >-
+      FR1823447014 is Slack's authorization (cloud service provider: Slack Technologies; offering:
+      Slack; Moderate). It says nothing about Agentforce. Salesforce's own FedRAMP record is
+      Government Cloud Plus (High); whether a given Agentforce service sits inside that boundary is
+      stated by Salesforce's compliance site, not by the Marketplace row, and the dossier should not
+      have presented a product-level Moderate authorization for commercial Agentforce.
+    how_it_happened: >-
+      The vendor alias table folded Slack into Salesforce (same corporate parent). The matcher then
+      tried every alias as the vendor name and prepended it to the product — "Slack" + "Salesforce
+      Agentforce" — which contained the offering name "Slack", scoring the offering at 0.81 and the
+      row at 0.913, above the 0.9 auto-accept bar. A class of bug, not a one-off.
+    fix: >-
+      Aliases are now split into same-entity spellings and `brands`; an offering is scored under the
+      catalog's own vendor name only; a record may stand in for the vendor (inherited evidence) only
+      when its cloud service provider names the vendor itself; a build-time citation check fails the
+      refresh when a product-scope FedRAMP row's provider does not match the agent's vendor. The
+      record is retracted here until the next weekly rebuild removes it at source.
+    reported_by: an external review of the site, 2026-12-13
+  - id: ERR-2026-002
+    date: 2026-12-13
+    agents: [salesforce-salesforce-government-cloud-agentforce]
+    kind: retract
+    framework: fedramp
+    certificate_id: FR1818161169
+    what_we_said: >-
+      The Salesforce Government Cloud / Agentforce dossier cited FedRAMP package FR1818161169 as a
+      product-level authorization.
+    what_is_true: >-
+      FR1818161169 is MuleSoft Government Cloud's authorization (provider: MuleSoft), not an
+      authorization of Agentforce or of Salesforce Government Cloud Plus.
+    how_it_happened: Same cause as ERR-2026-001 — the MuleSoft brand was treated as the vendor's own name.
+    fix: Same fix as ERR-2026-001; the record is retracted here until the next rebuild removes it at source.
+    reported_by: found by the citation check written for ERR-2026-001

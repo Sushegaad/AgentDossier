@@ -26,14 +26,15 @@ describe("incident registry", () => {
     expect(incidentById("nope")).toBeNull();
   });
 
-  it("exports a STIX 2.1 bundle with an incident, identities and a pattern per tactic", () => {
+  it("exports a STIX 2.1 bundle with an incident, identities and an x-mitre-tactic per tactic", () => {
     const inc = incidentById("tr-2026-007")!; // the Claude Code espionage incident
     const bundle = toStix(inc) as { type: string; objects: Array<{ type: string; id: string }> };
     expect(bundle.type).toBe("bundle");
     const types = bundle.objects.map((o) => o.type);
     expect(types).toContain("incident");
     expect(types.filter((t) => t === "identity").length).toBe(2);
-    expect(types.filter((t) => t === "attack-pattern").length).toBe((inc.tactics ?? []).length);
+    expect(types.filter((t) => t === "x-mitre-tactic").length).toBe((inc.tactics ?? []).length);
+    expect(types).not.toContain("attack-pattern"); // tactics are not techniques
     // deterministic ids: a second call yields the same bundle id
     expect((toStix(inc) as { id: string }).id).toBe(bundle.id);
     expect(bundle.objects.every((o) => /^[a-z-]+--[0-9a-f-]{36}$/.test(o.id))).toBe(true);

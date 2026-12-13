@@ -12,7 +12,7 @@ from typing import Any
 
 from ..connectors.base import ConnectorReport, SnapshotStore, get_json
 from ..util import NetPolicy, now_iso
-from .matching import Match, match
+from .matching import ACCEPT_ENTITY_MIN, Match, entity_match_strict, match
 
 SOURCE = "fedramp"
 DATA_URL = "https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/main/data.json"
@@ -77,8 +77,11 @@ def best_vendor_authorization(
     for p in products:
         if p.get("status") != "FedRAMP Authorized":
             continue
-        m = match(vendor, None, p.get("csp") or p.get("name"))
-        if m.decision != "accept":
+        csp = p.get("csp") or p.get("name")
+        m = match(vendor, None, csp)
+        # The record must name the vendor itself: a brand the alias table folds into the vendor
+        # (Slack, MuleSoft) holds its own authorization, not the vendor's.
+        if m.decision != "accept" or entity_match_strict(vendor, csp) < ACCEPT_ENTITY_MIN:
             continue
         rank = _LEVEL_RANK.get(str(p.get("impact_level") or "").lower(), -1)
         if best is None or (rank, m.confidence) > (

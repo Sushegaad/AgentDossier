@@ -70,6 +70,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: uv run agentdossier incidents review --allow-missing-key --review-report build/incident_review.json
+      - name: Map published incidents to MITRE ATLAS and the OWASP Agentic Top 10
+        # Rows published before the fields existed get them from their own summary; new rows get them
+        # from the review itself. Nothing else in a row changes.
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: uv run agentdossier incidents enrich --allow-missing-key
       - name: Re-check every published incident's sources
         # Records which source links still answer (data/curated/incident_source_check.json). Never edits
         # an incident; the PR body and /traces/ flag links a person should look at.

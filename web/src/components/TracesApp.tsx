@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { BASE } from "../lib/data";
+import { OWASP_AGENTIC } from "../lib/incident-filter";
 import {
   CATEGORIES,
   CATEGORY_WORD,
@@ -445,6 +446,18 @@ function IncidentDetail({ r }: { r: IncidentRow }) {
                 </span>
               ))}
             </dd>
+          </>
+        )}
+        {r.owasp_agentic.length > 0 && (
+          <>
+            <dt>OWASP Agentic</dt>
+            <dd>{r.owasp_agentic.map((id) => `${id} ${OWASP_AGENTIC[id] ?? ""}`.trim()).join("; ")}</dd>
+          </>
+        )}
+        {r.atlas.length > 0 && (
+          <>
+            <dt>MITRE ATLAS</dt>
+            <dd className="mono">{r.atlas.join(", ")}</dd>
           </>
         )}
         {r.cves.length > 0 && (

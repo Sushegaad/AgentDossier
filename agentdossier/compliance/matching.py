@@ -88,22 +88,28 @@ _VENDOR_SPLIT = re.compile(r"\s*(?:/|\||,|;|\(|\)|\bvia\b|\bby\b)\s*|\s+and\s+|\
 
 
 @lru_cache(maxsize=1)
-def _aliases() -> tuple[dict[str, str], dict[str, list[str]], dict[str, list[str]]]:
-    """(normalized name → canonical, canonical → all names, canonical → domains) from config/vendor_aliases.json."""
+def _aliases() -> tuple[dict[str, str], dict[str, list[str]], dict[str, list[str]], dict[str, list[str]]]:
+    """From config/vendor_aliases.json: (normalized name → canonical, canonical → names incl. brands,
+    canonical → domains, canonical → same-entity spellings only). ``aliases`` are spellings of one
+    legal entity; ``brands`` are products or subsidiaries that help match an agent to a registry row
+    but whose own registry entries never stand in for the vendor."""
     try:
         doc = load_config("vendor_aliases.json")
     except FileNotFoundError:
-        return {}, {}, {}
+        return {}, {}, {}, {}
     lookup: dict[str, str] = {}
     names: dict[str, list[str]] = {}
+    strict: dict[str, list[str]] = {}
     domains: dict[str, list[str]] = {}
     for canonical, entry in (doc.get("entities") or {}).items():
-        all_names = [canonical, *(entry.get("aliases") or [])]
+        same = [canonical, *(entry.get("aliases") or [])]
+        all_names = [*same, *(entry.get("brands") or [])]
         names[canonical] = all_names
+        strict[canonical] = same
         domains[canonical] = [d.lower().removeprefix("www.") for d in entry.get("domains") or []]
         for n in all_names:
             lookup[normalize_entity(n)] = canonical
-    return lookup, names, domains
+    return lookup, names, domains, strict
 
 
 def canonical_entities(vendor: str | None) -> list[str]:
@@ -157,10 +163,44 @@ def match(vendor: str | None, product: str | None, entity: str | None, offering:
     A compound vendor ("GitHub / Microsoft") is matched part by part and the best part wins.
     """
     variants = vendor_variants(vendor)
-    if len(variants) > 1:
-        best = max((_match_one(v, product, entity, offering) for v in variants), key=lambda m: m.confidence)
-        return best
-    return _match_one(vendor, product, entity, offering)
+    if len(variants) <= 1:
+        return _match_one(vendor, product, entity, offering)
+    # Aliases may vouch for the *entity* (Salesforce ↔ "Salesforce, Inc."), never for the offering:
+    # the product is compared under the catalog's own vendor name only. Before this, the alias
+    # "Slack" was prepended to "Salesforce Agentforce" and contained in the offering "Slack", which
+    # listed Slack's FedRAMP package on the Agentforce dossier at 91 %.
+    own = _match_one(vendor, product, entity, offering)
+    best_entity = max(_match_one(v, None, entity).entity_score for v in variants)
+    if best_entity <= own.entity_score:
+        return own
+    return _combine(best_entity, own.product_score)
+
+
+def _combine(es: float, ps: float | None) -> Match:
+    if ps is None:
+        return Match(
+            confidence=round(min(1.0, es), 3), entity_score=es, product_score=None, reason=f"entity {es:.2f}"
+        )
+    conf = 0.55 * es + 0.45 * ps if es >= 0.6 else 0.35 * es + 0.65 * ps
+    return Match(
+        confidence=round(min(1.0, conf), 3),
+        entity_score=es,
+        product_score=ps,
+        reason=f"entity {es:.2f}, offering {ps:.2f}",
+    )
+
+
+def entity_match_strict(vendor: str | None, entity: str | None) -> float:
+    """Entity similarity allowing same-entity spellings (AWS ↔ Amazon Web Services) but never brands
+    (Slack ↛ Salesforce). Used where a record may stand in for the vendor as a whole (inherited
+    evidence) and in the citation check: a brand's own authorization is not the vendor's."""
+    parts = _raw_variants(vendor)
+    strict = _aliases()[3]
+    for canonical in canonical_entities(vendor):
+        for n in strict.get(canonical, []):
+            if n not in parts:
+                parts.append(n)
+    return max((_match_one(v, None, entity).entity_score for v in parts), default=0.0)
 
 
 def _match_one(
@@ -178,10 +218,4 @@ def _match_one(
             ps = max(similarity(pc, oc), similarity(p, o) * 0.9)
         else:
             ps = max(similarity(p, o), similarity(f"{v} {p}".strip(), o) * 0.95)
-    if ps is None:
-        conf = es
-        reason = f"entity {es:.2f}"
-    else:
-        conf = 0.55 * es + 0.45 * ps if es >= 0.6 else 0.35 * es + 0.65 * ps
-        reason = f"entity {es:.2f}, offering {ps:.2f}"
-    return Match(confidence=round(min(1.0, conf), 3), entity_score=es, product_score=ps, reason=reason)
+    return _combine(es, ps)

@@ -192,3 +192,10 @@ export function badgeLabel(framework: string, variant: string | null | undefined
   if (v.startsWith(fw) || /^(ISO|STAR|AIUC|FedRAMP|Cyber Essentials|HITRUST|NIST|PCI DSS)/.test(v)) return v;
   return `${fw} ${v}`;
 }
+
+/** Trace kinds that show behaviour under attack, in defence or in an incident. A registry `self_test`
+ *  probe records what the publisher's discovery endpoints answered — never "a trace under attack". */
+export const ATTACK_TRACE_KINDS = new Set(["red_team", "injection_eval", "ctf", "incident", "vendor_published"]);
+export function underAttack<T extends { kind: string }>(traces: T[] | undefined | null): T[] {
+  return (traces ?? []).filter((t) => ATTACK_TRACE_KINDS.has(t.kind));
+}

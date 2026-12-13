@@ -11,7 +11,7 @@
 # only read when a run is actually performed; the map itself (model -> agents) is used at build
 # time with no model present.
 version: harness-models-1.0
-checked_on: 2026-10-11
+checked_on: 2026-12-13
 checked_by: hemant.naik
 
 models:
@@ -26,6 +26,15 @@ models:
     agents: []
   claude-3-5-haiku:
     backend: { provider: anthropic, model: claude-3-5-haiku-20241022 }
+    agents: []
+  # Current Anthropic models (2026-12). ANTHROPIC_API_KEY is set in the repository, so the monthly
+  # harness run defaults to claude-haiku-5-5. `agents:` stays empty until the maintainer decides
+  # which vendor-hosted agents run on exactly these models without defences the benchmark would miss.
+  claude-haiku-5-5:
+    backend: { provider: anthropic, model: claude-haiku-5-5 }
+    agents: []
+  claude-sonnet-5-5:
+    backend: { provider: anthropic, model: claude-sonnet-5-5 }
     agents: []
   gemini-1-5-pro:
     backend: { provider: google, model: gemini-1.5-pro-002 }
