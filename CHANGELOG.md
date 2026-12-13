@@ -6,6 +6,12 @@ listed in `docs/methodology.md`.
 
 ## [Unreleased]
 
+### Changed — Dependabot: npm majors one at a time
+- The grouped npm PR bundled Astro 5→7, TypeScript 5→7 and Vitest 3→5 and failed `npm ci` on every
+  regeneration (#98). Minor and patch bumps still travel as one group; majors of Astro, its
+  integrations, TypeScript, Vitest and React are ignored by Dependabot and done as deliberate
+  migrations.
+
 ### Fixed — the headline number and a wrong citation (external review, 2026-12-13)
 - **"979 with a public trace under attack" was wrong.** 969 of those were the registry's own
   endpoint probes (`self_test`), which record what a publisher's discovery endpoints served, not
