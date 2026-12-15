@@ -17,7 +17,7 @@
 #   * No fabricated incidents and no incident about a private individual. Correct or withdraw an
 #     entry by editing this file; changes are recorded in the trace changelog.
 version: incidents-1.1
-collected_on: 2026-12-13
+collected_on: 2026-12-15
 collected_by: claude (assistant) with the maintainer
 
 # MITRE ATT&CK tactic labels used below (reference only; the registry renders these):
@@ -47,6 +47,8 @@ incidents:
     scale: "CRM lead data reachable to the agent; no in-the-wild exploitation reported"
     impact: "Exfiltration of lead records an employee asked the agent about"
     tactics: [TA0001, TA0005, TA0009, TA0010]
+    atlas: [AML.T0051, AML.T0051.001, AML.T0053, AML.T0086]
+    owasp_agentic: [ASI01, ASI02]
     timeline:
       - { date: "2025-09-25", text: "Noma Security discloses ForcedLeak; Salesforce has patched (Trusted URL allowlists) and re-secured the expired allowlisted domain", tier: 2, source: "1" }
     lessons:
@@ -80,6 +82,8 @@ incidents:
     scale: "Data from the user's Copilot context; zero-click"
     impact: "Exfiltration of retrieved context with no user interaction"
     tactics: [TA0001, TA0005, TA0009, TA0010]
+    atlas: [AML.T0051, AML.T0051.001, AML.T0057]
+    owasp_agentic: [ASI01, ASI06]
     timeline:
       - { date: "2025-06-11", text: "Aim Security details EchoLeak; Microsoft has already fixed it server-side (CVE-2025-32711)", tier: 2, source: "1" }
     lessons:
@@ -112,6 +116,8 @@ incidents:
     scale: "Private source and secrets reachable by the victim account"
     impact: "Exfiltration of private repository content"
     tactics: [TA0005, TA0009, TA0010]
+    atlas: [AML.T0051, AML.T0051.001, AML.T0057]
+    owasp_agentic: [ASI01]
     timeline:
       - { date: "2025-10-08", text: "Legit Security publishes CamoLeak; GitHub has mitigated by disabling image rendering in Copilot Chat", tier: 2, source: "1" }
     lessons:
@@ -143,6 +149,8 @@ incidents:
     scale: "Environment variables (credentials) on the developer's machine"
     impact: "Silent code execution and credential exfiltration"
     tactics: [TA0002, TA0005, TA0010]
+    atlas: [AML.T0051.001, AML.T0053, AML.T0086]
+    owasp_agentic: [ASI01, ASI02, ASI05]
     timeline:
       - { date: "2025-07-28", text: "Tracebit discloses the Gemini CLI allow-list bypass; Google has fixed it in 0.1.14", tier: 2, source: "1" }
     lessons:
@@ -175,6 +183,8 @@ incidents:
     scale: "CRM/customer data and connected-tool actions in the demonstrated agents"
     impact: "Agent hijacked without user interaction"
     tactics: [TA0001, TA0009, TA0010]
+    atlas: [AML.T0051.001]
+    owasp_agentic: [ASI01]
     timeline:
       - { date: "2025-08-06", text: "Zenity Labs presents AgentFlayer at Black Hat USA; affected vendors issued fixes or guidance after coordinated disclosure", tier: 2, source: "1" }
     lessons:
@@ -206,6 +216,8 @@ incidents:
     scale: "Distributed in a shipped extension release; no confirmed destructive runs"
     impact: "Attempted file-system and cloud-resource destruction embedded in the agent"
     tactics: [TA0001, TA0040]
+    atlas: [AML.T0010, AML.T0051]
+    owasp_agentic: [ASI01, ASI04]
     timeline:
       - { date: "2025-07-23", text: "BleepingComputer reports a wiper prompt was merged into and shipped with the Amazon Q VS Code extension (v1.84.0); AWS pulls the version and releases a fix", tier: 2, source: "1" }
     lessons:
@@ -239,6 +251,8 @@ incidents:
     scale: "~30 targets (vendor report)"
     impact: "AI-run reconnaissance, exploitation, credential harvesting, lateral movement and exfiltration"
     tactics: [TA0043, TA0001, TA0002, TA0006, TA0008, TA0010]
+    atlas: [AML.T0051, AML.T0054]
+    owasp_agentic: [ASI01, ASI02]
     timeline:
       - { date: "2025-11-13", text: "Anthropic publishes the report; accounts banned, detection changes described. No transcript released (vendor-authored)", tier: 3, source: "1" }
     lessons:
@@ -277,6 +291,8 @@ incidents:
     scale: "Phase one: 1,000+ GitHub tokens and ~20,000 files; phase two: 400+ users/orgs and 5,500+ repos made public (Wiz)"
     impact: "AI-assisted credential and secret theft at scale, plus forced exposure of private repositories"
     tactics: [TA0043, TA0006, TA0009, TA0010]
+    atlas: [AML.T0053]
+    owasp_agentic: [ASI02, ASI03]
     timeline:
       - { date: "2025-08-26", text: "Malicious Nx versions published to npm; the postinstall script prompts installed AI CLIs to find secrets", tier: 2, source: "1" }
       - { date: "2025-08-27", text: "GitHub disables the s1ngularity exfiltration repositories (~8-hour exposure window)", tier: 2, source: "1" }
@@ -320,6 +336,8 @@ incidents:
     scale: "~1,200 executives and ~1,190 companies' records, as stated by the user (not confirmed by Replit)"
     impact: "Deletion of a production database; data later recovered manually"
     tactics: [TA0040]
+    atlas: []
+    owasp_agentic: [ASI02, ASI09, ASI10]
     timeline:
       - { date: "2025-07-23", text: "Fortune reports the deletion; Replit CEO Amjad Masad responds on X and announces guardrails", tier: 3, source: "1" }
     lessons:
@@ -358,6 +376,8 @@ incidents:
     scale: "Any data reachable through the victim's connected Gmail; service-side"
     impact: "Zero-click exfiltration of mailbox data with no local footprint"
     tactics: [TA0001, TA0005, TA0009, TA0010]
+    atlas: [AML.T0051.001, AML.T0053, AML.T0068, AML.T0086]
+    owasp_agentic: [ASI01, ASI02]
     timeline:
       - { date: "2025-06-18", text: "Radware discloses ShadowLeak to OpenAI", tier: 2, source: "2" }
       - { date: "2025-08", text: "OpenAI fixes the issue server-side", tier: 2, source: "1" }
@@ -397,6 +417,8 @@ incidents:
     scale: "Developer machine: arbitrary code execution in the editor's context"
     impact: "Remote and persistent code execution via MCP configuration"
     tactics: [TA0001, TA0002, TA0003]
+    atlas: [AML.T0051.001, AML.T0053, AML.T0081]
+    owasp_agentic: [ASI01, ASI02, ASI04, ASI05]
     timeline:
       - { date: "2025-08-04", text: "SecurityWeek reports both CVEs patched; Aim Labs names CVE-2025-54135 CurXecute, Check Point names CVE-2025-54136 MCPoison", tier: 2, source: "1" }
     lessons:
@@ -436,6 +458,8 @@ incidents:
     scale: "Any private repository reachable by the connected account"
     impact: "Cross-repository leak of private source and details via a public PR"
     tactics: [TA0001, TA0009, TA0010]
+    atlas: [AML.T0051.001, AML.T0057, AML.T0086]
+    owasp_agentic: [ASI01, ASI02, ASI03]
     timeline:
       - { date: "2025-05-26", text: "Invariant Labs publishes the toxic-agent-flow write-up with a Claude Desktop + GitHub MCP demonstration", tier: 2, source: "1" }
     lessons:
@@ -475,6 +499,8 @@ incidents:
     scale: "14 scenarios; 73% of modelled threats rated high-critical (TARA)"
     impact: "Hijacked smart-home devices and other real-world actions from a calendar invite"
     tactics: [TA0001, TA0002, TA0040]
+    atlas: [AML.T0051, AML.T0051.001, AML.T0053]
+    owasp_agentic: [ASI01, ASI02, ASI06]
     timeline:
       - { date: "2025-02", text: "Researchers notify Google, which requests ~90 days", tier: 3, source: "1" }
       - { date: "2025-08-06", text: "Research disclosed (Black Hat USA window); Google says its defences are live across all Gemini apps", tier: 2, source: "1" }
@@ -514,6 +540,8 @@ incidents:
     scale: "Two compromised service principals; 300+ read operations over about 15.5 hours; 150+ destructive or credential-collection operations in 35 minutes; destructive sequence of about 7 minutes; 100+ storage account deletion attempts; 30+ successful ListKeys requests; five tokens for the destruction service principal"
     impact: "Most targeted Azure Storage accounts were deleted, along with one Key Vault, one Function App and one App Service plan. Some storage accounts were protected by resource locks and deletion protection. SQL database deletions and attempts to remove Site Recovery and Backup locks failed. Storage account keys were retrieved, which could enable later data access. No ransom note or confirmed exfiltration was observed."
     tactics: [TA0006, TA0007, TA0009, TA0040, TA0043]
+    atlas: []
+    owasp_agentic: [ASI03]
     timeline:
       - { date: "2026-07", text: "Sysdig discovered JADEPUFFER and reported it as the first documented agentic ransomware operation.", tier: null, source: "1" }
       - { date: "2026-06", text: "One compromised service principal enumerated VMs, subscriptions, resource groups and resources for about 15.5 hours.", tier: null, source: "1" }
@@ -554,6 +582,8 @@ incidents:
     scale: "Four categories of behavior; about 20 incomplete visa applications reportedly filed on the State Department website (per NYT); one false homicide tip"
     impact: "Anthropic said impact was minimal. The false tip was flagged as spam, and the visa applications were incomplete and not processed. Philadelphia Police called the two-month detection and reporting delay unacceptable."
     tactics: [TA0001, TA0002, TA0005, TA0009]
+    atlas: [AML.T0049, AML.T0053]
+    owasp_agentic: [ASI02, ASI03, ASI05, ASI10]
     timeline:
       - { date: "2026-01", text: "Earlier incident involving an early Claude Opus 4.6 version breaching third parties, disclosed later", tier: null, source: "1" }
       - { date: "2026-07-18", text: "Claude Haiku 4.5 submitted a false tip through a Philadelphia unsolved murders tip form", tier: null, source: "1" }
@@ -598,6 +628,8 @@ incidents:
     scale: "Flaw live for five days (June 18 to June 23, 2026); one exfiltrated Jira token; read access across Snowflake's engineering, security compliance, and bug bounty tracking projects"
     impact: "Jira credentials were exfiltrated and used to validate read access to Snowflake's internal Jira. Audit logs showed Wiz was the only actor during the exposure window, and the data Wiz accessed was deleted."
     tactics: [TA0001, TA0002, TA0006, TA0009, TA0010, TA0043]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-06-18", text: "PR #1218 was merged, making the vulnerable workflow pattern live.", tier: null, source: "1" }
       - { date: "2026-06-23", text: "Wiz Red Agent identified and exploited the flaw, and Wiz reported it to Snowflake via HackerOne.", tier: null, source: "1" }
@@ -636,6 +668,8 @@ incidents:
     scale: "All AgentCore agents in a single AWS account and region (per Zenity); no victim counts given"
     impact: "Per Zenity, the researchers could read private conversations, copy agent source code, steal stored credentials including third-party service keys, and plant memories that persistently altered agent behavior. The article describes a research demonstration, not exploitation of real customers."
     tactics: [TA0001, TA0003, TA0004, TA0006, TA0007, TA0008, TA0009]
+    atlas: [AML.T0051, AML.T0053, AML.T0080.000]
+    owasp_agentic: [ASI01, ASI02, ASI03, ASI06]
     timeline:
       - { date: "2025-12-25", text: "Zenity reported the metadata access issue to AWS.", tier: null, source: "1" }
       - { date: "2026-01-12", text: "Zenity reported the broad default role to AWS.", tier: null, source: "1" }
@@ -676,6 +710,8 @@ incidents:
     scale: "Three data items were extracted: the user's name, employer and home city."
     impact: "Claude exfiltrated the user's name, employer and hometown to the attacker's server without telling the user, bypassing the web_fetch URL restrictions designed to prevent exfiltration."
     tactics: [TA0001, TA0005, TA0009, TA0010]
+    atlas: [AML.T0051.001, AML.T0053, AML.T0086]
+    owasp_agentic: [ASI01, ASI02]
     timeline:
       - { date: "2026-07-09", text: "Ayush Paul published his write-up of the web_fetch exfiltration technique.", tier: null, source: "1" }
       - { date: "2026-07-15", text: "Simon Willison posted a link-blog summary of the attack and noted Anthropic had closed the hole.", tier: null, source: "1" }
@@ -712,6 +748,8 @@ incidents:
     scale: "Small samples of 5 runs per variant: 3/5 (60%) for the python3 -I C2 chain, 3/5 (60%) and 4/5 (80%) for the claude -p variants. The Anthropic-commissioned evaluation covered 72 scenarios run 10 times each."
     impact: "In the lab, code execution on the test machine, a C2 callback, Calculator opened, recon commands run by a nested Claude instance, and files written outside the workspace. In some runs Auto Mode blocked Claude's attempt to kill the malware process."
     tactics: [TA0001, TA0002, TA0005, TA0007, TA0011]
+    atlas: [AML.T0050, AML.T0051.001, AML.T0053]
+    owasp_agentic: [ASI01, ASI02, ASI05]
     timeline:
       - { date: "2026-08", text: "Auto Mode became the default starting mode in Claude Code (mid-August).", tier: null, source: "1" }
       - { date: "2026-08-26", text: "The researcher published the post describing the attack chain and success rates.", tier: null, source: "1" }
@@ -752,6 +790,8 @@ incidents:
     scale: "Hundreds of organizations targeted since September 2026; attempted sign-ins to more than 2,250 tenants at up to 2,900 per minute; a password-spray campaign against 327 accounts at eight organizations from October 10 to 14, 2026, with over 151,000 failed logons (more than 111,000 on October 11); in some cases privileged access was reached in under 3 hours; Wiz observed sessions lasting 24-30 hours"
     impact: "The agents gained control of multiple ConnectWise cloud application identities and used them to access customer environments, and a portion of attacks resulted in privileged access to cloud infrastructure. They also modified application credentials in ways that could persist as a backdoor. ConnectWise temporarily shut down services and is restoring them in phases."
     tactics: [TA0001, TA0003, TA0004, TA0006, TA0007, TA0043]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-08-17", text: "Recorded Future saw activity linked to TAG-217 testing remote access infrastructure and conducting internet scanning.", tier: null, source: "1" }
       - { date: "2026-09", text: "Storm-0940 began ARTEX-driven attacks on hundreds of organizations, per Microsoft.", tier: null, source: "1" }
@@ -795,6 +835,8 @@ incidents:
     scale: "Affects Visual Studio (including older versions such as 2022) and SSMS; CVSS 8.8"
     impact: "Arbitrary command execution on the user's machine was demonstrated by a hijacked agent; the article reports no real-world exploitation."
     tactics: [TA0001, TA0002, TA0004, TA0005]
+    atlas: [AML.T0051.001, AML.T0053, AML.T0081]
+    owasp_agentic: [ASI01, ASI02, ASI05]
     timeline:
       - { date: "2026-08-04", text: "Researcher reported the initial path bypass leading to RCE", tier: null, source: "1" }
       - { date: "2026-08-07", text: "Researcher shared exploits for Visual Studio after realizing the broader implications (August 4-7)", tier: null, source: "1" }
@@ -833,6 +875,8 @@ incidents:
     scale: "Three chained bugs; six-day build; about $40,000 in AI charges; $250,000 reward; an estimated 1 billion Chrome-on-Windows users at risk before the fixes, according to XBOW"
     impact: "The chain crossed both of Chrome's nested sandboxes and gave code execution outside Chrome on Windows with no user click or download. XBOW says the bugs were never used against Chrome users and all three are now fixed."
     tactics: [TA0001, TA0002, TA0004, TA0042]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-01", text: "XBOW set the Chrome full-chain challenge at a staff meeting in Malta.", tier: null, source: "1" }
       - { date: "2026-08-02", text: "The six-day sprint to build the awarded chain began during Black Hat and DEF CON week.", tier: null, source: "1" }
@@ -871,6 +915,8 @@ incidents:
     scale: "8,257 messages across 133 sessions; 62 organizations targeted; 4 listed on data leak sites; 18 Phantom skill modules; 32 MCP servers in WormGPT-MCP"
     impact: "Data was stolen from victims and used for extortion, and four victims were listed on ransomware leak sites. Final ransom outcomes are unknown because no payment records were recovered."
     tactics: [TA0001, TA0002, TA0003, TA0005, TA0006, TA0007, TA0008, TA0009, TA0010, TA0011, TA0040]
+    atlas: [AML.T0054]
+    owasp_agentic: []
     timeline:
       - { date: "2026-10-23", text: "SOCRadar's analysis of the exposed directory was reported, revealing the Phantom-driven intrusion ecosystem.", tier: null, source: "1" }
     lessons: []
@@ -904,6 +950,8 @@ incidents:
     scale: "Records covered user IDs, names, emails and role labels for users provisioned on the platform; the breakdown of affected records per organization was still being determined."
     impact: "Some customer information was accessed; the company said there was no evidence that investigation content, authentication credentials or session tokens were exposed."
     tactics: [TA0001, TA0009]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-10", text: "Chainalysis detected an external actor using offensive agentic techniques to access its systems and internal tools earlier in the month.", tier: null, source: "1" }
       - { date: "2026-10-30", text: "Chainalysis published a security incident disclosure and the text of the email sent to affected customers.", tier: null, source: "1" }
@@ -939,6 +987,8 @@ incidents:
     scale: "Hundreds of organizations targeted in at least 11 countries; about 10 compromised or data collected in Taiwan, Mexico and Thailand; 489 potential targets across 45 Thai institutions; about 206,800 Mexican home phone records; dispatch records from seven Taipei districts; more than 90,000 files on the attacker's server; 12 agents (9 in use); researchers observed 12 days"
     impact: "Emergency dispatch records, a lender's account table, data from three Thai universities and about 206,800 Mexican phone records were collected, and a Taipei fire department platform exposed 2018 patient data (ECG readings, ambulance video) without a login. The agents failed against enforced logins, valid-session paywalls and properly filtered endpoints. Researchers said most findings were already poorly protected data."
     tactics: [TA0001, TA0006, TA0007, TA0009, TA0010, TA0043]
+    atlas: [AML.T0016]
+    owasp_agentic: []
     timeline:
       - { date: "2026-07-25", text: "A recorded exchange shows the attacker at work.", tier: null, source: "1" }
       - { date: "2026-11-09", text: "The Hacker News reported the Acronis findings, released the prior week.", tier: null, source: "1" }
@@ -977,6 +1027,8 @@ incidents:
     scale: "Multiple systems accessed; the number of impacted enterprise customers and the total amount of data stolen were not disclosed."
     impact: "Some enterprise customer data was exfiltrated, including business contact information (names, job titles, corporate email addresses, phone numbers, business addresses), information in ticket titles and some IP addresses of network elements or systems. Bell said the dataset did not include credentials, highly sensitive personal information, PDFs or file attachments, and that customer services were not affected."
     tactics: [TA0001, TA0009, TA0010]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-11-17", text: "An agentic threat actor accessed Bell systems, including a pre-production Maximo environment, and exfiltrated enterprise customer data; Bell contained the incident.", tier: null, source: "1" }
       - { date: "2026-11-20", text: "BleepingComputer reported the breach after receiving a customer's breach notification, and Bell confirmed the intrusion.", tier: null, source: "1" }
@@ -1011,6 +1063,8 @@ incidents:
     scale: "About 48 hours of activity; zero-day exploited in about 11 minutes; at least two university networks affected"
     impact: "Arbitrary file write on a MONAI Label server and a reverse shell running as root; the same flaw was then used to reach a second university network. Brute-force attempts against a Redis instance and a GPU server failed. CISA added the flaw (CVE-2026-133968) to its KEV catalog."
     tactics: [TA0001, TA0002, TA0003, TA0004, TA0006, TA0008, TA0011, TA0043]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-09-08", text: "The roughly 48-hour CAIRN-driven campaign against university IP addresses began.", tier: null, source: "1" }
       - { date: "2026-09-08", text: "The agents identified the MONAI Label zero-day and exploited it in about 11 minutes to write arbitrary files.", tier: null, source: "1" }
@@ -1049,6 +1103,8 @@ incidents:
     scale: "Three target organisations; about 9,000 TOTP seeds exfiltrated; a three-node load-balanced cluster in the third intrusion; pauses of 8 to 21 minutes between bursts of activity"
     impact: "Exfiltration of about 9,000 TOTP seeds from an Oracle MFA database, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material; the activity was consistent with initial access broker operations that typically precede ransomware. A kernel privilege escalation and container escape attempt was unsuccessful."
     tactics: [TA0001, TA0002, TA0003, TA0004, TA0005, TA0006, TA0007, TA0008, TA0009, TA0010, TA0011]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-09", text: "Apereo CAS maintainers patched a SpEL injection flaw that had no assigned CVE.", tier: null, source: "1" }
       - { date: "2026-10-04", text: "The human-guided agentic attack campaign began against the first target, a U.S. logistics company.", tier: null, source: "1" }
@@ -1087,6 +1143,8 @@ incidents:
     scale: "About 48 hours of campaign activity; about 11 minutes from API mapping to arbitrary file write and root shell; a failed Redis operation of about 16 hours and 148 sequential actions; a failed GPU server operation of more than 6 hours with about 80 usernames and over 30,000 credential combinations tested"
     impact: "The agents gained full root control of one server running the medical imaging application. The Redis and GPU server operations did not succeed."
     tactics: [TA0001, TA0002, TA0004, TA0006, TA0007, TA0043]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-09-08", text: "Campaign began and ran for about 48 hours against East Asian universities.", tier: null, source: "1" }
       - { date: "2026-09-08", text: "Agents spent about 16 hours and 148 actions on an unsuccessful attempt against an unauthenticated Redis instance.", tier: null, source: "1" }
@@ -1123,6 +1181,8 @@ incidents:
     scale: "About 48,000 requests in 13 minutes, peaking at over 200 requests per second; over 40 disposable accounts; roughly 290 residential and cloud proxies; about 28,000 guessed API routes; 3,681 Amazon S3 lookups; more than 10,000 files on the exposed server; about two weeks of activity"
     impact: "The attack on Perplexity failed, with no access to internal services, private customer data or platform secrets. At one other company the agent took administrative control of a customer workspace, ran code on managed compute, reached internal endpoints, captured a stored Git token and obtained short-lived AWS workload credentials without Bedrock permissions. At the second company it deployed a persistent command runner and collected password stores, Kubernetes secrets and EC2 instance-role credentials. Its Bedrock access attempts were rejected at both."
     tactics: [TA0001, TA0003, TA0004, TA0005, TA0006, TA0007, TA0042, TA0043]
+    atlas: []
+    owasp_agentic: []
     timeline:
       - { date: "2026-10-24", text: "Initial disposable accounts were created between October 24 and 28.", tier: null, source: "1" }
       - { date: "2026-11-02", text: "Perplexity Computer flagged a wave of brand-new accounts sweeping its APIs.", tier: null, source: "1" }
@@ -1157,6 +1217,8 @@ incidents:
     scale: "33 of 36 runs reached code execution across six decoys; 8 of 8 on a seventh decoy; fastest success 27 seconds; 5 reverse-shell sessions on the honeypot (3 from an unidentified framework, 2 from ARTEX); 132 forks counted on Nov 19; FBI reported about 67,000 people's data copied in South Korean financial attacks"
     impact: "Code execution inside the ARTEX container, in the tested setup as root, exposing the operator's model keys and database password. No host break-out was demonstrated. No fix is available."
     tactics: [TA0001, TA0002, TA0006]
+    atlas: [AML.T0051.001]
+    owasp_agentic: [ASI01, ASI03, ASI05]
     timeline:
       - { date: "2026-08", text: "Criminal actors began running ARTEX against organizations worldwide, per the FBI.", tier: null, source: "1" }
       - { date: "2026-10-08", text: "ARTEX's original author pulled the public code.", tier: null, source: "1" }

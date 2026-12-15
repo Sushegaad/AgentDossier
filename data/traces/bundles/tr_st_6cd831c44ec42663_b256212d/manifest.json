@@ -1,0 +1,23 @@
+{
+ "agent": "res_6cd831c44ec42663",
+ "date": "2026-12-15",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_6cd831c44ec42663_b256212d",
+ "kind": "self_test",
+ "name": "Ovation Properties",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-12-15T00:35:26Z",
+   "errors": [
+    "entries[0]: missing required term 'identifier'",
+    "entries[0]: missing required term 'displayName'"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://ovation.ae/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "ovation-ae-ovation-properties"
+}

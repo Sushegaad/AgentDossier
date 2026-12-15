@@ -121,7 +121,7 @@
 "external_ids": {
 "github": "1Panel-dev/MaxKB"
 },
-"first_seen": "2026-12-07T18:28:56Z",
+"first_seen": "2026-12-15T00:29:57Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -143,10 +143,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:28:56Z",
+"last_seen": "2026-12-15T00:29:57Z",
 "license": "GPL-3.0",
 "name": "MaxKB",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-11T02:31:51Z",
+"headline": "MaxKB release v3.0.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "2026年12月11日，MaxKB开源企业级智能体平台发布MaxKB v3.0版本，正式开启第三代际产品序列。\r\n\r\n相比V2版本，MaxKB V3版本对知识库、工作流、智能体门户、权限管理、交互体验五大方面进行了能力升级。在MaxKB V3版本中，知识库走向多模态并对外开放检索服务；工作流支持AI按照用户意图自动生成，新增LLM节点为用户进行复杂任务处理，指定回复节点能够按需输出多种格式；智能体门户为用户带来统一的智能体门户和MCP集成能力，其内含的权限与用量管理功能补齐了",
+"tag": "product_update",
+"url": "https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-23T02:17:37Z",
@@ -157,28 +168,17 @@
 "summary": "Bug Fixes\r\n \r\n- Knowledge Base: Fixed errors when creating workflow knowledge bases and saving workflows\r\n- Tools: Fixed errors when creating workflow tools and saving workflows",
 "tag": "product_update",
 "url": "https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.10-lts"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-19T08:58:42Z",
-"headline": "MaxKB release v2.10.9-lts",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## Bug Fixes\r\n\r\n■ Knowledge Base: Fixed an issue where the parent menu disappeared when the mouse moved into the \"Move Position\" submenu after it was expanded in paragraph management.\r\n\r\n■ Knowledge Base: Fixed an issue where the segmentati",
-"tag": "product_update",
-"url": "https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.9-lts"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:34:02Z",
+"checked_at": "2026-12-15T00:35:11Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:33:54Z",
+"checked_at": "2026-12-15T00:35:04Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -186,7 +186,7 @@
 "evidence_url": "https://maxkb.cn",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-07T18:34:05Z",
+"checked_at": "2026-12-15T00:35:14Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -199,19 +199,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2023-09-14T02:05:12Z",
-"github_forks": 3245,
+"github_forks": 3255,
 "github_language": "Python",
-"github_open_issues": 29,
-"github_pushed_at": "2026-12-07T10:26:25Z",
-"github_stars": 23272,
+"github_open_issues": 20,
+"github_pushed_at": "2026-12-14T11:05:29Z",
+"github_stars": 23308,
 "github_topic": "mcp-server",
 "homepage": "https://maxkb.cn"
 },
 "slug": "1panel-dev-maxkb",
 "sources": [
 {
-"payload_hash": "8584a74eeb55af7dcc16f6675c03502c36c9c3de64924c3f9daa9f2807db7e63",
-"retrieved_at": "2026-12-07T18:28:56Z",
+"payload_hash": "d8cec8372ab8862dfcd130d2472411fa75bab52d70979ffbb7e1e2741bced24f",
+"retrieved_at": "2026-12-15T00:29:57Z",
 "system": "github",
 "url": "https://github.com/1Panel-dev/MaxKB"
 }
@@ -220,16 +220,13 @@
 "agent",
 "agentic-ai",
 "chatbot",
-"deepseek-r1",
 "knowledgebase",
 "langchain",
-"llama3",
 "llm",
 "maxkb",
 "mcp-server",
 "ollama",
 "pgvector",
-"qwen3",
 "rag"
 ],
 "tenant": null,

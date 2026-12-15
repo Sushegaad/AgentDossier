@@ -11,16 +11,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-15)",
 "evidence_url": "https://browser-use.com/",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
-"payload_hash": "07829f755a3b109b729f3944f5f090679db4cb7af0661b4e5c80e580202c7a64",
+"next_check": "2026-12-22",
+"payload_hash": "6eb018d759585719072c9b22744b1de3edefe2a38a029839c824832449985c98",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:39:01Z",
+"retrieved_at": "2026-12-15T00:39:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -37,16 +37,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "HIPAA: BAA available (vendor-claimed, 2026-12-07)",
+"display": "HIPAA: BAA available (vendor-claimed, 2026-12-15)",
 "evidence_url": "https://browser-use.com/",
 "framework": "hipaa",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
-"payload_hash": "07829f755a3b109b729f3944f5f090679db4cb7af0661b4e5c80e580202c7a64",
+"next_check": "2026-12-22",
+"payload_hash": "6eb018d759585719072c9b22744b1de3edefe2a38a029839c824832449985c98",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:39:01Z",
+"retrieved_at": "2026-12-15T00:39:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -54,7 +54,7 @@
 "status": "active",
 "tier": 4,
 "valid_until": null,
-"variant": null
+"variant": "BAA_AVAILABLE"
 },
 {
 "certificate_id": null,
@@ -63,16 +63,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-07)",
+"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-15)",
 "evidence_url": "https://browser-use.com/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
-"payload_hash": "07829f755a3b109b729f3944f5f090679db4cb7af0661b4e5c80e580202c7a64",
+"next_check": "2026-12-22",
+"payload_hash": "6eb018d759585719072c9b22744b1de3edefe2a38a029839c824832449985c98",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:39:01Z",
+"retrieved_at": "2026-12-15T00:39:53Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -302,7 +302,7 @@
 "external_ids": {
 "github": "browser-use/browser-use"
 },
-"first_seen": "2026-12-07T18:21:36Z",
+"first_seen": "2026-12-15T00:23:43Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -385,13 +385,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:22:44Z",
+"last_seen": "2026-12-15T00:24:38Z",
 "license": "MIT",
 "merged_ids": [
 "res_51983adf77e4fc86"
 ],
 "name": "Browser Use",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-08T21:30:45Z",
+"headline": "browser-use release 1.0.12",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "**Stealth browser infrastructure for AI agents.**\n\n- The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611).\n- browser-harness 0.1.16: CLI usage events ca",
+"tag": "product_update",
+"url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-02T14:40:52Z",
@@ -402,28 +413,17 @@
 "summary": "## What's Changed\n* Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434\n* One Browser Use: --mcp is browser_exec, captcha events in CLI and MCP by @gregpr07 in https://gith",
 "tag": "product_update",
 "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-30T07:21:54Z",
-"headline": "browser-use 1.0.10",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "`pip install 'browser-use==1.0.10'`\n\n- Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.\n- `browser-harness==0.1.13.1` (was 0.1.13): the same code with the `pillow==13.0.0` pin.\n\nNo source change.",
-"tag": "product_update",
-"url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:32:44Z",
+"checked_at": "2026-12-15T00:33:59Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:32:43Z",
+"checked_at": "2026-12-15T00:33:58Z",
 "entries": 5,
 "parser_version": "ard-0.91",
 "sources": [
@@ -436,7 +436,7 @@
 "note": "named in the resource's own tags",
 "probe": {
 "card_url": "https://browser-use.com/.well-known/mcp.json",
-"checked_at": "2026-12-07T18:32:45Z",
+"checked_at": "2026-12-15T00:34:00Z",
 "status": "invalid"
 },
 "source": "self_description",
@@ -448,7 +448,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:44:02Z",
+"checked_at": "2026-12-15T00:43:50Z",
 "cves": 15,
 "source": "nvd",
 "tier": 1
@@ -469,11 +469,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-10-31T16:00:56Z",
-"github_forks": 13780,
+"github_forks": 13836,
 "github_language": "Python",
-"github_open_issues": 594,
-"github_pushed_at": "2026-12-07T17:30:46Z",
-"github_stars": 122973,
+"github_open_issues": 563,
+"github_pushed_at": "2026-12-14T11:26:35Z",
+"github_stars": 123478,
 "github_topic": "ai-agents",
 "homepage": "https://browser-use.com",
 "observed_popularity": "116k",
@@ -489,13 +489,13 @@
 "sources": [
 {
 "payload_hash": "cfc3897a83e7452350e9cd74d90874dd4caaf29f1bd6eee9a0f1386b481ee075",
-"retrieved_at": "2026-12-07T18:21:36Z",
+"retrieved_at": "2026-12-15T00:23:43Z",
 "system": "seed_xlsx",
 "url": "https://github.com/browser-use/browser-use"
 },
 {
-"payload_hash": "01531df4cb3bf607c2d98c770a22d118430eab87b259d42b49a202ccec706284",
-"retrieved_at": "2026-12-07T18:22:44Z",
+"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
+"retrieved_at": "2026-12-15T00:24:38Z",
 "system": "github",
 "url": "https://github.com/browser-use/browser-use"
 }
@@ -505,6 +505,7 @@
 "ai-tools",
 "browser-agent",
 "browser-automation",
+"browser-infrastructure",
 "browser-use",
 "cdp",
 "cloud-browser",
@@ -559,7 +560,7 @@
 "issues": 3,
 "protocols": 1,
 "security": 1,
-"traces": 1,
+"traces": 5,
 "vendor_compliance": 4
 },
 "url": "https://github.com/browser-use/browser-use",

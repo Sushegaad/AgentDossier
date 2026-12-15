@@ -26,7 +26,7 @@
 "domain_fit": 34.0,
 "ecosystem": 8.6,
 "governance": null,
-"health": 12.0,
+"health": 8.0,
 "trust": 21.0
 },
 "components_version": "components-from-signals-1.0",
@@ -35,7 +35,7 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 46.0,
+"score": 42.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -50,7 +50,7 @@
 "domain_fit": 56.4,
 "ecosystem": 8.6,
 "governance": null,
-"health": 12.0,
+"health": 8.0,
 "trust": 21.0
 },
 "components_version": "components-from-signals-1.0",
@@ -59,7 +59,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 46.5,
+"score": 42.5,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -72,7 +72,7 @@
 "ard": "urn:air:airshelf:mcp:generic-catalog",
 "mcp_registry": "ai.airshelf/catalog"
 },
-"first_seen": "2026-12-07T18:21:38Z",
+"first_seen": "2026-12-15T00:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -94,7 +94,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:34:07Z",
+"last_seen": "2026-12-15T00:35:15Z",
 "license": null,
 "merged_ids": [
 "res_f793879ff61c9869"
@@ -104,12 +104,12 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:33:57Z",
+"checked_at": "2026-12-15T00:35:07Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:33:56Z",
+"checked_at": "2026-12-15T00:35:06Z",
 "entries": 1,
 "parser_version": "ard-0.91",
 "sources": [
@@ -136,7 +136,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:47:11Z",
+"checked_at": "2026-12-15T00:46:48Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -153,14 +153,14 @@
 "slug": "airshelf-ai-airshelf-catalog",
 "sources": [
 {
-"payload_hash": "7e59447cfef8663eb58076d3115dc7f6b178b39c10892909136f45071ec0e9ee",
-"retrieved_at": "2026-12-07T18:21:38Z",
+"payload_hash": "f41546d13d807b5fd5eda6f3d3efd5becff1e8c9f19c1e16e0b3abfb83b97302",
+"retrieved_at": "2026-12-15T00:23:44Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.airshelf/catalog"
 },
 {
 "payload_hash": "33b75fed4da119c3b0893c5e9c80d1324dad201c3af7a1f2fc844717f5366e17",
-"retrieved_at": "2026-12-07T18:34:07Z",
+"retrieved_at": "2026-12-15T00:35:15Z",
 "system": "ard",
 "url": "https://mcp.airshelf.ai/.well-known/ai-catalog.json"
 }
@@ -206,7 +206,7 @@
 "issues": 1,
 "protocols": 1,
 "security": 1,
-"traces": 1,
+"traces": 5,
 "vendor_compliance": null
 },
 "url": "https://mcp.airshelf.ai/mcp",

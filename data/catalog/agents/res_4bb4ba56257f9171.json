@@ -18,12 +18,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
+"description": "Make a game with AI from a single prompt. Game Loop helps your coding agent choose an engine, build, playtest and improve your game. Explore 82 game development skills for 12 engines, with a router for Codex, Claude Code, Cursor and more.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "business": {
 "components": {
-"adoption": 23.99,
+"adoption": 24.25,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -37,7 +37,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 63.0,
+"score": 63.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -46,7 +46,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.99,
+"adoption": 24.25,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 3.0,
@@ -60,7 +60,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 71.4,
+"score": 71.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -71,7 +71,7 @@
 "external_ids": {
 "github": "gamedev-skills/awesome-gamedev-agent-skills"
 },
-"first_seen": "2026-12-07T18:22:48Z",
+"first_seen": "2026-12-15T00:24:42Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,36 +93,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:22:48Z",
+"last_seen": "2026-12-15T00:24:42Z",
 "license": "Apache-2.0",
 "name": "awesome-gamedev-agent-skills",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-11T14:00:52Z",
-"headline": "awesome-gamedev-agent-skills: v2.0.0: make games with your AI coding agent",
+"date": "2026-12-14T20:06:26Z",
+"headline": "awesome-gamedev-agent-skills: Awesome GameDev 3.0.1 — Meet Game Loop",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Make games with your AI coding agent, in the engine you already use\n\n79 game-dev skills for 12 engines, every one rewritten and checked against the real engines. Install or update the same way as before:\n\n```bash\nnpx skills add gamedev-s",
+"summary": "**Your AI coding agent can be your first playtester.** Give [Game Loop](https://github.com/gamedev-skills/awesome-gamedev-agent-skills#game-loop) a rough idea and it can choose an engine, build a playable game and try the controls. Each pla",
 "tag": "product_update",
-"url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases/tag/v2.0.0"
+"url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases/tag/v3.0.1"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-14T16:42:52Z",
+"headline": "awesome-gamedev-agent-skills: Awesome GameDev 3.0 — Game Loop",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "![Awesome GameDev 3.0](https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/407d4b2a92df62e9889654669cf273b309ed979f/docs/assets/releases/awesome-gamedev-3.jpg)\n\n**Your coding agent can play the game it’s building.*",
+"tag": "product_update",
+"url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases/tag/v3.0.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:33:24Z",
+"checked_at": "2026-12-15T00:34:39Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:33:23Z",
+"checked_at": "2026-12-15T00:34:38Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-07T18:33:24Z",
+"checked_at": "2026-12-15T00:34:39Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -132,7 +143,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:50:56Z",
+"checked_at": "2026-12-15T00:49:15Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -140,19 +151,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-06-24T07:18:39Z",
-"github_forks": 1456,
+"github_forks": 1617,
 "github_language": "Python",
-"github_open_issues": 17,
-"github_pushed_at": "2026-12-07T16:38:58Z",
-"github_stars": 13797,
+"github_open_issues": 19,
+"github_pushed_at": "2026-12-14T20:12:57Z",
+"github_stars": 15293,
 "github_topic": "ai-agents",
 "homepage": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/"
 },
 "slug": "gamedev-skills-awesome-gamedev-agent-skills",
 "sources": [
 {
-"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
-"retrieved_at": "2026-12-07T18:22:48Z",
+"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
+"retrieved_at": "2026-12-15T00:24:42Z",
 "system": "github",
 "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
 }

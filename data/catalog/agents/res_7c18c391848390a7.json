@@ -4,8 +4,8 @@
 "category": "MCP server",
 "classification": {
 "matched": {
-"finance": [
-"stock"
+"data": [
+"data"
 ],
 "technology": [
 "mcp"
@@ -16,26 +16,26 @@
 "commercial": null,
 "compliance": [],
 "deployment": null,
-"description": "US space heaters, air purifiers, humidifiers, dehumidifiers and ACs in stock, with dated prices.",
+"description": "US AC, heat pump (BTU/SEER2/5F), space heater, purifier & dehumidifier live prices & open data.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
-"finance": {
+"data": {
 "components": {
 "adoption": null,
 "docs": 7.0,
 "domain_fit": 34.0,
-"ecosystem": 4.6,
+"ecosystem": 9.6,
 "governance": null,
 "health": 20.0,
-"trust": 19.0
+"trust": 21.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.34,
-"evidence_coverage": 0.7,
+"evidence_coverage": 0.75,
 "governance_credited": {},
-"profile": "regulated",
+"profile": "data",
 "rank": null,
-"score": 42.4,
+"score": 55.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -48,10 +48,10 @@
 "adoption": null,
 "docs": 7.0,
 "domain_fit": 56.4,
-"ecosystem": 4.6,
+"ecosystem": 9.6,
 "governance": null,
 "health": 20.0,
-"trust": 19.0
+"trust": 21.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.564,
@@ -59,7 +59,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 48.9,
+"score": 55.5,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -71,7 +71,7 @@
 "external_ids": {
 "mcp_registry": "ac.compare/air-conditioners"
 },
-"first_seen": "2026-12-07T18:21:37Z",
+"first_seen": "2026-12-15T00:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -80,7 +80,7 @@
 "id": "res_7c18c391848390a7",
 "identity": {
 "evidence": [
-"vendor_domain_product_page"
+"standards_metadata_at_publisher_domain"
 ],
 "rules_version": "identity-1.1",
 "tier": 2
@@ -93,19 +93,29 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:21:37Z",
+"last_seen": "2026-12-15T00:23:44Z",
 "license": null,
-"name": "compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners",
+"name": "compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:32:54Z",
+"card_url": "https://compare.ac/.well-known/agent-card.json",
+"checked_at": "2026-12-15T00:34:10Z",
 "parser_version": "a2a-0.3+1.0",
-"status": "not_found"
+"signed": false,
+"skills": [
+"Search live HVAC and indoor climate store prices",
+"Calculate room or garage mini-split BTU capacity",
+"Verify 2026/2027 state and utility heat pump rebates and Section 25C status",
+"Interactive BTU & Mini-Split Sizing Calculator",
+"Match replacement HEPA and MERV filters"
+],
+"status": "verified",
+"version": "1.2.0"
 },
 "ard": {
-"checked_at": "2026-12-07T18:32:53Z",
+"checked_at": "2026-12-15T00:34:10Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -119,7 +129,7 @@
 ],
 "server_name": "ac.compare/air-conditioners",
 "status": "claimed",
-"version": "1.1.0",
+"version": "1.2.0",
 "via": "mcp_registry"
 }
 },
@@ -128,37 +138,69 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:44:23Z",
+"checked_at": "2026-12-15T00:44:32Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "mcp_packages": 0,
-"mcp_registry_published_at": "2026-11-30T02:53:33.592743Z",
+"mcp_registry_published_at": "2026-12-13T05:34:20.064657Z",
 "mcp_registry_status": "active",
-"mcp_registry_updated_at": "2026-11-30T02:53:33.592743Z",
+"mcp_registry_updated_at": "2026-12-13T05:34:20.064657Z",
 "mcp_transports": [
 "streamable-http"
 ]
 },
-"slug": "compare-ac-compare-ac-us-space-heaters-air-purifiers-humidifiers-dehumidifiers-a",
+"slug": "compare-ac-compare-ac-us-air-conditioner-heat-pump-heater-air-quality-prices-and",
 "sources": [
 {
-"payload_hash": "1249560b82c3b94710d3973d4245729dfd18ef246ee20e7c484750604a1e6089",
-"retrieved_at": "2026-12-07T18:21:37Z",
+"payload_hash": "b849ea863248ab6b072af1bcead0eea020cb60a2a3d3a56375f4bd5298c34664",
+"retrieved_at": "2026-12-15T00:23:44Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.compare/air-conditioners"
 }
 ],
 "tags": [],
 "tenant": null,
-"traces": [],
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_7c18c391848390a7_b5c4db62",
+"checked_on": null,
+"date": "2026-12-15",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_7c18c391848390a7_b5c4db62",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agent2Agent (A2A) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "A2A verified (unsigned)",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:f3afaf8ee7d440afc19a8581bb42677e18ff33e650b03a8645973ae042d7f9ac",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_7c18c391848390a7_b5c4db62/",
+"vendor_response": null
+}
+],
 "trust": {
 "compliance": 5,
 "identity": 2,
 "issues": 1,
-"protocols": 3,
+"protocols": 1,
 "security": 1,
 "traces": 5,
 "vendor_compliance": null

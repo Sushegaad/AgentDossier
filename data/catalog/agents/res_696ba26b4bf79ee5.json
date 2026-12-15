@@ -30,7 +30,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 29.4,
+"adoption": 29.45,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -53,7 +53,7 @@
 },
 "data": {
 "components": {
-"adoption": 29.4,
+"adoption": 29.45,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -76,7 +76,7 @@
 },
 "technology": {
 "components": {
-"adoption": 29.4,
+"adoption": 29.45,
 "docs": 7.0,
 "domain_fit": 96.4,
 "ecosystem": 6.6,
@@ -90,7 +90,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 82.7,
+"score": 82.8,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -101,7 +101,7 @@
 "external_ids": {
 "github": "Panniantong/Agent-Reach"
 },
-"first_seen": "2026-12-07T18:26:11Z",
+"first_seen": "2026-12-15T00:27:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -123,22 +123,20 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:26:11Z",
+"last_seen": "2026-12-15T00:27:36Z",
 "license": "MIT",
 "name": "Agent-Reach",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-01T18:43:04Z",
-"discussion_url": "https://news.ycombinator.com/item?id=50719147",
-"engagement": 10,
-"headline": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
-"kind": "community",
-"link_confidence": 0.95,
-"outlet": "Hacker News",
-"summary": null,
-"tag": "news",
-"url": "https://github.com/summationai/sandprobe"
+"date": "2026-12-12T07:18:31Z",
+"headline": "Agent-Reach release v1.6.2",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "中文：\n\n- 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。\n- 11 月以来新装时专用浏览器装不上、只能退回用电脑上的 Chrome，这个问题修好了；之前没装上的，让 AI 重新装一次专用浏览器就行。\n- B站扫码后其实没存下登录、领英中文页面查不到职位、雪球查不到北交所股票、YouTube 字幕内容缺失、V2",
+"tag": "product_update",
+"url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2"
 },
 {
 "cluster_size": 1,
@@ -153,14 +151,16 @@
 },
 {
 "cluster_size": 1,
-"date": "2026-10-23T06:45:50Z",
-"headline": "Agent-Reach release v1.6.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "中文：\n\n- 从旧版升级：把\"帮我更新 Agent Reach\"那句话发给你的 AI 就行。你的密钥和设置都保留，旧版程序会自动删掉。\n- 加一个平台只要说一句，需要的软件都会自动装好，不需要管理员密码；你只需要登录或者填一个 Key。\n- 小红书、推特这类要登录的平台，改用 Agent Reach 自己的专用浏览器，不弹窗、不占用你的浏览器；多个 AI 可以同时查。\n- RSS 订阅和 Exa 全网搜索合并进了\"网页\"。以后有新版本，AI 会用大白话告诉你改了什么，你同意了",
-"tag": "product_update",
-"url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.0"
+"date": "2026-12-01T18:43:04Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50719147",
+"engagement": 10,
+"headline": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+"kind": "community",
+"link_confidence": 0.95,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://github.com/summationai/sandprobe"
 }
 ],
 "news_checked": true,
@@ -185,7 +185,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:48:13Z",
+"checked_at": "2026-12-15T00:47:33Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -193,19 +193,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-02-24T02:10:24Z",
-"github_forks": 10684,
+"github_forks": 10927,
 "github_language": "Python",
-"github_open_issues": 195,
-"github_pushed_at": "2026-12-04T13:06:06Z",
-"github_stars": 118109,
+"github_open_issues": 227,
+"github_pushed_at": "2026-12-12T07:17:28Z",
+"github_stars": 120349,
 "github_topic": "ai-agent",
 "homepage": null
 },
 "slug": "panniantong-agent-reach",
 "sources": [
 {
-"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
-"retrieved_at": "2026-12-07T18:26:11Z",
+"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
+"retrieved_at": "2026-12-15T00:27:36Z",
 "system": "github",
 "url": "https://github.com/Panniantong/Agent-Reach"
 }

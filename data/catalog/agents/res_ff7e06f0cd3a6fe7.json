@@ -124,7 +124,7 @@
 "external_ids": {
 "github": "langchain4j/langchain4j"
 },
-"first_seen": "2026-12-07T18:22:48Z",
+"first_seen": "2026-12-15T00:24:42Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -189,42 +189,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:22:48Z",
+"last_seen": "2026-12-15T00:24:42Z",
 "license": "Apache-2.0",
 "name": "langchain4j",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-27T08:34:02Z",
-"headline": "langchain4j: 1.11.14 and 1.11.14-beta19",
+"date": "2026-12-11T10:23:36Z",
+"headline": "langchain4j: 1.19.8 and 1.19.8-beta29",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\r\n* Avoid deep regex recursion on long inputs in the Azure ACA sessions tool (backport of #7245 to 1.11.x) by @dliubarskyi\r\n* Pass media URLs to the provider instead of downloading them (backport of #7267 to 1.11.x) by @dli",
+"summary": "## What's Changed\r\n* Escape metadata filter keys and values in the Azure AI Search, Azure Cosmos DB NoSQL and Oracle stores (backports to 1.19.x) by @dliubarskyi in #7450\r\n* MCP: limit the schema size created by resolving tool input schema",
 "tag": "product_update",
-"url": "https://github.com/langchain4j/langchain4j/releases/tag/1.11.14"
+"url": "https://github.com/langchain4j/langchain4j/releases/tag/1.19.8"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-27T08:33:27Z",
-"headline": "langchain4j: 1.19.7 and 1.19.7-beta29",
+"date": "2026-12-10T13:43:17Z",
+"headline": "langchain4j: 1.25.0 and 1.25.0-beta35",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\r\n* Avoid deep regex recursion on long inputs in the prompt injection guardrail and the Azure ACA sessions tool (backport of #7245 to 1.19.x) by @dliubarskyi\r\n* Pass media URLs to the provider instead of downloading them (b",
+"summary": "## Notable Changes\r\n\r\n### AI Services and tools\r\n* AI Services: tool call approval and policies by @dliubarskyi in https://github.com/langchain4j/langchain4j/pull/7404\r\n* Add tool input and output guardrails to AI services by @edeandrea in",
 "tag": "product_update",
-"url": "https://github.com/langchain4j/langchain4j/releases/tag/1.19.7"
+"url": "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:33:13Z",
+"checked_at": "2026-12-15T00:34:29Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:33:12Z",
+"checked_at": "2026-12-15T00:34:28Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -232,7 +232,7 @@
 "evidence_url": "https://docs.langchain4j.dev",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-07T18:33:13Z",
+"checked_at": "2026-12-15T00:34:29Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -244,7 +244,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:50:59Z",
+"checked_at": "2026-12-15T00:49:29Z",
 "cves": 7,
 "source": "nvd",
 "tier": 1
@@ -252,19 +252,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2023-06-20T15:30:29Z",
-"github_forks": 2734,
+"github_forks": 2756,
 "github_language": "Java",
-"github_open_issues": 1279,
-"github_pushed_at": "2026-12-07T16:06:48Z",
-"github_stars": 13488,
+"github_open_issues": 1305,
+"github_pushed_at": "2026-12-14T21:15:31Z",
+"github_stars": 13508,
 "github_topic": "ai-agents",
 "homepage": "https://docs.langchain4j.dev"
 },
 "slug": "langchain4j-langchain4j",
 "sources": [
 {
-"payload_hash": "eaf3e494d7c0bdd6097acc3007e2451b75f3f2fd593795e5b64276bf06be543f",
-"retrieved_at": "2026-12-07T18:22:48Z",
+"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
+"retrieved_at": "2026-12-15T00:24:42Z",
 "system": "github",
 "url": "https://github.com/langchain4j/langchain4j"
 }

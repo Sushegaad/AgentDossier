@@ -24,12 +24,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, reports, fund flow, news, financials, filings, options, macro, futures, events, convertibles | 15 layers·87 endpoints·34 sources",
+"description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "data": {
 "components": {
-"adoption": 23.71,
+"adoption": 23.74,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -52,7 +52,7 @@
 },
 "finance": {
 "components": {
-"adoption": 23.71,
+"adoption": 23.74,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 3.0,
@@ -75,7 +75,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.71,
+"adoption": 23.74,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -89,7 +89,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 70.1,
+"score": 70.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -100,7 +100,7 @@
 "external_ids": {
 "github": "simonlin1212/a-stock-data"
 },
-"first_seen": "2026-12-07T18:26:11Z",
+"first_seen": "2026-12-15T00:27:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -122,31 +122,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:26:11Z",
+"last_seen": "2026-12-15T00:27:36Z",
 "license": "Apache-2.0",
 "name": "a-stock-data",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-11-28T15:14:13Z",
-"headline": "a-stock-data release v3.10.5",
+"date": "2026-12-14T14:20:54Z",
+"headline": "a-stock-data release v3.11.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "十五层、87 个入口、34 个来源都不变。修 #66 报的两个问题：§1.4 逐笔页与页之间重发几笔、又缺几笔；§11.6 宏观日历遇到没评级的条目整段报错。感谢 @liuzhi224 报告。\n\n### 修复\n\n**§1.4 腾讯逐笔：重发几笔、又缺几笔（#66）**\n\n根因是腾讯后台的当日成交明细不止一份。同一时刻的成交，有的副本记成一笔、有的拆成两笔，所以各份的笔数和序号差几笔：\n2026-11-27 实测 000001 两份分别是 4740 笔和 4744 笔（09:",
+"summary": "- 修 `tencent_kline(adjust='hfq')` 最近一个交易日的价格出错（v3.9.0 起就有）：腾讯旧接口会把缓存的历史和当天实时价拼在一起。例：宁德时代 12 月 14 日后复权收盘应为 414.04，旧版给 207.84。**用过后复权算收益率的请更新。** 前复权的最新价不受影响。\n- 日 / 周 / 月线改走腾讯新接口，多返回 `amount`（成交额）和 `turnover_rate_pct`（换手率）两列，放在最后，原有列不变。\n- 亏损公司",
 "tag": "product_update",
-"url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.10.5"
+"url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.11.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-03T23:52:15Z",
-"headline": "a-stock-data: v3.10.4 — 基金复权修复（#64）",
+"date": "2026-12-14T12:23:07Z",
+"headline": "a-stock-data release v3.11.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "十五层、87 个入口、34 个来源都不变，个股的返回值也不变。只修 §1.6 基金（ETF / LOF）复权。\n\n### 修复\n\n**§1.6 基金复权因子空转（#64）**\n\n根因是我们只读取 `f`，漏掉上游基金复权响应已有的 `s`（累计份额折算比例）和\n`u`（累计每份分红），不是上游数据错误。基金（ETF/LOF）现在使用 qfq：`raw / s - u`；hfq：`(raw + u) * s`，\n返回因子时增加 `split` / `dividend`，复权结果",
+"summary": "15→16 层，87→106 个能力入口（主入口 82→94，备胎 5→12），34→37 个来源。全部零鉴权，没有新增依赖，原有函数的返回值不变。\n\n### 新增主入口（12 个）\n\n| 位置 | 函数 | 内容 |\n|---|---|---|\n| §1.8 | `market_snapshot(board)` | 沪深北全部 A 股实时快照：价、涨跌幅、PE、PB、市值、换手、主力净流入、是否停牌；约 35 页、7~10 秒。盘中翻页时名次会变：相邻两页重叠、按代码去重，",
 "tag": "product_update",
-"url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.10.4"
+"url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.11.0"
 }
 ],
 "news_checked": true,
@@ -169,7 +169,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:51:10Z",
+"checked_at": "2026-12-15T00:49:34Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -177,19 +177,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-05-11T01:08:15Z",
-"github_forks": 2213,
+"github_forks": 2241,
 "github_language": "Python",
-"github_open_issues": 1,
-"github_pushed_at": "2026-11-28T15:13:45Z",
-"github_stars": 12307,
+"github_open_issues": 0,
+"github_pushed_at": "2026-12-14T14:20:51Z",
+"github_stars": 12496,
 "github_topic": "ai-agent",
 "homepage": null
 },
 "slug": "simonlin1212-a-stock-data",
 "sources": [
 {
-"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
-"retrieved_at": "2026-12-07T18:26:11Z",
+"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
+"retrieved_at": "2026-12-15T00:27:36Z",
 "system": "github",
 "url": "https://github.com/simonlin1212/a-stock-data"
 }

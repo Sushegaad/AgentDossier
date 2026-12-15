@@ -1,52 +1,52 @@
 {
- "built_at": "2026-12-07T19:09:22Z",
+ "built_at": "2026-12-15T01:03:26Z",
  "snapshot_date": "2026-09-25",
  "generator": "agentdossier 1.0.0",
  "score_version": "sar-score-2.0",
- "resources": 1523,
+ "resources": 1544,
  "by_source": {
-  "ard": 889,
+  "ard": 911,
   "github": 257,
-  "huggingface": 20,
-  "mcp_registry": 228,
+  "huggingface": 21,
+  "mcp_registry": 226,
   "seed_xlsx": 158
  },
  "by_type": {
   "a2a_agent": 4,
-  "agent": 1028,
+  "agent": 1053,
   "api": 15,
   "framework": 49,
   "marketplace": 4,
-  "mcp_server": 329,
+  "mcp_server": 326,
   "platform": 17,
-  "skill": 75,
+  "skill": 74,
   "tool": 2
  },
  "protocols": {
   "a2a": {
-   "unknown": 951,
-   "not_found": 523,
-   "verified": 29,
+   "unknown": 973,
+   "not_found": 522,
+   "verified": 30,
    "claimed": 10,
-   "invalid": 10
+   "invalid": 9
   },
   "mcp": {
-   "claimed": 451,
-   "not_found": 227,
-   "invalid": 10,
-   "unknown": 835
+   "claimed": 449,
+   "not_found": 226,
+   "invalid": 11,
+   "unknown": 858
   },
   "ard": {
    "unknown": 72,
-   "not_found": 515,
-   "verified": 900,
-   "invalid": 36
+   "not_found": 512,
+   "verified": 925,
+   "invalid": 35
   }
  },
  "domains": {
   "business": {
    "ranked": 100,
-   "discovered": 241
+   "discovered": 249
   },
   "finance": {
    "ranked": 100,
@@ -58,19 +58,19 @@
   },
   "regulatory": {
    "ranked": 100,
-   "discovered": 48
+   "discovered": 50
   },
   "technology": {
    "ranked": 100,
-   "discovered": 1156
+   "discovered": 1164
   },
   "cybersecurity": {
    "ranked": 100,
-   "discovered": 36
+   "discovered": 39
   },
   "sales": {
    "ranked": 100,
-   "discovered": 64
+   "discovered": 67
   },
   "legal": {
    "ranked": 100,
@@ -82,11 +82,11 @@
   },
   "supply_chain": {
    "ranked": 100,
-   "discovered": 35
+   "discovered": 37
   },
   "insurance": {
    "ranked": 100,
-   "discovered": 5
+   "discovered": 4
   },
   "government": {
    "ranked": 100,
@@ -94,9 +94,9 @@
   }
  },
  "identity_tiers": {
-  "T1": 56,
-  "T2": 1143,
-  "T3": 276,
+  "T1": 54,
+  "T2": 1164,
+  "T3": 278,
   "T4": 44,
   "T5": 4
  },
@@ -114,56 +114,56 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:21:37Z",
-   "finished": "2026-12-07T18:21:37Z"
+   "started": "2026-12-15T00:23:43Z",
+   "finished": "2026-12-15T00:23:43Z"
   },
   "mcp_registry": {
    "source": "mcp_registry",
    "fetched": 200,
-   "produced": 19752,
-   "skipped": 248,
+   "produced": 19745,
+   "skipped": 255,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:21:37Z",
-   "finished": "2026-12-07T18:22:39Z"
+   "started": "2026-12-15T00:23:43Z",
+   "finished": "2026-12-15T00:24:34Z"
   },
   "huggingface": {
    "source": "huggingface",
    "fetched": 5,
-   "produced": 878,
-   "skipped": 769,
+   "produced": 884,
+   "skipped": 763,
    "errors": 1,
    "error_samples": [
     "https://huggingface.co/api/spaces?search=agentic&sort=likes&direction=-1&limit=500&full=true: response too large"
    ],
-   "started": "2026-12-07T18:22:39Z",
-   "finished": "2026-12-07T18:22:41Z"
+   "started": "2026-12-15T00:24:34Z",
+   "finished": "2026-12-15T00:24:36Z"
   },
   "github": {
    "source": "github",
-   "fetched": 109,
-   "produced": 9410,
+   "fetched": 119,
+   "produced": 10382,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:22:41Z",
-   "finished": "2026-12-07T18:31:01Z"
+   "started": "2026-12-15T00:24:36Z",
+   "finished": "2026-12-15T00:32:27Z"
   },
   "hygiene": {
    "source": "hygiene",
    "input": 915,
-   "kept": 771,
+   "kept": 772,
    "dropped": {
     "no description, license or homepage": 15,
-    "name marks it as a demo, sample, test or deprecated project": 14,
-    "no activity": 45,
-    "published by a hackathon, contest or course account": 70
+    "name marks it as a demo, sample, test or deprecated project": 13,
+    "no activity": 46,
+    "published by a hackathon, contest or course account": 69
    }
   },
   "dedup": {
-   "input": 771,
-   "output": 685,
-   "merged": 86,
+   "input": 772,
+   "output": 684,
+   "merged": 88,
    "review_candidates": 9,
    "review_added": 0
   },
@@ -174,18 +174,18 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:31:02Z",
-   "finished": "2026-12-07T18:31:23Z"
+   "started": "2026-12-15T00:32:28Z",
+   "finished": "2026-12-15T00:32:49Z"
   },
   "ard_web": {
    "source": "ard_web",
-   "fetched": 535,
-   "produced": 897,
+   "fetched": 533,
+   "produced": 919,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:31:23Z",
-   "finished": "2026-12-07T18:35:01Z"
+   "started": "2026-12-15T00:32:49Z",
+   "finished": "2026-12-15T00:36:13Z"
   },
   "protocol_claims": {
    "source": "protocol_claims",
@@ -195,13 +195,13 @@
   "fedramp": {
    "source": "fedramp",
    "fetched": 1,
-   "produced": 14,
+   "produced": 10,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:35:01Z",
-   "finished": "2026-12-07T18:37:21Z",
-   "inherited": 51
+   "started": "2026-12-15T00:36:13Z",
+   "finished": "2026-12-15T00:38:27Z",
+   "inherited": 55
   },
   "csa_star": {
    "source": "csa_star",
@@ -210,8 +210,8 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:37:21Z",
-   "finished": "2026-12-07T18:37:22Z"
+   "started": "2026-12-15T00:38:27Z",
+   "finished": "2026-12-15T00:38:28Z"
   },
   "curated": {
    "source": "curated",
@@ -220,51 +220,53 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:37:22Z",
-   "finished": "2026-12-07T18:37:22Z"
+   "started": "2026-12-15T00:38:28Z",
+   "finished": "2026-12-15T00:38:28Z"
   },
   "vendor_claims": {
    "source": "vendor_trust_centers",
-   "fetched": 539,
-   "produced": 721,
+   "fetched": 537,
+   "produced": 726,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-07T18:37:22Z",
-   "finished": "2026-12-07T18:41:38Z"
+   "started": "2026-12-15T00:38:28Z",
+   "finished": "2026-12-15T00:42:14Z"
+  },
+  "errata": {
+   "source": "errata",
+   "retracted": 1
   },
   "compliance_review_added": {
-   "added": 4
+   "added": 7
   },
   "news": {
    "source": "news",
-   "fetched": 1523,
-   "produced": 541,
+   "fetched": 1544,
+   "produced": 537,
    "skipped": 0,
    "errors": 1,
    "error_samples": [
     "gdelt: GDELT unavailable (HTTP 429); skipped for the rest of the run"
    ],
-   "started": "2026-12-07T18:41:39Z",
-   "finished": "2026-12-07T19:09:20Z"
+   "started": "2026-12-15T00:42:14Z",
+   "finished": "2026-12-15T01:03:23Z"
   },
   "nvd": {
    "source": "nvd",
-   "fetched": 1304,
-   "produced": 1303,
+   "fetched": 1326,
+   "produced": 1326,
    "skipped": 0,
-   "errors": 1,
-   "error_samples": [
-    "Status Timeline: HTTP 503"
-   ],
-   "started": "2026-12-07T18:41:39Z",
-   "finished": "2026-12-07T19:09:20Z"
+   "errors": 0,
+   "error_samples": [],
+   "started": "2026-12-15T00:42:14Z",
+   "finished": "2026-12-15T01:03:23Z"
   },
   "self_test_traces": {
    "source": "self_test",
-   "candidates": 966,
+   "candidates": 990,
    "appended": 32,
-   "unchanged": 934
+   "unchanged": 958
   },
   "vendor_traces": {
    "source": "vendor_published",
@@ -275,13 +277,13 @@
   "traces": {
    "source": "traces",
    "curated": 10,
-   "stored": 993,
+   "stored": 1016,
    "model_level": 0,
-   "agents_with_traces": 979
+   "agents_with_traces": 10
   },
   "changelog": {
-   "events": 111,
-   "appended": 111
+   "events": 201,
+   "appended": 201
   }
  }
 }

@@ -4,34 +4,34 @@
 "commercial": true,
 "compliance": [
 {
-"certificate_id": "FR1823447014",
-"covers_resource": "partial",
+"certificate_id": "FR2003061248",
+"covers_resource": "inherited",
 "credited": true,
 "detail": {
-"cso": "Slack",
-"csp": "Slack Technologies",
-"deployment_model": "Public Cloud",
+"cso": "Salesforce Government Cloud Plus",
+"csp": "Salesforce",
+"deployment_model": "Government Community Cloud",
 "fedramp_status": "FedRAMP Authorized",
-"impact_level": "Moderate"
+"impact_level": "High"
 },
-"display": "FedRAMP Moderate: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-07)",
-"evidence_url": "https://marketplace.fedramp.gov/products/FR1823447014",
+"display": "FedRAMP High: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-15)",
+"evidence_url": "https://marketplace.fedramp.gov/products/FR2003061248",
 "framework": "fedramp",
-"issued": "2020-05-20",
-"issuer": "Agency / 3PAO Schellman Compliance, LLC",
-"match_confidence": 0.913,
-"next_check": "2026-12-14",
+"issued": "2020-05-27",
+"issuer": "JAB / 3PAO Coalfire Systems, Inc.",
+"match_confidence": 1.0,
+"next_check": "2026-12-22",
 "payload_hash": "1a6ddb44e526a42b57a26d5b8c719ca6a836347034e9fccd25550c59d0f34976",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:35:03Z",
-"review_reason": "entity 1.00, offering 0.81",
+"retrieved_at": "2026-12-15T00:36:14Z",
+"review_reason": "vendor authorization for Salesforce Government Cloud Plus; entity 1.00",
 "reviewer": null,
-"scope": "product",
+"scope": "entity",
 "source": "fedramp",
 "status": "active",
 "tier": 1,
 "valid_until": null,
-"variant": "FEDRAMP_MODERATE"
+"variant": "FEDRAMP_HIGH"
 },
 {
 "certificate_id": null,
@@ -40,16 +40,16 @@
 "detail": {
 "pages_visited": 6
 },
-"display": "EU AI Act: Art. 50 statement (vendor statement, 2026-12-07)",
+"display": "EU AI Act: Art. 50 statement (vendor statement, 2026-12-15)",
 "evidence_url": "https://www.salesforce.com/company/legal/compliance/?bc=HL",
 "framework": "eu_ai_act",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
-"payload_hash": "3ca92ff4a7af05a7d8293852f9a191af9a40dc604775775b95faf035476d4a0a",
+"next_check": "2026-12-22",
+"payload_hash": "b9adc9b85cfc8a8c7044703a676077df441b8f9e1ad521005079dc758bcff934",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:41:09Z",
+"retrieved_at": "2026-12-15T00:41:47Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -66,16 +66,16 @@
 "detail": {
 "pages_visited": 6
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-07)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-15)",
 "evidence_url": "https://www.salesforce.com/company/legal/privacy/?bc=HL",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
-"payload_hash": "6c8e285d9d9b1cacf82157ff18afeffa794c3c1f1773e1bc348c63421d0ec7e5",
+"next_check": "2026-12-22",
+"payload_hash": "f589feaa992ff4642c0cf55c3e2199a72706fa6ca6bfb5e9c0283a9260b6d213",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:41:09Z",
+"retrieved_at": "2026-12-15T00:41:47Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -92,16 +92,16 @@
 "detail": {
 "pages_visited": 6
 },
-"display": "DPF active: Vendor-claimed (vendor page, 2026-12-07)",
+"display": "DPF active: Vendor-claimed (vendor page, 2026-12-15)",
 "evidence_url": "https://www.salesforce.com/company/legal/privacy/?bc=HL",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
-"payload_hash": "6c8e285d9d9b1cacf82157ff18afeffa794c3c1f1773e1bc348c63421d0ec7e5",
+"next_check": "2026-12-22",
+"payload_hash": "f589feaa992ff4642c0cf55c3e2199a72706fa6ca6bfb5e9c0283a9260b6d213",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:41:09Z",
+"retrieved_at": "2026-12-15T00:41:47Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -218,7 +218,7 @@
 "docs": 10.0,
 "domain_fit": 100.0,
 "ecosystem": 15.0,
-"governance": 20.0,
+"governance": 10.0,
 "health": 20.0,
 "trust": 20.0
 },
@@ -226,12 +226,12 @@
 "confidence": 1.0,
 "evidence_coverage": 1.0,
 "governance_credited": {
-"fedramp": 1.0
+"fedramp": 0.5
 },
 "profile": "regulated",
 "rank": 4,
 "recomputed": 96.6,
-"score": 82.5,
+"score": 81.0,
 "score_version": "sar-score-2.0",
 "seed_rank": 4,
 "seed_score": 96.6,
@@ -410,7 +410,7 @@
 }
 },
 "external_ids": {},
-"first_seen": "2026-12-07T18:21:36Z",
+"first_seen": "2026-12-15T00:23:43Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -451,19 +451,19 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:21:37Z",
+"last_seen": "2026-12-15T00:23:43Z",
 "license": "Salesforce service",
 "name": "Salesforce Agentforce",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:34:32Z",
+"checked_at": "2026-12-15T00:35:47Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:34:29Z",
+"checked_at": "2026-12-15T00:35:40Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -473,7 +473,7 @@
 "evidence_url": "https://developer.salesforce.com/docs/ai/agentforce/guide/mcp.html",
 "note": "MCP Solutions (Agentforce developer guide)",
 "probe": {
-"checked_at": "2026-12-07T18:34:34Z",
+"checked_at": "2026-12-15T00:35:50Z",
 "status": "not_found"
 },
 "source": "curated_claim",
@@ -485,7 +485,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:41:41Z",
+"checked_at": "2026-12-15T00:42:17Z",
 "cves": 3,
 "source": "nvd",
 "tier": 1
@@ -510,7 +510,7 @@
 "sources": [
 {
 "payload_hash": "fb7513f6ee04b2e0ff0cf34bb13e2b2ed834467a73df7dda0f772ac39b0c7157",
-"retrieved_at": "2026-12-07T18:21:36Z",
+"retrieved_at": "2026-12-15T00:23:43Z",
 "system": "seed_xlsx",
 "url": "https://www.salesforce.com/agentforce/"
 }
@@ -549,13 +549,13 @@
 }
 ],
 "trust": {
-"compliance": 1,
+"compliance": 5,
 "identity": 2,
 "issues": 3,
 "protocols": 3,
 "security": 1,
 "traces": 2,
-"vendor_compliance": 4
+"vendor_compliance": 1
 },
 "url": "https://www.salesforce.com/agentforce/",
 "vendor": "Salesforce"
