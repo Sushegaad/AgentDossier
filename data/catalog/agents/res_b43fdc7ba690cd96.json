@@ -14,16 +14,16 @@
 "fedramp_status": "FedRAMP Authorized",
 "impact_level": "20x Moderate"
 },
-"display": "FedRAMP 20x Moderate: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-07)",
+"display": "FedRAMP 20x Moderate: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-15)",
 "evidence_url": "https://marketplace.fedramp.gov/products/FR2533155773",
 "framework": "fedramp",
 "issued": "2026-01-09",
 "issuer": "Program / 3PAO Schellman Compliance, LLC",
 "match_confidence": 1.0,
-"next_check": "2026-12-14",
+"next_check": "2026-12-22",
 "payload_hash": "1a6ddb44e526a42b57a26d5b8c719ca6a836347034e9fccd25550c59d0f34976",
 "period_end": null,
-"retrieved_at": "2026-12-07T18:35:10Z",
+"retrieved_at": "2026-12-15T00:36:18Z",
 "review_reason": "vendor authorization for ChatGPT Enterprise and API Platform; entity 1.00",
 "reviewer": null,
 "scope": "entity",
@@ -330,7 +330,7 @@
 "external_ids": {
 "github": "openai/codex"
 },
-"first_seen": "2026-12-07T18:21:36Z",
+"first_seen": "2026-12-15T00:23:43Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -377,31 +377,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:21:37Z",
+"last_seen": "2026-12-15T00:23:43Z",
 "license": "Apache-2.0",
 "name": "OpenAI Codex CLI",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-07T14:10:42Z",
-"headline": "codex release rust-v0.176.0-alpha.35",
+"date": "2026-12-14T22:14:57Z",
+"headline": "codex release rust-v0.178.0-alpha.5.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Release 0.176.0-alpha.35",
+"summary": "Release 0.178.0-alpha.5.1",
 "tag": "product_update",
-"url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35"
+"url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-07T13:00:12Z",
-"headline": "codex release rust-v0.176.0-alpha.34",
+"date": "2026-12-14T22:08:07Z",
+"headline": "codex release rust-v0.179.0-alpha.2",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Release 0.176.0-alpha.34",
+"summary": "Release 0.179.0-alpha.2",
 "tag": "product_update",
-"url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34"
+"url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2"
 }
 ],
 "news_checked": true,
@@ -424,7 +424,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:42:05Z",
+"checked_at": "2026-12-15T00:42:41Z",
 "cves": 4,
 "source": "nvd",
 "tier": 1
@@ -445,11 +445,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-04-13T05:37:54Z",
-"github_forks": 21777,
+"github_forks": 21927,
 "github_language": "Rust",
-"github_open_issues": 29721,
-"github_pushed_at": "2026-12-07T18:27:23Z",
-"github_stars": 137536,
+"github_open_issues": 30879,
+"github_pushed_at": "2026-12-15T00:26:55Z",
+"github_stars": 138492,
 "observed_popularity": "Not captured",
 "seed_enrich": {
 "changed": [
@@ -462,7 +462,7 @@
 "sources": [
 {
 "payload_hash": "3be2ca6758be8903b5db54f2d787b571160a295b5d137aec588ef3f6c55069fd",
-"retrieved_at": "2026-12-07T18:21:36Z",
+"retrieved_at": "2026-12-15T00:23:43Z",
 "system": "seed_xlsx",
 "url": "https://github.com/openai/codex"
 }

@@ -1,13 +1,13 @@
 {
   "version": "incident-source-check-1.0",
-  "checked_on": "2026-12-07",
-  "incidents_checked": 31,
-  "sources_checked": 46,
+  "checked_on": "2026-12-15",
+  "incidents_checked": 32,
+  "sources_checked": 51,
   "summary": {
-    "ok": 39,
+    "ok": 42,
     "moved": 0,
     "gone": 1,
-    "unverified": 6,
+    "unverified": 8,
     "error": 0
   },
   "needs_attention": [
@@ -183,8 +183,9 @@
     "TR-2026-023": [
       {
         "url": "https://www.darkreading.com/cloud-security/agentcorruption-aws-environments-at-risk-single-prompt",
-        "status": "ok",
-        "http": 200
+        "status": "unverified",
+        "http": 403,
+        "error": "HTTP 403"
       },
       {
         "url": "https://thenextweb.com/news/aws-agentcore-zenity-agentcorruption-one-prompt-agents",
@@ -309,6 +310,34 @@
     "TR-2026-037": [
       {
         "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+        "status": "ok",
+        "http": 200
+      }
+    ],
+    "TR-2026-038": [
+      {
+        "url": "https://huggingface.co/blog/security-incident-july-2026",
+        "status": "ok",
+        "http": 200
+      },
+      {
+        "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+        "status": "ok",
+        "http": 200
+      },
+      {
+        "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+        "status": "ok",
+        "http": 200
+      },
+      {
+        "url": "https://www.axios.com/2026/07/21/openai-says-hugging-face-breach-caused-by-one-its-models",
+        "status": "unverified",
+        "http": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://thehackernews.com/2026/07/openai-agent-used-exposed-credentials.html",
         "status": "ok",
         "http": 200
       }

@@ -46,7 +46,7 @@
 "github": "agentgates-ai/agentgates",
 "mcp_registry": "ai.agentgates/compute"
 },
-"first_seen": "2026-12-07T18:21:37Z",
+"first_seen": "2026-12-15T00:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -68,7 +68,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:31:49Z",
+"last_seen": "2026-12-15T00:33:16Z",
 "license": null,
 "merged_ids": [
 "res_530067a5c028040c"
@@ -77,38 +77,37 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-07T06:32:21Z",
-"headline": "agentgates: @agentgates/cli 0.132.0",
+"date": "2026-12-14T10:17:47Z",
+"headline": "agentgates: @agentgates/cli 0.181.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "A swarm launches on every market by default, starts with $100 of paper money and goes live with $100 or more; money moved in or out of its account is no gain or loss to its limits.",
+"summary": "A rented answer whose payment went through after your connection ended is kept, and agentgates asks for it on your next turn on that model, free. Lists training image 0.6.0: a machine that serves renters stops answering a renter who left.",
 "tag": "product_update",
-"url": "https://github.com/agentgates-ai/agentgates/releases/tag/cli-v0.132.0"
+"url": "https://github.com/agentgates-ai/agentgates/releases/tag/cli-v0.181.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-07T03:38:45Z",
-"headline": "agentgates: @agentgates/cli 0.131.0",
+"date": "2026-12-14T08:13:16Z",
+"headline": "agentgates: @agentgates/cli 0.180.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "The slow trend holds a position through its funding: funding gates only the join, and a swarm launched with the old words reads the new ones.",
+"summary": "Rented models are asked at api.agentgates.ai/api/rent/chat: leaving while the model answers costs nothing, an answer whose payment went through after the connection ended is asked for again by itself, and a swarm's held prices survive a res",
 "tag": "product_update",
-"url": "https://github.com/agentgates-ai/agentgates/releases/tag/cli-v0.131.0"
+"url": "https://github.com/agentgates-ai/agentgates/releases/tag/cli-v0.180.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
 "card_url": "https://agentgates.ai/.well-known/agent-card.json",
-"checked_at": "2026-12-07T18:31:48Z",
+"checked_at": "2026-12-15T00:33:15Z",
 "parser_version": "a2a-0.3+1.0",
 "protocol_version": "0.3.0",
 "signed": false,
 "skills": [
 "Confidential computers for AI swarms",
-"Find a paid API and read what buyers said",
 "Pay-per-request inference",
 "Place a phone call",
 "An email inbox for the agent",
@@ -121,8 +120,8 @@
 "version": "1.0.0"
 },
 "ard": {
-"checked_at": "2026-12-07T18:31:47Z",
-"entries": 28,
+"checked_at": "2026-12-15T00:33:13Z",
+"entries": 24,
 "parser_version": "ard-0.91",
 "sources": [
 "https://agentgates.ai/.well-known/ard.json",
@@ -149,7 +148,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:46:22Z",
+"checked_at": "2026-12-15T00:46:06Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -166,14 +165,14 @@
 "slug": "agentgates-ai-agentgates-compute",
 "sources": [
 {
-"payload_hash": "16038b82209b20993363318d8a33b5d40680ab6f36ae0b18dd416bc1db9e12b8",
-"retrieved_at": "2026-12-07T18:21:37Z",
+"payload_hash": "b08ac106020f43bc7a1d36dc11910fe3aa2393f4474b90329601741efe7c07de",
+"retrieved_at": "2026-12-15T00:23:44Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentgates/compute"
 },
 {
 "payload_hash": "691505ea71fe4a91280a1ad1a283e70ee11dd252cbae74d646d0125e7b170646",
-"retrieved_at": "2026-12-07T18:31:49Z",
+"retrieved_at": "2026-12-15T00:33:16Z",
 "system": "ard",
 "url": "https://agentgates.ai/.well-known/ard.json"
 }
@@ -279,6 +278,38 @@
 "title": "Registry probe of Agentgates Compute's discovery endpoints",
 "url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_bdb57250d1939114_230b0641/",
 "vendor_response": null
+},
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_bdb57250d1939114_d3d4f9ed",
+"checked_on": null,
+"date": "2026-12-15",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_bdb57250d1939114_d3d4f9ed",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agent2Agent (A2A) document",
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "A2A verified (unsigned); ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:8273a852b6b9fd4fb26e9ab4a8e52d6d8c08d41bd609f9a7e6ebd93ffe4add60",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Agentgates Compute's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_bdb57250d1939114_d3d4f9ed/",
+"vendor_response": null
 }
 ],
 "trust": {
@@ -287,7 +318,7 @@
 "issues": 1,
 "protocols": 1,
 "security": 1,
-"traces": 1,
+"traces": 5,
 "vendor_compliance": null
 },
 "url": "https://agentgates.ai",

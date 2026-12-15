@@ -18,7 +18,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.85,
+"adoption": 23.95,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.1,
@@ -32,7 +32,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 62.2,
+"score": 62.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "TencentCloud/Octop"
 },
-"first_seen": "2026-12-07T18:22:48Z",
+"first_seen": "2026-12-15T00:24:42Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,7 +65,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:26:11Z",
+"last_seen": "2026-12-15T00:27:36Z",
 "license": "MIT",
 "merged_ids": [
 "res_71eded6ba99448b5"
@@ -74,41 +74,41 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-03T14:45:58Z",
-"headline": "Octop release v1.0.3b9",
+"date": "2026-12-11T08:53:16Z",
+"headline": "Octop release v1.0.3b12",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### 新增\n- 专家可以代表已确认的对话用户调用本机 API，写入需经过工具审批。\n- 工作区按轮保存文件快照，团队写入可以回退。\n- Token 用量四视图统计，定时任务支持脚本。\n- 连接器新增金山文档、WPS 知识库、CNB、东方财富妙想，以及浏览器与设备码授权。\n- 腾讯云 TokenHub 完整模型目录与 3D 预览；命令行可配置 CLS 追踪。\n- 用户列表在 LDAP 启用时显示目录开关；记忆管理收进个性化。\n\n### 修复\n- 回合写轨迹时仪表盘仍能打开；",
+"summary": "### 新增\n- 可插拔前端主题：管理员可在应用设置中安装、切换和删除整套前端，网页与桌面端共用当前主题，多实例之间会同步主题文件。\n- 存储后端支持兼容 E2B SDK 的自定义远程沙箱，可配置多个实例，按专家或按用户分配，并选择用完销毁或持久复用。\n- 命令行配置腾讯云 CLS 时，默认把配置写到本机，供下次启动使用。\n\n### 修复\n- 删除仍被选用的模型服务商时会列出占用位置并拒绝删除，包括专家、会话、记忆辅助模型和主动关心单独指定的模型，以及知识库的嵌入、OCR、",
 "tag": "product_update",
-"url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b9"
+"url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b12"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-27T03:09:16Z",
-"headline": "Octop release v1.0.3b8",
+"date": "2026-12-09T13:22:51Z",
+"headline": "Octop release v1.0.3b11",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### 新增\n- 新增 Slack 与双模式 WhatsApp 渠道。\n- 新增 CubeSandbox 专家沙箱，以及团队技能挂载、头像共享和工作区路径支持。\n- 新增腾讯云 CLS（AgentObs）可观测接入。\n- 新增 `octop doctor db` 与 `octop doctor db --fix`，用于诊断和修复 SQLite 数据库。\n- 新增 WebDAV、腾讯云 COS、S3 远程备份目标。\n- 新增对话只读分享、Git 面板与逐轮文件变更记录。\n-",
+"summary": "### 新增\n- 记忆页可按主题逐层展开记忆树，知识图谱可筛选实体、定位关联节点和查看构建进度。\n- 聊天输入框上方可展开任务进度，即时消息和定时任务也能查看运行轨迹。\n- 定时任务可使用知识库，任务页可按团队查看和管理任务。\n- Codex 支持通过 ChatGPT 账号登录并同步可用模型，ACP 新增内置 Antigravity Runner。\n- 命令行可配置、绑定和诊断消息渠道，Gitea 连接器可查看分支、提交记录和代码差异。\n- CubeSandbox 可按专家",
 "tag": "product_update",
-"url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b8"
+"url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b11"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:34:14Z",
+"checked_at": "2026-12-15T00:35:22Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:34:09Z",
+"checked_at": "2026-12-15T00:35:17Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-07T18:34:17Z",
+"checked_at": "2026-12-15T00:35:25Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -119,19 +119,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-07-08T12:54:20Z",
-"github_forks": 1866,
+"github_forks": 1904,
 "github_language": "Python",
-"github_open_issues": 713,
-"github_pushed_at": "2026-12-07T13:36:13Z",
-"github_stars": 13026,
-"github_topic": "ai-agent",
+"github_open_issues": 709,
+"github_pushed_at": "2026-12-14T14:42:52Z",
+"github_stars": 13553,
+"github_topic": "ai-agents",
 "homepage": "https://octop.cloud"
 },
 "slug": "tencentcloud-octop",
 "sources": [
 {
-"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
-"retrieved_at": "2026-12-07T18:26:11Z",
+"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
+"retrieved_at": "2026-12-15T00:24:42Z",
 "system": "github",
 "url": "https://github.com/TencentCloud/Octop"
 }

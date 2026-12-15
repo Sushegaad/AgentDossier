@@ -1,0 +1,159 @@
+{
+"canonical_url": "status.openbot.run",
+"category": "Open-source project",
+"classification": {
+"matched": {
+"technology": [
+"code",
+"typescript"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [],
+"deployment": "self-hosted",
+"description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"technology": {
+"components": {
+"adoption": 24.51,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 2.4,
+"governance": null,
+"health": 20.0,
+"trust": 16.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 68.8,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "openbot-hub/openbot"
+},
+"first_seen": "2026-12-15T00:24:42Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_a99059a9fd04d205",
+"identity": {
+"evidence": [
+"repository_ownership"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-15T00:24:42Z",
+"license": "Other",
+"name": "openbot",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-13T15:18:08Z",
+"headline": "OpenBot v0.89.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## What's Changed\n* Fix the Russian notification note and the Turkish and Chinese list words by @Sniezka1927 in https://github.com/nightly-labs/openbot/pull/28901\n* Send a side thread's open requests to joined clients as an event by @Sniezk",
+"tag": "product_update",
+"url": "https://github.com/openbot-hub/openbot/releases/tag/v0.89.0"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-11T00:25:26Z",
+"headline": "OpenBot v0.88.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## What's Changed\n* Add About me and rules for every agent to Server settings by @NorbertBodziony in https://github.com/nightly-labs/openbot/pull/26506\n* Keep WhatsApp agent message keys under the identifier limit by @Sniezka1927 in https:/",
+"tag": "product_update",
+"url": "https://github.com/openbot-hub/openbot/releases/tag/v0.88.0"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"checked_at": "2026-12-15T00:35:50Z",
+"parser_version": "a2a-0.3+1.0",
+"status": "not_found"
+},
+"ard": {
+"checked_at": "2026-12-15T00:35:49Z",
+"parser_version": "ard-0.91",
+"status": "not_found"
+},
+"mcp": {
+"checked_at": "2026-12-15T00:35:51Z",
+"parser_version": "mcp-2025-06-18",
+"status": "not_found"
+}
+},
+"publisher_domain": "status.openbot.run",
+"resource_type": "agent",
+"scope": "public",
+"signals": {
+"github_archived": false,
+"github_created_at": "2026-08-12T21:32:03Z",
+"github_forks": 1675,
+"github_language": "TypeScript",
+"github_open_issues": 11779,
+"github_pushed_at": "2026-12-15T00:20:08Z",
+"github_stars": 16951,
+"github_topic": "ai-agents",
+"homepage": "https://status.openbot.run/"
+},
+"slug": "openbot-hub-openbot",
+"sources": [
+{
+"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
+"retrieved_at": "2026-12-15T00:24:42Z",
+"system": "github",
+"url": "https://github.com/openbot-hub/openbot"
+}
+],
+"tags": [
+"ai-agents",
+"bun",
+"codex",
+"electron",
+"local-first",
+"macos",
+"solidjs",
+"typescript"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 1,
+"protocols": 5,
+"security": null,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://status.openbot.run/",
+"vendor": "openbot-hub"
+}

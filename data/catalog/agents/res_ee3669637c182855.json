@@ -23,7 +23,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 28.51,
+"adoption": 28.56,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -46,7 +46,7 @@
 },
 "data": {
 "components": {
-"adoption": 28.51,
+"adoption": 28.56,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -69,7 +69,7 @@
 },
 "sales": {
 "components": {
-"adoption": 28.51,
+"adoption": 28.56,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -94,7 +94,7 @@
 "external_ids": {
 "github": "hugohe3/ppt-master"
 },
-"first_seen": "2026-12-07T18:26:11Z",
+"first_seen": "2026-12-15T00:27:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -116,47 +116,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:26:11Z",
+"last_seen": "2026-12-15T00:27:36Z",
 "license": "MIT",
 "name": "ppt-master",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-07T09:01:30Z",
-"headline": "ppt-master release v6.11.0",
+"date": "2026-12-14T14:09:28Z",
+"headline": "ppt-master release v7.1.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table",
+"summary": "This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all",
 "tag": "product_update",
-"url": "https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0"
+"url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-11-30T11:56:18Z",
-"headline": "ppt-master release v6.10.1",
+"date": "2026-12-14T05:35:50Z",
+"headline": "ppt-master release v7.0.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static sk",
+"summary": "This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano",
 "tag": "product_update",
-"url": "https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1"
+"url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:33:37Z",
+"checked_at": "2026-12-15T00:34:51Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:33:36Z",
+"checked_at": "2026-12-15T00:34:50Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-07T18:33:38Z",
+"checked_at": "2026-12-15T00:34:51Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -166,7 +166,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:48:27Z",
+"checked_at": "2026-12-15T00:47:39Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -174,19 +174,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-12-10T06:54:33Z",
-"github_forks": 6441,
+"github_forks": 6549,
 "github_language": "Python",
 "github_open_issues": 2,
-"github_pushed_at": "2026-12-07T09:01:30Z",
-"github_stars": 83029,
+"github_pushed_at": "2026-12-14T14:09:27Z",
+"github_stars": 84633,
 "github_topic": "ai-agent",
 "homepage": "https://hugohe3.github.io/ppt-master-examples/"
 },
 "slug": "hugohe3-ppt-master",
 "sources": [
 {
-"payload_hash": "3f0d8404dfe74d91ca25d0984e7a47300db6e22d12ac850962e964ce29b493a0",
-"retrieved_at": "2026-12-07T18:26:11Z",
+"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
+"retrieved_at": "2026-12-15T00:27:36Z",
 "system": "github",
 "url": "https://github.com/hugohe3/ppt-master"
 }

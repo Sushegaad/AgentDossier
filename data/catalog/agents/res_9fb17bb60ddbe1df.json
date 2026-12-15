@@ -11,7 +11,34 @@
 "taxonomy_version": "sar-taxonomy-1.0"
 },
 "commercial": null,
-"compliance": [],
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-15)",
+"evidence_url": "https://rakazo.com/",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-22",
+"payload_hash": "fbba6dd4a38c143a9b3447c9e9f536f1c91e103f67cc2b1ee6121b7fb467f134",
+"period_end": null,
+"retrieved_at": "2026-12-15T00:41:41Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPA_AVAILABLE"
+}
+],
 "deployment": null,
 "description": "Ask a bot to connect an API using a key or password. It calls request_secret with a reference name and an HTTPS service origin. The protected card shows that origin before you save. Web, Electron and mobile use the same backend; the value is cleared from the input when submission starts and is omitted from messages, events and model input.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
@@ -22,7 +49,7 @@
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 4.0,
-"governance": null,
+"governance": 0.0,
 "health": null,
 "trust": 20.0
 },
@@ -37,15 +64,14 @@
 "source": "classifier",
 "unknown": [
 "adoption",
-"health",
-"governance"
+"health"
 ]
 }
 },
 "external_ids": {
 "ard": "urn:air:rakazo.com:doc:bot-secrets"
 },
-"first_seen": "2026-12-07T18:34:31Z",
+"first_seen": "2026-12-15T00:36:10Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -61,7 +87,7 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 2,
+"cves": 4,
 "incidents": 0,
 "links": [
 {
@@ -75,12 +101,24 @@
 "kind": "cve",
 "title": "CVE-2026-137453",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137453"
+},
+{
+"date": "2026-12-08",
+"kind": "cve",
+"title": "CVE-2026-146573",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146573"
+},
+{
+"date": "2026-12-09",
+"kind": "cve",
+"title": "CVE-2026-147555",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147555"
 }
 ],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:34:31Z",
+"last_seen": "2026-12-15T00:36:10Z",
 "license": null,
 "name": "Reusable credentials",
 "news": [],
@@ -110,8 +148,8 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T19:08:01Z",
-"cves": 2,
+"checked_at": "2026-12-15T01:01:47Z",
+"cves": 4,
 "source": "nvd",
 "tier": 1
 },
@@ -120,7 +158,7 @@
 "sources": [
 {
 "payload_hash": "a5a1d333116aae778fb255b068afdeba124beef9174fc152284d4ba12c835da3",
-"retrieved_at": "2026-12-07T18:34:31Z",
+"retrieved_at": "2026-12-15T00:36:10Z",
 "system": "ard",
 "url": "https://rakazo.com/.well-known/ai-catalog.json"
 }
@@ -166,8 +204,8 @@
 "issues": 3,
 "protocols": 1,
 "security": 1,
-"traces": 1,
-"vendor_compliance": null
+"traces": 5,
+"vendor_compliance": 4
 },
 "url": "https://rakazo.com/docs/bot-secrets.md",
 "vendor": "rakazo.com"

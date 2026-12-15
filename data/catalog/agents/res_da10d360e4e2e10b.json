@@ -4,6 +4,12 @@
 "category": "MCP server",
 "classification": {
 "matched": {
+"regulatory": [
+"controls"
+],
+"supply_chain": [
+"supply chain"
+],
 "technology": [
 "mcp"
 ]
@@ -13,9 +19,57 @@
 "commercial": null,
 "compliance": [],
 "deployment": null,
-"description": "Sourced map of who depends on whom in the AI economy, with the chokepoints marked.",
+"description": "Who controls AI: semiconductors, power, supply chains, users, geopolitics and alignment chokepoints.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
+"regulatory": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.6,
+"governance": null,
+"health": 20.0,
+"trust": 19.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.7,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 42.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"governance"
+]
+},
+"supply_chain": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.6,
+"governance": null,
+"health": 20.0,
+"trust": 19.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.75,
+"governance_credited": {},
+"profile": "operations",
+"rank": null,
+"score": 45.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"governance"
+]
+},
 "technology": {
 "components": {
 "adoption": null,
@@ -44,7 +98,7 @@
 "external_ids": {
 "mcp_registry": "ai.ailattice/ailattice"
 },
-"first_seen": "2026-12-07T18:21:38Z",
+"first_seen": "2026-12-15T00:23:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -66,19 +120,19 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-07T18:21:38Z",
+"last_seen": "2026-12-15T00:23:44Z",
 "license": null,
-"name": "AI Lattice",
+"name": "AI Lattice: AI Power & Supply Chain Map",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-07T18:32:04Z",
+"checked_at": "2026-12-15T00:33:29Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-07T18:32:04Z",
+"checked_at": "2026-12-15T00:33:28Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -92,7 +146,7 @@
 ],
 "server_name": "ai.ailattice/ailattice",
 "status": "claimed",
-"version": "0.6.0",
+"version": "0.10.0",
 "via": "mcp_registry"
 }
 },
@@ -101,25 +155,25 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-07T18:47:00Z",
+"checked_at": "2026-12-15T00:46:43Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "mcp_packages": 0,
-"mcp_registry_published_at": "2026-11-27T03:10:11.811198Z",
+"mcp_registry_published_at": "2026-12-14T18:23:24.267933Z",
 "mcp_registry_status": "active",
-"mcp_registry_updated_at": "2026-11-27T03:10:11.811198Z",
+"mcp_registry_updated_at": "2026-12-14T18:23:24.267933Z",
 "mcp_transports": [
 "streamable-http"
 ]
 },
-"slug": "ailattice-ai-ai-lattice",
+"slug": "ailattice-ai-ai-lattice-ai-power-supply-chain-map",
 "sources": [
 {
-"payload_hash": "7e59447cfef8663eb58076d3115dc7f6b178b39c10892909136f45071ec0e9ee",
-"retrieved_at": "2026-12-07T18:21:38Z",
+"payload_hash": "f41546d13d807b5fd5eda6f3d3efd5becff1e8c9f19c1e16e0b3abfb83b97302",
+"retrieved_at": "2026-12-15T00:23:44Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ailattice/ailattice"
 }

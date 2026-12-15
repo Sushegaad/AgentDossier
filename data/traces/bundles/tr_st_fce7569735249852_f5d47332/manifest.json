@@ -1,0 +1,25 @@
+{
+ "agent": "res_fce7569735249852",
+ "date": "2026-12-15",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_fce7569735249852_f5d47332",
+ "kind": "self_test",
+ "name": "web-ui",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-12-15T00:33:58Z",
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://browser-use.com/.well-known/ai-catalog.json"
+   ],
+   "status": "verified"
+  },
+  "mcp": {
+   "card_url": "https://browser-use.com/.well-known/mcp.json",
+   "checked_at": "2026-12-15T00:34:00Z",
+   "parser_version": "mcp-2025-06-18",
+   "status": "invalid"
+  }
+ },
+ "slug": "browser-use-web-ui"
+}
