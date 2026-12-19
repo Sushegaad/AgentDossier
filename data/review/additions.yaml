@@ -1,0 +1,20 @@
+# Community resource submission per CONTRIBUTING.md
+additions:
+  - name: Health Vietnam Medical MCP Server & Multilingual Clinical Tools
+    vendor: Health Vietnam
+    resource_type: mcp_server
+    domain: healthcare
+    url: https://healthvietnam.com
+    repository_url: https://github.com/healthvietnam/healthvietnam.com
+    mcp_endpoint: https://healthvietnam.com/mcp
+    mcp_server_card: https://healthvietnam.com/.well-known/mcp.json
+    a2a_agent_card: https://healthvietnam.com/.well-known/agent.json
+    ard_entry: https://healthvietnam.com/.well-known/ard.json
+    openapi_spec: https://healthvietnam.com/openapi.json
+    auth: none
+    license: CC-BY-4.0
+    notes: >
+      Zero-auth Streamable HTTP MCP server exposing 12 read-only tools (evidence-based
+      medical guide search, knowledge graph, WHO/Asia-Pacific clinical calculators, and
+      healthcare directory/jobs), alongside 5 CC BY 4.0 SKILL.md workflows and an 8-language
+      live / 15-language consumer health directory.
