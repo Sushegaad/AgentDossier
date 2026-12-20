@@ -131,7 +131,7 @@ jobs:
           ' CHANGELOG.md > notes.md
           [ -s notes.md ] || echo "Release ${GITHUB_REF_NAME}" > notes.md
           echo "Image: ${IMAGE}@${{ needs.image.outputs.digest }} (cosign-signed; verify with \`cosign verify --certificate-identity-regexp github.com/${{ github.repository }} --certificate-oidc-issuer https://token.actions.githubusercontent.com ${IMAGE}@${{ needs.image.outputs.digest }}\`)" >> notes.md
-      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60  # v3.0.5
+      - uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5  # v3.0.6
         with:
           body_path: notes.md
           files: |
