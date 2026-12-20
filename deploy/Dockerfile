@@ -8,7 +8,7 @@
 # Base images track the versions CI tests (python matrix and node-version in .github/workflows/ci.yml;
 # scripts/check_docs_drift.py enforces it). Dependabot bumps digests only — see .github/dependabot.yml.
 # --- stage 1: the web UI, built for the root path -----------------------------------
-FROM node:22-alpine@sha256:2dcba0c1231f6aeb65339ab6c76a46f4c1e5f697de5a48243abdcbf50edbc498 AS web
+FROM node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 AS web
 WORKDIR /src/web
 COPY web/package.json web/package-lock.json ./
 RUN npm ci --no-audit --no-fund
