@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 27.43,
+"adoption": 28.02,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -32,7 +32,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 72.4,
+"score": 73.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "ccch1mneyyy/dsh-Go"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,31 +65,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "AGPL-3.0",
 "name": "dsh-Go",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-13T19:56:03Z",
-"headline": "dsh-Go: DSH Go 1.9.2",
+"date": "2026-12-21T07:36:22Z",
+"headline": "dsh-Go: DSH Run 2.2.0-run.2（预览更新 + 桌面端构建 / Preview + Desktop Builds）",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone:",
+"summary": "### 中文\n\n基于最新 `main`（`9e3c1e2ef`）构建的 **`DSH Run 2.2.0-run.2`** 预览版（内嵌最新 `dsh-go-bridge`、`agent-host` 与 `dsh-media` 运行时），在 `2.2.0` 基础上新增与修复以下内容：\n\n- **伙伴小屋升级为蜂巢 Super Agent 总控台 & UI 精修**：伙伴小屋现可直接作为蜂巢总控台调度协作，重构工具与蜂巢界面，新增伙伴小屋思考过程与工具过程默认隐藏开关，并精修无",
 "tag": "product_update",
-"url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.2"
+"url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.2.0-run.2"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T18:15:33Z",
-"headline": "dsh-Go: DSH Run 1.9.1-run.1（同步 1.9.1 正式基线 / Synced with 1.9.1 Stable）",
+"date": "2026-12-20T14:26:58Z",
+"headline": "dsh-Go: DSH Run 2.2.0-run.1（同步 2.2.0 正式基线 / Synced with 2.2.0 Stable）",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "同步 **DSH Go `1.9.1`** 正式基线（`74436c785` · `DSH 0.3.0-rc.1` · Node `24.22.3` · 含 `#3641` / `#3630` / `#3632` / `#3628` / `#3633` 全部更新）：\n\n- **原生自定义 MCP 服务器与 7 大官方连接器**：支持在插件 → 连接器与 MCP 中添加/编辑/开关/删除自定义 MCP 服务器及从 Codex / Claude Code 一键导入，原生支持飞书、",
+"summary": "### 中文\n\n同步 **`DSH Go 2.2.0`** 正式基线（内嵌最新 `dsh-go-bridge` 运行时、跨网蜂巢与 NA v1.5 插件升级），完整包含以下更新：\n\n- **跨网自建中继与 P2P、内置 DSH Remote 接入及桌面端 SSH 蜂巢**：新增免登录端到端加密盲中继与 WebRTC P2P 自动升级；桌面 `agent-host` 原生内置 DSH Remote（免装 DSH），手机端按公钥自动合并局域网/中继/Remote 多线路并支持多主",
 "tag": "product_update",
-"url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.9.1-run.1"
+"url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.2.0-run.1"
 }
 ],
 "news_checked": true,
@@ -113,19 +113,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-10-25T08:09:52Z",
-"github_forks": 2200,
+"github_forks": 2591,
 "github_language": "Dart",
-"github_open_issues": 1587,
-"github_pushed_at": "2026-12-14T23:51:28Z",
-"github_stars": 54139,
+"github_open_issues": 1917,
+"github_pushed_at": "2026-12-21T07:36:21Z",
+"github_stars": 68357,
 "github_topic": "ai-agent",
 "homepage": null
 },
 "slug": "ccch1mneyyy-dsh-go",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/ccch1mneyyy/dsh-Go"
 }

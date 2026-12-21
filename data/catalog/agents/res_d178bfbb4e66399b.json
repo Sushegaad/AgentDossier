@@ -4,8 +4,6 @@
 "classification": {
 "matched": {
 "technology": [
-"api",
-"developer",
 "llm"
 ]
 },
@@ -14,26 +12,26 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+"description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "technology": {
 "components": {
-"adoption": 28.94,
+"adoption": 28.99,
 "docs": 7.0,
-"domain_fit": 71.3,
+"domain_fit": 34.0,
 "ecosystem": 3.0,
 "governance": null,
 "health": 20.0,
 "trust": 16.0
 },
 "components_version": "components-from-signals-1.0",
-"confidence": 0.713,
+"confidence": 0.34,
 "evidence_coverage": 1.0,
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.4,
+"score": 71.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -44,7 +42,7 @@
 "external_ids": {
 "github": "Ebony-Vinyl/dsh-our-free-model"
 },
-"first_seen": "2026-12-15T00:24:38Z",
+"first_seen": "2026-12-21T14:09:20Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -66,31 +64,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "Other",
 "name": "dsh-our-free-model",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-13T01:54:00Z",
-"headline": "dsh-our-free-model release v3.1.0",
+"date": "2026-12-21T06:51:40Z",
+"headline": "dsh-our-free-model release v3.2.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# v3.1.0\n\n本版新增本地模型工作台、模型市场、图像/视频/语音工作流、智能体与消息连接、任务队列与基准测试，以及多项能力页面；同时完成 DeepSeek Harness 0.3 适配与安全加固。\n\n## 本地模型与推理\n\n- 本地模型库支持 GGUF 导入，展示量化、分片、权重许可与硬件适配信息。\n- 接入 llama.cpp、Ollama、LM Studio，支持加载、卸载、切换、流式对话与视觉输入。\n- 按内存与显存计算运行预算、上下文和卸载策略。\n- 本地推理基",
+"summary": "# OFM v3.2.1\n\n这是一个紧急修复版，解决 3.1.5 和 3.2.0 启用插件后 DSH 宿主进程卡死的问题。\n\n- 修复宿主进程卡死：本机没有可用的原生模型账号时，插件会反复响应自己发出的模型目录更新通知，占满宿主的事件循环，导致 DSH 的插件页、插件市场、模型列表和其他插件全部无响应。现在插件能识别自己的通知，目录没有变化时不再重复广播。\n- 模型目录刷新时，没有变化的模型选择列表不再重复通知宿主。\n- 本地渠道登录状态读取失败时，改为提示稍后重试，不再一直",
 "tag": "product_update",
-"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.1.0"
+"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-11T13:25:45Z",
-"headline": "dsh-our-free-model: 3.0.5 macOS (arm64) — 非官方社区构建 / unofficial community build",
+"date": "2026-12-21T05:29:53Z",
+"headline": "dsh-our-free-model release v3.2.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## 非官方社区构建 / Unofficial community build\n\n这不是仓库作者发布的官方安装包。作者自 2.4.0 起将桌面安装包限制为 Windows-only，Mac 用户停留在 2.3.0。本 dmg 由本仓库的 GitHub Actions 从公开源码构建，可审计、可复现。\n\nThis is NOT an official release by the repository author. The author restricted desktop",
+"summary": "# OFM v3.2.0\n\n这一版新增了任务选模指南、Local Studio 和工作流工作室，并集中修复了更新、Windows 权限和多个渠道的稳定性问题。\n\n**新功能**\n\n- 任务选模指南：按任务类型和模型事实筛选合适的模型；模型目录支持按服务商搜索和单独测试。\n- Local Studio：接入本地运行时和独立 Studio 入口，启动改为异步，不再卡住主界面。\n- 工作流工作室：统一编排入口，可实时查看智能体调用图谱。\n- 独立端完善 Token Saver、用量",
 "tag": "product_update",
-"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.5-macos-unofficial"
+"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.0"
 }
 ],
 "news_checked": true,
@@ -113,7 +111,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:47:36Z",
+"checked_at": "2026-12-21T14:34:17Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -121,34 +119,44 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-09-24T16:17:19Z",
-"github_forks": 2843,
+"github_forks": 2929,
 "github_language": "JavaScript",
-"github_open_issues": 141,
-"github_pushed_at": "2026-12-14T02:54:10Z",
-"github_stars": 98325,
+"github_open_issues": 88,
+"github_pushed_at": "2026-12-21T08:15:13Z",
+"github_stars": 100505,
 "github_topic": "ai-agents",
 "homepage": null
 },
 "slug": "ebony-vinyl-dsh-our-free-model",
 "sources": [
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
 }
 ],
 "tags": [
 "ai-agents",
+"ai-gateway",
 "deepseek",
 "deepseek-harness",
-"developer-tools",
+"desktop-app",
 "dsh",
 "dsh-plugin",
-"free-model",
+"extension-marketplace",
 "llm",
+"llm-gateway",
+"local-ai",
+"local-studio",
+"macos",
 "model-provider",
-"openai-compatible"
+"model-router",
+"openai-compatible",
+"self-hosted",
+"self-update",
+"trae",
+"windows-desktop"
 ],
 "tenant": null,
 "traces": [],

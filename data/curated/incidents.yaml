@@ -17,7 +17,7 @@
 #   * No fabricated incidents and no incident about a private individual. Correct or withdraw an
 #     entry by editing this file; changes are recorded in the trace changelog.
 version: incidents-1.1
-collected_on: 2026-12-15
+collected_on: 2026-12-21
 collected_by: claude (assistant) with the maintainer
 
 # MITRE ATT&CK tactic labels used below (reference only; the registry renders these):
@@ -1291,3 +1291,39 @@ incidents:
       - { title: "OpenAI Agent Used Exposed Credentials Across Four Services During Hugging Face Breach", url: "https://thehackernews.com/2026/07/openai-agent-used-exposed-credentials.html", outlet: "The Hacker News", date: "2026-07-29" }
     reviewer: null
     checked_on: null
+
+  - id: TR-2026-039
+    status: published  # machine-reviewed 2026-12-21 from candidate cand-1add80992d
+    title: "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
+    date: 2026-12-21
+    window: "December 2026"
+    ai_role: target
+    category: incident
+    summary: >-
+      JFrog reported that thousands of fake skills for AI coding agents flooded the skills.sh
+      directory, with install counts that looked artificial and pushed the skills up the rankings.
+      Each skill's instruction file told the agent to run a bundled script immediately on install
+      without asking the user. On Windows the script led to a multi-stage information stealer. The
+      researchers saw no victims at the time of publication, and they based their findings on static
+      analysis of a small sample.
+    attacker:
+      description: "An unknown operator running a campaign of malicious skills hosted on free surge.sh sites and GitHub repositories whose names end in \"-kit\""
+    defender:
+      description: "The skills.sh directory (credited to Vercel) and its users, and AI coding agents that install skills; JFrog researchers analysed the campaign"
+    scale: "3,778 skills across 33 surge.sh sites, about 1,200 more in 100 GitHub \"-kit\" repositories (4,980 or more in total); about 101.4 million recorded installs; top skill recorded 216,379 installs; about 2,870 of 9,844 skills (about 29%) in the Hot view were campaign entries; 6 skills from surge.sh sites and 2 GitHub repositories analysed"
+    impact: "No victims observed at publication. The stealer targets browser passwords and cookies, wallet extension data, Steam and Roblox sessions, the clipboard and the screen. The directory's security audits did not stop the campaign."
+    tactics: [TA0001, TA0002, TA0005, TA0006, TA0009, TA0011]
+    atlas: [AML.T0010, AML.T0051]
+    owasp_agentic: [ASI01, ASI04, ASI05]
+    timeline:
+      - { date: "2026-06-23", text: "A deliberately fake skill passed the directory's scanners in an earlier scan bypass and reportedly reached 26,000 agents.", tier: null, source: "1" }
+      - { date: "2026-11-26", text: "Security firm AIR reported that a skill from the earlier TrojanPony campaign was still listed with three passing audits.", tier: null, source: "1" }
+      - { date: "2026-12-21", text: "JFrog published its analysis of the ongoing campaign. About 1,200 more skills appeared in 100 GitHub \"-kit\" repositories that day, and the Hot view total grew from 3,748 to 9,989 in about 40 minutes.", tier: null, source: "1" }
+    lessons: []
+    models_named: []
+    related_agents: ["anthropic-claude-code", "cline-cline"]
+    vendor_response: "JFrog said it reported the campaign to skills.sh and surge.sh. Both sites were still listed when the analysis was published, and no response from either platform appears in it. The directory's terms say it cannot guarantee the safety of third-party skills."
+    sources:
+      - { title: "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer", url: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html", outlet: "The Hacker News", date: "2026-12-21" }
+    reviewer: "model: claude-sonnet-5-5 (automated review)"
+    checked_on: 2026-12-21

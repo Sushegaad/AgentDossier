@@ -26,7 +26,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.74,
+"adoption": 26.77,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -49,7 +49,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.74,
+"adoption": 26.77,
 "docs": 7.0,
 "domain_fit": 94.5,
 "ecosystem": 6.6,
@@ -74,7 +74,7 @@
 "external_ids": {
 "github": "can1357/oh-my-pi"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -96,31 +96,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "MIT",
 "name": "oh-my-pi",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T07:13:31Z",
-"headline": "oh-my-pi release v19.6.1",
+"date": "2026-12-20T03:48:12Z",
+"headline": "oh-my-pi release v19.8.6",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## @oh-my-pi/pi-agent-core\n\n### Fixed\n\n- Fixed append-only context syncing so requests no longer reuse stale conversation content and tool definitions are resent when their `deferLoading` or `native` settings change ([#22811](https://github",
+"summary": "## @oh-my-pi/pi-agent-core\n\n### Added\n\n- `AgentTelemetryConfig.userId` and `AgentTelemetryConfig.sessionId` stamp every span with the semconv `user.id` and `session.id`; `session.id` defaults to the conversation, so a host can keep subagent",
 "tag": "product_update",
-"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.1"
+"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.6"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T02:12:50Z",
-"headline": "oh-my-pi release v19.6.0",
+"date": "2026-12-19T07:21:12Z",
+"headline": "oh-my-pi release v19.8.4",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## @oh-my-pi/pi-agent-core\n\n### Added\n\n- `ThinkingLevel.Persistent` selects long-running reasoning on models that offer it.\n\n### Fixed\n\n- Shake no longer rewrites tool-call arguments with placeholders or compacted excerpts, which models cop",
+"summary": "## @oh-my-pi/pi-coding-agent\n\n### Changed\n\n- Pastes over the new `paste.autoFileThreshold` setting (2000 lines by default; 0 disables) now save straight to a `local://` file instead of opening the large-paste menu.\n\n### Fixed\n\n- `edit` no l",
 "tag": "product_update",
-"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.0"
+"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.4"
 },
 {
 "cluster_size": 1,
@@ -139,12 +139,12 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:20Z",
+"checked_at": "2026-12-21T14:21:27Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:19Z",
+"checked_at": "2026-12-21T14:21:26Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -152,7 +152,7 @@
 "evidence_url": "https://omp.sh",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:35:21Z",
+"checked_at": "2026-12-21T14:21:28Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -164,7 +164,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:48:07Z",
+"checked_at": "2026-12-21T14:35:07Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -172,19 +172,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-12-31T14:01:28Z",
-"github_forks": 4882,
+"github_forks": 4980,
 "github_language": "TypeScript",
-"github_open_issues": 1531,
-"github_pushed_at": "2026-12-15T00:22:54Z",
-"github_stars": 41151,
+"github_open_issues": 2158,
+"github_pushed_at": "2026-12-21T13:37:28Z",
+"github_stars": 41646,
 "github_topic": "ai-agent",
 "homepage": "https://omp.sh"
 },
 "slug": "can1357-oh-my-pi",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/can1357/oh-my-pi"
 }

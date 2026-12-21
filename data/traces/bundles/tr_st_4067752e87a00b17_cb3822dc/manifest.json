@@ -1,0 +1,23 @@
+{
+ "agent": "res_4067752e87a00b17",
+ "date": "2026-12-21",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_4067752e87a00b17_cb3822dc",
+ "kind": "self_test",
+ "name": "Talk to Vibe",
+ "protocols": {
+  "ard": {
+   "checked_at": "2026-12-21T14:22:11Z",
+   "errors": [
+    "entries[0]: missing required term 'displayName'",
+    "entries[1]: missing required term 'displayName'"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://vibe.aero/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "vibe-aero-talk-to-vibe"
+}

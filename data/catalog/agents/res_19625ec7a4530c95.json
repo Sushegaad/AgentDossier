@@ -4,9 +4,6 @@
 "category": "MCP server",
 "classification": {
 "matched": {
-"cybersecurity": [
-"detection"
-],
 "technology": [
 "mcp"
 ]
@@ -16,33 +13,9 @@
 "commercial": null,
 "compliance": [],
 "deployment": null,
-"description": "Rewrite academic text and DOCX/HWPX files in your own writing style; AI detection before → after.",
+"description": "Rewrite academic text and DOCX/HWPX files in your own writing style, learned by Style Training.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
-"cybersecurity": {
-"components": {
-"adoption": null,
-"docs": 7.0,
-"domain_fit": 34.0,
-"ecosystem": 4.6,
-"governance": null,
-"health": 20.0,
-"trust": 19.0
-},
-"components_version": "components-from-signals-1.0",
-"confidence": 0.34,
-"evidence_coverage": 0.7,
-"governance_credited": {},
-"profile": "security",
-"rank": null,
-"score": 45.7,
-"score_version": "sar-score-2.0",
-"source": "classifier",
-"unknown": [
-"adoption",
-"governance"
-]
-},
 "technology": {
 "components": {
 "adoption": null,
@@ -71,7 +44,7 @@
 "external_ids": {
 "mcp_registry": "ai.academichumanizer/academic-humanizer"
 },
-"first_seen": "2026-12-15T00:23:44Z",
+"first_seen": "2026-12-21T14:08:23Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,19 +66,19 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:23:44Z",
+"last_seen": "2026-12-21T14:08:23Z",
 "license": null,
 "name": "Academic Humanizer",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:33:00Z",
+"checked_at": "2026-12-21T14:19:01Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:32:58Z",
+"checked_at": "2026-12-21T14:18:59Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -119,7 +92,7 @@
 ],
 "server_name": "ai.academichumanizer/academic-humanizer",
 "status": "claimed",
-"version": "1.5.0",
+"version": "1.6.0",
 "via": "mcp_registry"
 }
 },
@@ -128,16 +101,16 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:45:30Z",
+"checked_at": "2026-12-21T14:31:19Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "mcp_packages": 0,
-"mcp_registry_published_at": "2026-12-09T01:40:31.190363Z",
+"mcp_registry_published_at": "2026-12-15T17:02:14.257538Z",
 "mcp_registry_status": "active",
-"mcp_registry_updated_at": "2026-12-09T01:40:31.190363Z",
+"mcp_registry_updated_at": "2026-12-15T17:02:14.257538Z",
 "mcp_transports": [
 "streamable-http"
 ]
@@ -145,8 +118,8 @@
 "slug": "academichumanizer-ai-academic-humanizer",
 "sources": [
 {
-"payload_hash": "b849ea863248ab6b072af1bcead0eea020cb60a2a3d3a56375f4bd5298c34664",
-"retrieved_at": "2026-12-15T00:23:44Z",
+"payload_hash": "7de348fcb62b8bce561222c38f5a618d60259a3dfafad20b18dee60198c67c51",
+"retrieved_at": "2026-12-21T14:08:23Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.academichumanizer/academic-humanizer"
 }

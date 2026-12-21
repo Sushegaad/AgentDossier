@@ -8,6 +8,8 @@
 ],
 "technology": [
 "code",
+"docker",
+"git",
 "github",
 "kubernetes",
 "mcp"
@@ -18,12 +20,12 @@
 "commercial": false,
 "compliance": [],
 "deployment": "self-hosted",
-"description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
+"description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
 "data": {
 "components": {
-"adoption": 23.49,
+"adoption": 23.5,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -46,21 +48,21 @@
 },
 "technology": {
 "components": {
-"adoption": 23.49,
+"adoption": 23.5,
 "docs": 7.0,
-"domain_fit": 81.0,
+"domain_fit": 91.7,
 "ecosystem": 6.6,
 "governance": null,
 "health": 20.0,
 "trust": 17.0
 },
 "components_version": "components-from-signals-1.0",
-"confidence": 0.81,
+"confidence": 0.917,
 "evidence_coverage": 1.0,
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.3,
+"score": 76.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -71,7 +73,7 @@
 "external_ids": {
 "github": "Agents365-ai/drawio-skill"
 },
-"first_seen": "2026-12-15T00:29:57Z",
+"first_seen": "2026-12-21T14:15:28Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,10 +95,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:29:57Z",
+"last_seen": "2026-12-21T14:15:28Z",
 "license": "MIT",
 "name": "drawio-skill",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-18T14:35:32Z",
+"headline": "drawio-skill release v3.5.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "### Security\n\n- **timelapse: links in an untrusted history are no longer extracted** (#175):\n  `timelapse.py` unpacked each commit's `git archive` tar unfiltered, so on\n  Python before 3.14 a committed symlink pointing outside the temporar",
+"tag": "product_update",
+"url": "https://github.com/Agents365-ai/drawio-skill/releases/tag/v3.5.1"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-22T01:44:57Z",
@@ -107,28 +120,17 @@
 "summary": "## Fixed\n\n- **SQL ER importer: quoted column names with spaces.** `sqlerd.py` read the first word of a column line as the name, so `\"Order Id\"`, `` `Unit Price` ``, and `[Product Id]` came out split (`order: Id\"`), the PK marker was lost an",
 "tag": "product_update",
 "url": "https://github.com/Agents365-ai/drawio-skill/releases/tag/v3.5.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-06T03:55:46Z",
-"headline": "drawio-skill release v3.4.4",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## Fixed\n\n- **Native Windows: the draw.io CLI is found again.** The Windows installer names the executable `draw.io.exe` (with the dot), while the scripts used the bare name `drawio`. `drawio2pptx.py`, `drawiohtml.py`, `svgflow.py`, and `ti",
-"tag": "product_update",
-"url": "https://github.com/Agents365-ai/drawio-skill/releases/tag/v3.4.4"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:33:19Z",
+"checked_at": "2026-12-21T14:19:23Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:33:18Z",
+"checked_at": "2026-12-21T14:19:22Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -136,7 +138,7 @@
 "evidence_url": "https://agents365-ai.github.io/drawio-skill/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:33:20Z",
+"checked_at": "2026-12-21T14:19:24Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -148,7 +150,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:49:47Z",
+"checked_at": "2026-12-21T14:37:11Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -156,19 +158,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-03T16:54:59Z",
-"github_forks": 775,
+"github_forks": 780,
 "github_language": "Python",
-"github_open_issues": 1,
-"github_pushed_at": "2026-12-13T00:43:12Z",
-"github_stars": 11283,
+"github_open_issues": 2,
+"github_pushed_at": "2026-12-18T14:35:29Z",
+"github_stars": 11357,
 "github_topic": "mcp-server",
 "homepage": "https://agents365-ai.github.io/drawio-skill/"
 },
 "slug": "agents365-ai-drawio-skill",
 "sources": [
 {
-"payload_hash": "d8cec8372ab8862dfcd130d2472411fa75bab52d70979ffbb7e1e2741bced24f",
-"retrieved_at": "2026-12-15T00:29:57Z",
+"payload_hash": "5374539b65a2a9e895be7608cc95885e35fe47ad6acc3840e2f12acd9a170f63",
+"retrieved_at": "2026-12-21T14:15:28Z",
 "system": "github",
 "url": "https://github.com/Agents365-ai/drawio-skill"
 }
@@ -180,9 +182,9 @@
 "asyncapi",
 "bpmn",
 "c4-model",
-"claude-code",
 "diagram",
 "diagrams-as-code",
+"docker-compose",
 "drawio",
 "flowchart",
 "github-actions",

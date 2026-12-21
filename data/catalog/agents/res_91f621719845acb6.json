@@ -1,0 +1,203 @@
+{
+"canonical_url": "evermind.ai/everos",
+"category": "Open-source project",
+"classification": {
+"matched": {
+"data": [
+"rag"
+],
+"technology": [
+"code",
+"llm",
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [],
+"deployment": "self-hosted",
+"description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"data": {
+"components": {
+"adoption": 24.05,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 71.2,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"technology": {
+"components": {
+"adoption": 24.05,
+"docs": 7.0,
+"domain_fit": 71.3,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.713,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 77.3,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "EverMind-AI/EverOS"
+},
+"first_seen": "2026-12-21T14:09:25Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_91f621719845acb6",
+"identity": {
+"evidence": [
+"vendor_domain_product_page"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-21T14:09:25Z",
+"license": "Apache-2.0",
+"name": "EverOS",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-18T08:12:02Z",
+"headline": "EverOS: Documentation Media Assets (v1)",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "Compressed WebP documentation media assets linked from README.md and README.zh-CN.md (keeps binary media out of Git history per scripts/check_repo_assets.py).",
+"tag": "product_update",
+"url": "https://github.com/EverMind-AI/EverOS/releases/tag/docs-media-v1"
+},
+{
+"cluster_size": 1,
+"date": "2026-11-25T12:43:25Z",
+"headline": "EverOS 1.8.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "EverOS 1.8.0 closes the API to other sites' browser pages and makes searching\na large store cheap. Every route now refuses a request that carries another\nsite's `Origin` or arrives under a public domain name, and `file://` content\nitems are",
+"tag": "product_update",
+"url": "https://github.com/EverMind-AI/EverOS/releases/tag/v1.8.0"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"checked_at": "2026-12-21T14:20:40Z",
+"parser_version": "a2a-0.3+1.0",
+"status": "not_found"
+},
+"ard": {
+"checked_at": "2026-12-21T14:20:39Z",
+"parser_version": "ard-0.91",
+"status": "not_found"
+},
+"mcp": {
+"evidence_url": "https://evermind.ai/everos",
+"note": "named in the resource's own tags",
+"probe": {
+"checked_at": "2026-12-21T14:20:40Z",
+"status": "not_found"
+},
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "evermind.ai",
+"resource_type": "skill",
+"scope": "public",
+"signals": {
+"github_archived": false,
+"github_created_at": "2025-10-28T15:09:32Z",
+"github_forks": 1006,
+"github_language": "Python",
+"github_open_issues": 101,
+"github_pushed_at": "2026-12-21T13:19:55Z",
+"github_stars": 14125,
+"github_topic": "ai-agents",
+"homepage": "https://evermind.ai/everos"
+},
+"slug": "evermind-ai-everos",
+"sources": [
+{
+"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
+"retrieved_at": "2026-12-21T14:09:25Z",
+"system": "github",
+"url": "https://github.com/EverMind-AI/EverOS"
+}
+],
+"tags": [
+"agent-memory",
+"agentic-ai",
+"ai-agents",
+"claude-code",
+"codex",
+"context-engineering",
+"cursor",
+"deepseek-harness",
+"dsh",
+"dsh-plugin",
+"llm",
+"local-first",
+"long-term-memory",
+"markdown",
+"mcp",
+"memory",
+"memory-management",
+"openclaw",
+"rag",
+"skills"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 3,
+"security": null,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://evermind.ai/everos",
+"vendor": "EverMind-AI"
+}

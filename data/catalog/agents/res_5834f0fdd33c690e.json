@@ -24,7 +24,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 25.51,
+"adoption": 25.52,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -47,7 +47,7 @@
 },
 "data": {
 "components": {
-"adoption": 25.51,
+"adoption": 25.52,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -70,7 +70,7 @@
 },
 "technology": {
 "components": {
-"adoption": 25.51,
+"adoption": 25.52,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -95,7 +95,7 @@
 "external_ids": {
 "github": "lexmount/moli"
 },
-"first_seen": "2026-12-15T00:24:38Z",
+"first_seen": "2026-12-21T14:09:25Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -117,47 +117,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:25Z",
 "license": "Apache-2.0",
 "name": "moli",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-07T18:33:50Z",
-"headline": "Moli v1.1.31",
+"date": "2026-12-21T06:01:38Z",
+"headline": "Moli v1.1.33",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\r\n\r\n### Native SVG Layout & Geometry\r\n\r\n* Use native SVG layout for inline SVG and images #4361\r\n* Resolve inline SVG hits through their layout box #4552\r\n* fix(svg): preserve iframe layout reads during text measurement #45",
+"summary": "## What's Changed\r\n\r\n### Moli Headless, Android & iOS\r\n\r\n* feat(headless): expose cancellable JavaScript rendering through a versioned C ABI #4937\r\n* feat(android): build Moli Headless shared libraries for arm64-v8a and x86_64 #4943\r\n* feat",
 "tag": "product_update",
-"url": "https://github.com/lexmount/moli/releases/tag/v1.1.31"
+"url": "https://github.com/lexmount/moli/releases/tag/v1.1.33"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-03T19:03:35Z",
-"headline": "Moli v1.1.30",
+"date": "2026-12-15T08:21:45Z",
+"headline": "Moli v1.1.32",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\r\n\r\n### Realtime Layout & PDF\r\n\r\n* perf(layout): retain shared numeric styles on repaint #4176\r\n* perf(layout): limit reflow to independent positioned subtrees #4208\r\n* perf(layout): reduce relayout work during Molio scroll",
+"summary": "## What's Changed\r\n\r\n### Molio Desktop & DevTools\r\n\r\n* feat(molio): inspect live tabs with Chromium DevTools and remote CDP #4885\r\n* feat(molio): run bundled DevTools on a dockable Moli surface #4892\r\n* feat(cdp): inspect elements and expos",
 "tag": "product_update",
-"url": "https://github.com/lexmount/moli/releases/tag/v1.1.30"
+"url": "https://github.com/lexmount/moli/releases/tag/v1.1.32"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:03Z",
+"checked_at": "2026-12-21T14:20:08Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:33:59Z",
+"checked_at": "2026-12-21T14:20:04Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:05Z",
+"checked_at": "2026-12-21T14:20:10Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -168,19 +168,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-08-10T13:20:30Z",
-"github_forks": 741,
+"github_forks": 751,
 "github_language": "Rust",
-"github_open_issues": 1160,
-"github_pushed_at": "2026-12-15T00:00:57Z",
-"github_stars": 25181,
+"github_open_issues": 1346,
+"github_pushed_at": "2026-12-21T14:05:17Z",
+"github_stars": 25334,
 "github_topic": "ai-agents",
 "homepage": "https://browser.lexmount.com"
 },
 "slug": "lexmount-moli",
 "sources": [
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
+"retrieved_at": "2026-12-21T14:09:25Z",
 "system": "github",
 "url": "https://github.com/lexmount/moli"
 }

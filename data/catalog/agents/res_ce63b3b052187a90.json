@@ -38,7 +38,7 @@
 "external_ids": {
 "github": "agno-agi/agno"
 },
-"first_seen": "2026-12-15T00:23:43Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -60,13 +60,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "MPL-2.0",
 "merged_ids": [
 "res_55baacd5bb4179bd"
 ],
 "name": "Agno",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-18T22:00:41Z",
+"headline": "agno release v3.3.5",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "# Changelog\r\n\r\n## New Features:\r\n- **Decision Models**: A new model type that answers typed questions with probabilities instead of generating text. Ask yes/no (`Noul` / `Predicate`), `Choice` and `Score` questions with `decide()` / `adecid",
+"tag": "product_update",
+"url": "https://github.com/agno-agi/agno/releases/tag/v3.3.5"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-14T15:40:41Z",
@@ -77,33 +88,22 @@
 "summary": "# Changelog\r\n\r\n## New Features:\r\n- **Company Findings**: Routines and agents can report discoveries on a Goal with `report_finding` and the `report-finding` skill, then list and acknowledge them with `list_goal_findings`, `acknowledge_goal_",
 "tag": "product_update",
 "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.4"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-11T14:56:50Z",
-"headline": "agno release v3.3.3",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## Changelog\r\n\r\n### New Features\r\n\r\n- **Human-in-the-loop MCP elicitation:** `MCPTools(pause_on_elicitation=True)` pauses an Agent run when an MCP server requests input. The requested fields appear as standard user-input requirements, and `",
-"tag": "product_update",
-"url": "https://github.com/agno-agi/agno/releases/tag/v3.3.3"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:24Z",
+"checked_at": "2026-12-21T14:20:31Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:23Z",
+"checked_at": "2026-12-21T14:20:30Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:25Z",
+"checked_at": "2026-12-21T14:20:32Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -127,11 +127,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2022-05-04T15:23:02Z",
-"github_forks": 6452,
+"github_forks": 6484,
 "github_language": "Python",
-"github_open_issues": 2098,
-"github_pushed_at": "2026-12-14T15:42:40Z",
-"github_stars": 43501,
+"github_open_issues": 2171,
+"github_pushed_at": "2026-12-21T14:01:54Z",
+"github_stars": 43573,
 "github_topic": "ai-agents",
 "homepage": "https://docs.agno.com",
 "observed_popularity": "~40k",
@@ -147,13 +147,13 @@
 "sources": [
 {
 "payload_hash": "f534faf6baf0dc11fae764e01c1782b1b0f5037827eee3a99dd3b47b11dc8bc9",
-"retrieved_at": "2026-12-15T00:23:43Z",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "seed_xlsx",
 "url": "https://github.com/agno-agi/agno"
 },
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/agno-agi/agno"
 }

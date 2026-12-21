@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "atuinsh/atuin"
 },
-"first_seen": "2026-12-15T00:24:38Z",
+"first_seen": "2026-12-21T14:09:20Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,10 +65,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "MIT",
 "name": "atuin",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-18T04:05:18Z",
+"headline": "atuin release v18.29.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## Release Notes\n\n### Bug Fixes\n\n- *(common)* Retry opening database when locked by another connection ([#5006](https://github.com/atuinsh/atuin/issues/5006))\n- *(daemon)* Keep history available while the threads database migrates ([#5014](",
+"tag": "product_update",
+"url": "https://github.com/atuinsh/atuin/releases/tag/v18.29.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-12T01:30:03Z",
@@ -79,28 +90,17 @@
 "summary": "## Release Notes\n\n### Bug Fixes\n\n- *(bash)* Silence stty error when stdin isn't a terminal ([#4950](https://github.com/atuinsh/atuin/issues/4950))\n- *(hermes)* Emit usage rows for cache_write and reasoning tokens ([#4929](https://github.com",
 "tag": "product_update",
 "url": "https://github.com/atuinsh/atuin/releases/tag/v18.28.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-09T01:07:52Z",
-"headline": "atuin release v18.27.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## Release Notes\n\n### Bug Fixes\n\n- *(amp)* Map summary and redacted thinking blocks in push plugin ([#4919](https://github.com/atuinsh/atuin/issues/4919))\n- *(common)* Split FTS5 match terms at NUL bytes ([#4871](https://github.com/atuinsh/",
-"tag": "product_update",
-"url": "https://github.com/atuinsh/atuin/releases/tag/v18.27.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:33:52Z",
+"checked_at": "2026-12-21T14:19:55Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:33:51Z",
+"checked_at": "2026-12-21T14:19:54Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -108,7 +108,7 @@
 "evidence_url": "https://atuin.sh",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:33:53Z",
+"checked_at": "2026-12-21T14:19:56Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -121,19 +121,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2020-10-04T23:01:58Z",
-"github_forks": 1099,
+"github_forks": 1104,
 "github_language": "Rust",
-"github_open_issues": 409,
-"github_pushed_at": "2026-12-15T00:00:14Z",
-"github_stars": 32962,
+"github_open_issues": 411,
+"github_pushed_at": "2026-12-21T14:04:03Z",
+"github_stars": 33066,
 "github_topic": "ai-agents",
 "homepage": "https://atuin.sh"
 },
 "slug": "atuinsh-atuin",
 "sources": [
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/atuinsh/atuin"
 }

@@ -1,0 +1,22 @@
+{
+ "agent": "res_747315bc27f8800b",
+ "date": "2026-12-21",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_747315bc27f8800b_09413ba5",
+ "kind": "self_test",
+ "name": "4ai MCP server",
+ "protocols": {
+  "ard": {
+   "identifier": "urn:air:4ai.ai:domains:mcp",
+   "manifest_url": "https://4ai.ai/.well-known/ai-catalog.json",
+   "media_type": "application/mcp-server-card+json",
+   "parser_version": "ard-0.91",
+   "status": "verified",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "4ai-ai-4ai-mcp-server"
+}

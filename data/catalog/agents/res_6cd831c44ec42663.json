@@ -4,9 +4,6 @@
 "category": "MCP server",
 "classification": {
 "matched": {
-"data": [
-"search"
-],
 "technology": [
 "mcp"
 ]
@@ -16,33 +13,9 @@
 "commercial": null,
 "compliance": [],
 "deployment": null,
-"description": "Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.",
+"description": "Dubai real estate by Ovation Properties: off-plan projects, prices, launches and guides.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
-"data": {
-"components": {
-"adoption": null,
-"docs": 7.0,
-"domain_fit": 34.0,
-"ecosystem": 4.6,
-"governance": null,
-"health": 20.0,
-"trust": 19.0
-},
-"components_version": "components-from-signals-1.0",
-"confidence": 0.34,
-"evidence_coverage": 0.75,
-"governance_credited": {},
-"profile": "data",
-"rank": null,
-"score": 48.4,
-"score_version": "sar-score-2.0",
-"source": "classifier",
-"unknown": [
-"adoption",
-"governance"
-]
-},
 "technology": {
 "components": {
 "adoption": null,
@@ -71,7 +44,7 @@
 "external_ids": {
 "mcp_registry": "ae.ovation/properties"
 },
-"first_seen": "2026-12-15T00:23:44Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,31 +66,19 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:23:44Z",
+"last_seen": "2026-12-21T14:08:22Z",
 "license": null,
 "name": "Ovation Properties",
-"news": [
-{
-"cluster_size": 1,
-"date": "2026-11-30T19:24:13+00:00",
-"headline": "Ovation Properties app is now on the App Store",
-"kind": "vendor",
-"link_confidence": 0.95,
-"outlet": "ovation.ae (vendor)",
-"summary": "The free Ovation Properties app is now on the App Store. Explore Dubai off-plan projects on an interactive map, see prices and payment plans, and message the Ovation team when you are ready to talk. \n The post  Ovation Properties app is no",
-"tag": "pricing",
-"url": "https://ovation.ae/ovation-properties-app-launch/?utm_source=rss&utm_medium=rss&utm_campaign=ovation-properties-app-launch"
-}
-],
+"news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:28Z",
+"checked_at": "2026-12-21T14:21:36Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:26Z",
+"checked_at": "2026-12-21T14:21:33Z",
 "entries": 1,
 "errors": [
 "entries[0]: missing required term 'identifier'",
@@ -139,7 +100,7 @@
 ],
 "server_name": "ae.ovation/properties",
 "status": "claimed",
-"version": "0.1.1",
+"version": "0.2.0",
 "via": "mcp_registry"
 }
 },
@@ -148,16 +109,16 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:44:57Z",
+"checked_at": "2026-12-21T14:30:39Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "mcp_packages": 0,
-"mcp_registry_published_at": "2026-12-09T07:37:55.341641Z",
+"mcp_registry_published_at": "2026-12-18T05:51:54.232905Z",
 "mcp_registry_status": "active",
-"mcp_registry_updated_at": "2026-12-09T07:37:55.341641Z",
+"mcp_registry_updated_at": "2026-12-18T05:51:54.232905Z",
 "mcp_transports": [
 "streamable-http"
 ]
@@ -165,8 +126,8 @@
 "slug": "ovation-ae-ovation-properties",
 "sources": [
 {
-"payload_hash": "b849ea863248ab6b072af1bcead0eea020cb60a2a3d3a56375f4bd5298c34664",
-"retrieved_at": "2026-12-15T00:23:44Z",
+"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.ovation/properties"
 }

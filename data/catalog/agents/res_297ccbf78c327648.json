@@ -44,7 +44,7 @@
 "external_ids": {
 "mcp_registry": "ae.mrk/dubai-property"
 },
-"first_seen": "2026-12-15T00:23:44Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -66,25 +66,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:23:44Z",
+"last_seen": "2026-12-21T14:08:22Z",
 "license": null,
 "name": "MRK Real Estate Brokers",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:11Z",
+"checked_at": "2026-12-21T14:21:19Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:10Z",
-"entries": 8,
+"checked_at": "2026-12-21T14:21:18Z",
+"entries": 4,
 "errors": [
-"entries[0]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:server:dubai-property",
-"entries[1]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:api:public",
-"entries[2]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:knowledge:llms",
-"entries[3]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:data:feeds",
 "entries[0]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:server:dubai-property",
 "entries[1]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:api:public",
 "entries[2]: identifier is not a urn:air:<publisher>:<namespace>:<name> URN: urn:ai:mrk.ae:knowledge:llms",
@@ -92,8 +88,7 @@
 ],
 "parser_version": "ard-0.91",
 "sources": [
-"https://mrk.ae/.well-known/ard.json",
-"https://mrk.ae/.well-known/ai-catalog.json"
+"https://mrk.ae/.well-known/ard.json"
 ],
 "status": "invalid"
 },
@@ -116,7 +111,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:44:56Z",
+"checked_at": "2026-12-21T14:30:37Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -133,8 +128,8 @@
 "slug": "mrk-ae-mrk-real-estate-brokers",
 "sources": [
 {
-"payload_hash": "b849ea863248ab6b072af1bcead0eea020cb60a2a3d3a56375f4bd5298c34664",
-"retrieved_at": "2026-12-15T00:23:44Z",
+"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.mrk/dubai-property"
 }
@@ -171,6 +166,37 @@
 "tier": 1,
 "title": "Registry probe of MRK Dubai Property's discovery endpoints",
 "url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_297ccbf78c327648_9cd6df96/",
+"vendor_response": null
+},
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_297ccbf78c327648_5d27c46c",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_297ccbf78c327648_5d27c46c",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD invalid (4 validation errors)",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:221675a89189c0822b4f1326049568f7da7ed7413c1a791f50504628b6765a58",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of MRK Real Estate Brokers's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_297ccbf78c327648_5d27c46c/",
 "vendor_response": null
 }
 ],

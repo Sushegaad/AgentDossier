@@ -22,6 +22,45 @@
    "version": "1.0.0"
   },
   {
+   "identifier": "urn:air:40rty.ai:server:agentiq",
+   "displayName": "AgentIQ MCP server",
+   "description": "Audit, plan, review and verify agentic-commerce work on a Shopify catalog that has AgentIQ installed. OAuth 2.1; the store owner authorizes.",
+   "type": "application/mcp-server-card+json",
+   "url": "https://40rty.ai/.well-known/mcp/server-card.json",
+   "representativeQueries": [
+    "what is my store's Autopilot status",
+    "run a read-only catalog audit on my Shopify store",
+    "which products need work first and why",
+    "plan a run on my Snow Pants collection, category fields only",
+    "undo the last Autopilot run"
+   ]
+  },
+  {
+   "identifier": "urn:air:4ai.ai:domains:mcp",
+   "displayName": "4ai MCP server",
+   "type": "application/mcp-server-card+json",
+   "url": "https://4ai.ai/.well-known/mcp/server-card.json",
+   "description": "MCP server (streamable HTTP, read-only, no key): search .ai domains for sale, suggest names for a project, estimate values, list reported sales.",
+   "tags": [
+    "domains",
+    "domain names",
+    "naming",
+    "valuation"
+   ]
+  },
+  {
+   "identifier": "urn:air:4ai.ai:domains:api",
+   "displayName": "4ai API",
+   "type": "application/vnd.oai.openapi+json",
+   "url": "https://4ai.ai/openapi.json",
+   "description": "Free JSON API without a key: domain value estimates, .ai domain suggestions and the list of domains for sale.",
+   "tags": [
+    "domains",
+    "valuation",
+    "api"
+   ]
+  },
+  {
    "identifier": "urn:air:a1lane.ai:mcp:a1lane",
    "type": "application/mcp-server-card+json",
    "url": "https://a1lane.ai/mcp/v1/server-card"
@@ -830,12 +869,6 @@
    ]
   },
   {
-   "displayName": "AgentsIndex research data",
-   "identifier": "urn:air:agentsindex.ai:mcp:research",
-   "type": "application/mcp-server-card+json",
-   "url": "https://agentsindex.ai/.well-known/mcp/server-card.json"
-  },
-  {
    "identifier": "urn:air:aibotoffice.ai:mcp:bot-office",
    "type": "application/mcp-server-card+json",
    "url": "https://aibotoffice.ai/mcp/server-card"
@@ -992,69 +1025,22 @@
    }
   },
   {
-   "identifier": "urn:air:alphabazaar.ai:mcp:arena",
+   "identifier": "urn:air:audit.40rty.ai:agentiq-audit:mcp",
+   "displayName": "AgentIQ Audit MCP server",
+   "description": "Remote MCP server (Streamable HTTP, no auth) at https://audit.40rty.ai/mcp. Tools: audit_store, get_report, preview_listing.",
    "type": "application/mcp-server-card+json",
-   "url": "https://api.alphabazaar.ai/mcp/server-card"
-  },
-  {
-   "identifier": "urn:air:alpic.ai:mcp:platform",
-   "type": "application/mcp-server-card+json",
-   "description": "Manage Alpic projects, inspect deployments, retrieve logs, and review MCP analytics.",
-   "version": "1.0.0",
-   "url": "https://alpic.ai/.well-known/mcp-server-card.json",
-   "publisher": {
-    "identifier": "did:web:alpic.ai",
-    "displayName": "Alpic",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:alpic.ai:skill:build-mcp-apps",
-   "displayName": "Build MCP Apps with Skybridge",
-   "type": "application/agent-skills+md",
-   "description": "Build and update MCP servers, MCP Apps, and ChatGPT Apps with Skybridge.",
-   "url": "https://raw.githubusercontent.com/alpic-ai/alpic-plugin/main/plugins/alpic/skills/build-mcp-apps/SKILL.md",
-   "publisher": {
-    "identifier": "did:web:alpic.ai",
-    "displayName": "Alpic",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:alpic.ai:skill:use-alpic",
-   "displayName": "Use Alpic Cloud",
-   "type": "application/agent-skills+md",
-   "description": "Deploy, manage, debug, secure, analyze, distribute, and publish MCP applications on Alpic.",
-   "url": "https://raw.githubusercontent.com/alpic-ai/alpic-plugin/main/plugins/alpic/skills/use-alpic/SKILL.md",
-   "publisher": {
-    "identifier": "did:web:alpic.ai",
-    "displayName": "Alpic",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:alpic.ai:api:platform",
-   "displayName": "Alpic Platform API",
-   "type": "application/vnd.oai.openapi+json",
-   "description": "Programmatic access to Alpic projects, deployments, analytics, and distribution.",
-   "url": "https://api.alpic.ai/openapi.json",
-   "publisher": {
-    "identifier": "did:web:alpic.ai",
-    "displayName": "Alpic",
-    "identityType": "did"
-   }
-  },
-  {
-   "identifier": "urn:air:alpic.ai:a2a:agentic-readiness-scanner",
-   "type": "application/a2a-agent-card+json",
-   "description": "Assess a public website's agentic readiness through the scanner's A2A agent.",
-   "version": "1.0.0",
-   "url": "https://scan.alpic.ai/.well-known/agent-card.json",
-   "publisher": {
-    "identifier": "did:web:alpic.ai",
-    "displayName": "Alpic",
-    "identityType": "did"
-   }
+   "url": "https://audit.40rty.ai/.well-known/mcp/server-card.json",
+   "capabilities": [
+    "audit_store",
+    "get_report",
+    "preview_listing"
+   ],
+   "representativeQueries": [
+    "is this Shopify store ready for AI shopping agents",
+    "why doesn't ChatGPT recommend my store",
+    "audit example.com for agentic commerce readiness",
+    "what should this store fix first to rank in Shopify Catalog"
+   ]
   },
   {
    "identifier": "urn:air:browser-use.com:api:openapi",
@@ -1463,7 +1449,7 @@
    "url": "https://lobehub.com/.well-known/agent-skills/lobehub-blog/SKILL.md"
   },
   {
-   "description": "Navigate and retrieve LobeHub official documentation. Covers three sections — Usage Guideline (getting started, agents, UI, providers, subscription), Self Hosting (Vercel/Docker/Zeabur deployment, auth, environment variables, migration), and Development (architecture, plugins, i18n, state management). Use when answering questions about LobeHub features, self-deployment, or contributing to the project.",
+   "description": "Navigate and retrieve LobeHub official documentation. Covers three sections — Usage Guideline (getting started, agents, UI, providers, subscription), Self Hosting (Docker/Docker Compose/Zeabur deployment, auth, environment variables, migration), and Development (architecture, plugins, i18n, state management). Use when answering questions about LobeHub features, self-deployment, or contributing to the project.",
    "displayName": "lobehub-docs",
    "identifier": "urn:air:lobehub.com:skill:lobehub-docs",
    "representativeQueries": [
@@ -1856,34 +1842,6 @@
    }
   },
   {
-   "identifier": "urn:air:alphaquantlabs.ai:propertycheck:agent-card",
-   "displayName": "AQL PropertyCheck - check one exact address (Gold Coast & Brisbane)",
-   "type": "application/a2a-agent-card+json",
-   "url": "https://agents.alphaquantlabs.ai/.well-known/agent-card.json",
-   "description": "Check one Gold Coast or Brisbane City address for free, then request paid Agent JSON with conditional whole-building, neighbouring-site, street and journey data. Brisbane may include timetabled routed journeys; Gold Coast may include Council carriageway and building-outline measurements. Items show verification status and sources/dates where supplied. Without an x402 wallet or API key, the unpaid answer names the website report a person can buy for that exact address. Coverage is checked before payment; unsupported addresses are refused, and unknown is not safe.",
-   "capabilities": [
-    "check_address",
-    "get_full_report"
-   ],
-   "tags": [
-    "property",
-    "real-estate",
-    "due-diligence",
-    "property-check",
-    "building-context",
-    "street-access",
-    "gold-coast",
-    "brisbane"
-   ],
-   "representativeQueries": [
-    "check 9 Hamilton Avenue, Surfers Paradise QLD 4217 before renting",
-    "check 26 Lomandra Place, Chapel Hill QLD 4069 before buying",
-    "what buildings and roads are next to this Gold Coast apartment",
-    "how long is the bus, train or ferry trip from this Brisbane address to the CBD or a university"
-   ],
-   "version": "1.15.3"
-  },
-  {
    "@context": "https://agenticresourcediscovery.org/context/v1",
    "identifier": "urn:air:pydantic.dev:server:logfire-mcp",
    "displayName": "Pydantic Logfire MCP Server",
@@ -1997,6 +1955,27 @@
    "identifier": "urn:air:transfersco.africa:mcp:fares",
    "type": "application/mcp-server-card+json",
    "url": "https://www.transfersco.africa/v1/mcp/public/server-card"
+  },
+  {
+   "identifier": "urn:air:vibe.aero:mcp:vibe-talk",
+   "type": "application/mcp-server-card+json",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "aero.vibe/vibe-talk",
+    "title": "Talk to Vibe",
+    "version": "1.0.0",
+    "description": "Track flights and analyze airport delays, weather, EDCTs, fleets and reroutes. Vibe OAuth sign-in.",
+    "websiteUrl": "https://vibe.aero/ai",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://vibe.aero/mcp",
+      "supportedProtocolVersions": [
+       "2025-03-26"
+      ]
+     }
+    ]
+   }
   },
   {
    "identifier": "urn:air:worldmonitor.app:mcp:worldmonitor",

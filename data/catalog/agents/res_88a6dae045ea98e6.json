@@ -27,7 +27,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 25.31,
+"adoption": 25.35,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -50,7 +50,7 @@
 },
 "data": {
 "components": {
-"adoption": 25.31,
+"adoption": 25.35,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -73,7 +73,7 @@
 },
 "sales": {
 "components": {
-"adoption": 25.31,
+"adoption": 25.35,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -96,7 +96,7 @@
 },
 "technology": {
 "components": {
-"adoption": 25.31,
+"adoption": 25.35,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -121,7 +121,7 @@
 "external_ids": {
 "github": "1Panel-dev/MaxKB"
 },
-"first_seen": "2026-12-15T00:29:57Z",
+"first_seen": "2026-12-21T14:15:28Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -143,10 +143,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:29:57Z",
+"last_seen": "2026-12-21T14:15:28Z",
 "license": "GPL-3.0",
 "name": "MaxKB",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-17T07:44:53Z",
+"headline": "MaxKB release v2.10.11-lts",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## 功能优化\r\n\r\n- 登录认证（X-Pack）：优化系统用户管理中第三方用户不支持账号登录，且登录后不提供「修改密码」功能。\r\n\r\n## 问题修复\r\n\r\n- 登录认证（X-Pack）：修复 LDAP 对接中敏感信息未加密传输的问题；\r\n- 工具：修复导入从企业版导出的含共享工具的工作流时，导致知识库或工具创建失败的问题。\r\n\r\n## 安全漏洞修复\r\n\r\n- 安全漏洞：修复语音合成 Markdown 处理存在正则拒绝服务（ReDoS）风险的安全漏洞（GHSA-6p35-9r",
+"tag": "product_update",
+"url": "https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.11-lts"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-11T02:31:51Z",
@@ -157,28 +168,17 @@
 "summary": "2026年12月11日，MaxKB开源企业级智能体平台发布MaxKB v3.0版本，正式开启第三代际产品序列。\r\n\r\n相比V2版本，MaxKB V3版本对知识库、工作流、智能体门户、权限管理、交互体验五大方面进行了能力升级。在MaxKB V3版本中，知识库走向多模态并对外开放检索服务；工作流支持AI按照用户意图自动生成，新增LLM节点为用户进行复杂任务处理，指定回复节点能够按需输出多种格式；智能体门户为用户带来统一的智能体门户和MCP集成能力，其内含的权限与用量管理功能补齐了",
 "tag": "product_update",
 "url": "https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-23T02:17:37Z",
-"headline": "MaxKB release v2.10.10-lts",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "Bug Fixes\r\n \r\n- Knowledge Base: Fixed errors when creating workflow knowledge bases and saving workflows\r\n- Tools: Fixed errors when creating workflow tools and saving workflows",
-"tag": "product_update",
-"url": "https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.10-lts"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:11Z",
+"checked_at": "2026-12-21T14:21:19Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:04Z",
+"checked_at": "2026-12-21T14:21:12Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -186,7 +186,7 @@
 "evidence_url": "https://maxkb.cn",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:35:14Z",
+"checked_at": "2026-12-21T14:21:21Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -199,19 +199,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2023-09-14T02:05:12Z",
-"github_forks": 3255,
+"github_forks": 3305,
 "github_language": "Python",
 "github_open_issues": 20,
-"github_pushed_at": "2026-12-14T11:05:29Z",
-"github_stars": 23308,
+"github_pushed_at": "2026-12-21T11:23:30Z",
+"github_stars": 23691,
 "github_topic": "mcp-server",
 "homepage": "https://maxkb.cn"
 },
 "slug": "1panel-dev-maxkb",
 "sources": [
 {
-"payload_hash": "d8cec8372ab8862dfcd130d2472411fa75bab52d70979ffbb7e1e2741bced24f",
-"retrieved_at": "2026-12-15T00:29:57Z",
+"payload_hash": "5374539b65a2a9e895be7608cc95885e35fe47ad6acc3840e2f12acd9a170f63",
+"retrieved_at": "2026-12-21T14:15:28Z",
 "system": "github",
 "url": "https://github.com/1Panel-dev/MaxKB"
 }

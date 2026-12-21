@@ -27,10 +27,10 @@
 "adoption": null,
 "docs": 7.0,
 "domain_fit": 34.0,
-"ecosystem": 4.6,
+"ecosystem": 15.0,
 "governance": null,
 "health": 20.0,
-"trust": 11.0
+"trust": 23.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.34,
@@ -38,7 +38,7 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 42.0,
+"score": 62.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -51,10 +51,10 @@
 "adoption": null,
 "docs": 7.0,
 "domain_fit": 34.0,
-"ecosystem": 4.6,
+"ecosystem": 15.0,
 "governance": null,
 "health": 20.0,
-"trust": 11.0
+"trust": 23.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.34,
@@ -62,7 +62,7 @@
 "governance_credited": {},
 "profile": "commercial",
 "rank": null,
-"score": 37.0,
+"score": 57.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -75,10 +75,10 @@
 "adoption": null,
 "docs": 7.0,
 "domain_fit": 56.4,
-"ecosystem": 4.6,
+"ecosystem": 15.0,
 "governance": null,
 "health": 20.0,
-"trust": 11.0
+"trust": 23.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.564,
@@ -86,7 +86,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 42.5,
+"score": 62.5,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -96,9 +96,10 @@
 }
 },
 "external_ids": {
+"ard": "urn:air:4ai.ai:domains:agent",
 "mcp_registry": "ai.4ai/domains"
 },
-"first_seen": "2026-12-15T00:23:44Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -107,10 +108,10 @@
 "id": "res_5eb14e7bafc382f6",
 "identity": {
 "evidence": [
-"vendor_name_only"
+"standards_metadata_at_publisher_domain"
 ],
 "rules_version": "identity-1.1",
-"tier": 4
+"tier": 2
 },
 "issues": {
 "advisories": 0,
@@ -120,21 +121,42 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:23:44Z",
+"last_seen": "2026-12-21T14:19:04Z",
 "license": null,
+"merged_ids": [
+"res_80d8e6f9af94276c"
+],
 "name": "4ai – premium .ai domains for sale",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:32:52Z",
+"card_url": "https://4ai.ai/.well-known/agent-card.json",
+"checked_at": "2026-12-21T14:18:55Z",
 "parser_version": "a2a-0.3+1.0",
-"status": "not_found"
+"protocol_version": "0.3.0",
+"signed": false,
+"skills": [
+"Suggest .ai domains for a project",
+"Estimate the value of a domain",
+"Compare domain names",
+"Alternatives to a .ai name",
+"Look up a .ai domain",
+"Reported .ai domain sales",
+"Prepare an offer link",
+"How buying works"
+],
+"status": "verified",
+"version": "1.1.0"
 },
 "ard": {
-"checked_at": "2026-12-15T00:32:51Z",
+"checked_at": "2026-12-21T14:18:54Z",
+"entries": 4,
 "parser_version": "ard-0.91",
-"status": "not_found"
+"sources": [
+"https://4ai.ai/.well-known/ai-catalog.json"
+],
+"status": "verified"
 },
 "mcp": {
 "parser_version": "mcp-2025-06-18",
@@ -155,7 +177,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:45:25Z",
+"checked_at": "2026-12-21T14:31:13Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -172,20 +194,65 @@
 "slug": "4ai-ai-4ai-premium-ai-domains-for-sale",
 "sources": [
 {
-"payload_hash": "b849ea863248ab6b072af1bcead0eea020cb60a2a3d3a56375f4bd5298c34664",
-"retrieved_at": "2026-12-15T00:23:44Z",
+"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.4ai/domains"
+},
+{
+"payload_hash": "4fa02c94d6682a71aa9c7ffed85c62af96cb5649e9229877991dbc94e6b5ac93",
+"retrieved_at": "2026-12-21T14:19:04Z",
+"system": "ard",
+"url": "https://4ai.ai/.well-known/ai-catalog.json"
 }
 ],
-"tags": [],
+"tags": [
+"branding",
+"domain names",
+"domains",
+"naming",
+"valuation"
+],
 "tenant": null,
-"traces": [],
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_5eb14e7bafc382f6_4bd8b1b7",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_5eb14e7bafc382f6_4bd8b1b7",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agent2Agent (A2A) document",
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "A2A verified (unsigned); ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:c6000b8e65c1537c09fdc888c1513e0a89324f8e8e9b0ef59203cbcb613a57c8",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of 4ai – premium .ai domains for sale's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_5eb14e7bafc382f6_4bd8b1b7/",
+"vendor_response": null
+}
+],
 "trust": {
 "compliance": 5,
-"identity": 4,
+"identity": 2,
 "issues": 1,
-"protocols": 3,
+"protocols": 1,
 "security": 1,
 "traces": 5,
 "vendor_compliance": null

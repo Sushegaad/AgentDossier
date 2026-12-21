@@ -20,7 +20,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.51,
+"adoption": 23.62,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.4,
@@ -34,7 +34,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 62.1,
+"score": 62.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.51,
+"adoption": 23.62,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.4,
@@ -57,7 +57,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 65.6,
+"score": 65.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -68,7 +68,7 @@
 "external_ids": {
 "github": "wangzan101/Mika"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -90,47 +90,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "Apache-2.0",
 "name": "Mika",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T19:44:04Z",
-"headline": "Mika v0.1.61",
+"date": "2026-12-20T18:27:36Z",
+"headline": "Mika v0.1.69",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## 0.1.61\n\n这一版主要是把模型、语音、手机操作这几处最常用的设置理顺：同一家服务商只填一次 Key，第一次打开 App 门槛更低，手机操作基本只要你打开无障碍。\n\n### 新功能\n\n- **服务商目录**：所有「添加服务商」都打开同一个目录，能按名字搜、按能力（聊天、看图、出图、视频、听、说、搜索）筛，每家写明能做什么、哪几样要另开账号。同一家一把 Key，聊天、语音、出图、视频、搜索都能用，不用在五个地方各填一遍。\n- **更多出图、视频服务**：出图内置百炼通义",
+"summary": "## 0.1.69\n\n### 新功能\n\n- **自主模式回来了，默认打开**：设置 › 手机操作 的「做事时」里重新有「自主模式」开关。开着时付款前的确认、打电话、卸载或清空 App 都不先问，直接做完；定时任务、聊天渠道交来的任务要打电话也不用再等你回「1」。想让这几样先问你，关掉它就行。付款密码、登录、验证码仍然由你亲手处理；电脑交来的任务、对话里带着通知内容的任务照样先问。\n- **引用并批注**：选中消息里的一段文字就能引用，还能给每段写上批注；可以攒好几段一起发，发",
 "tag": "product_update",
-"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.61"
+"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.69"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T21:18:18Z",
-"headline": "Mika v0.1.60",
+"date": "2026-12-17T18:02:10Z",
+"headline": "Mika v0.1.68",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## 0.1.60\n\n这一版主要是把设置和侧栏各页重新理了一遍：每页只留需要你拿主意的，Mika 能自己定的不再摆出来问你。\n\n### 新功能\n\n- **图片和视频生成**：可以单独添加图片服务、视频服务，填地址、Key、选接口就行，中转站和只做生图 / 视频的服务也能接，不用再借对话服务商。页面只留服务、模型和测试，选了服务、填了模型就算打开。\n- **常用任务**：每次要变的地方可以做成「每次要填的空」，编辑框和列表里只显示空的名字（比如「城市」），用这条任务时先问你填什",
+"summary": "## 0.1.68\n\n### 界面\n\n- **液态玻璃统一**：侧栏、设置、新对话、「更新」按钮这些玻璃控件原来三套样式各管各的，现在统一成一套「液态玻璃」——白罩层 + 背景模糊 + 细描边 + 顶部辉光，深浅色观感一致。\n- **电脑连接通知精简**：电脑连上时的常驻通知只留一句「Mika 正在运行」，不再堆端口、远程访问说明和「关闭」按钮。\n\n### 修复\n\n**通话与语音**\n\n- **说话语言跟随系统**：外呼说明来意时直接跟系统语言走，界面没译文的语言（比如希伯来",
 "tag": "product_update",
-"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.60"
+"url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.68"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:09Z",
+"checked_at": "2026-12-21T14:21:17Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:08Z",
+"checked_at": "2026-12-21T14:21:16Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:35:10Z",
+"checked_at": "2026-12-21T14:21:18Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -141,19 +141,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-10-29T14:34:07Z",
-"github_forks": 2564,
+"github_forks": 2654,
 "github_language": "Kotlin",
-"github_open_issues": 42,
-"github_pushed_at": "2026-12-14T19:40:57Z",
-"github_stars": 11395,
+"github_open_issues": 49,
+"github_pushed_at": "2026-12-20T18:25:16Z",
+"github_stars": 11910,
 "github_topic": "ai-agent",
 "homepage": "https://mikaphone.com"
 },
 "slug": "wangzan101-mika",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/wangzan101/Mika"
 }

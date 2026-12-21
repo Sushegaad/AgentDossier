@@ -21,7 +21,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 25.44,
+"adoption": 25.49,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -44,7 +44,7 @@
 },
 "technology": {
 "components": {
-"adoption": 25.44,
+"adoption": 25.49,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -58,7 +58,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 72.5,
+"score": 72.6,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -69,7 +69,7 @@
 "external_ids": {
 "github": "HBAI-Ltd/Toonflow-app"
 },
-"first_seen": "2026-12-15T00:24:42Z",
+"first_seen": "2026-12-21T14:09:25Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -122,10 +122,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:42Z",
+"last_seen": "2026-12-21T14:09:25Z",
 "license": "MIT",
 "name": "Toonflow-app",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-18T19:03:03Z",
+"headline": "Toonflow-app: Toonflow 2.1.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## 📦 下载指南\n\n选择你的设备对应的安装包，点击即可下载：\n\n| 你的设备 | 下载 |\n| --- | --- |\n| 💻 Windows（Intel / AMD，x64） | [⬇️ 下载 Windows x64 安装包](https://github.com/HBAI-Ltd/Toonflow-app/releases/download/v2.1.0/toonflow-2.1.0-Setup.exe) |\n| 💻 Windows（ARM64） | [⬇️ 下载 Wi",
+"tag": "product_update",
+"url": "https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-27T15:49:05Z",
@@ -133,31 +144,20 @@
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## 📦 下载指南\n\n选择你的设备对应的安装包，点击即可下载：\n\n| 你的设备 | 下载 |\n| --- | --- |\n| 💻 Windows（Intel / AMD，x64） | [⬇️ 下载 Windows x64 安装包](https://github.com/HBAI-Ltd/Toonflow-app/releases/download/v2.0.12/toonflow-2.0.12-Setup.exe) |\n| 💻 Windows（ARM64） | [⬇️ 下载",
+"summary": "## 📦 下载指南\r\n\r\n选择你的设备对应的安装包，点击即可下载：\r\n\r\n| 你的设备 | 下载 |\r\n| --- | --- |\r\n| 💻 Windows（Intel / AMD，x64） | [⬇️ 下载 Windows x64 安装包](https://github.com/HBAI-Ltd/Toonflow-app/releases/download/v2.0.12/toonflow-2.0.12-Setup.exe) |\r\n| 💻 Windows（ARM64） |",
 "tag": "product_update",
 "url": "https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.0.12"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-18T14:52:20Z",
-"headline": "Toonflow-app: Toonflow 2.0.11",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## 📦 下载指南\n\n选择你的设备对应的安装包，点击即可下载：\n\n| 你的设备 | 下载 |\n| --- | --- |\n| 💻 Windows（Intel / AMD，x64） | [⬇️ 下载 Windows x64 安装包](https://github.com/HBAI-Ltd/Toonflow-app/releases/download/v2.0.11/toonflow-2.0.11-Setup.exe) |\n| 💻 Windows（ARM64） | [⬇️ 下载",
-"tag": "product_update",
-"url": "https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.0.11"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:36:04Z",
+"checked_at": "2026-12-21T14:22:25Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:55Z",
+"checked_at": "2026-12-21T14:22:05Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -165,7 +165,7 @@
 "evidence_url": "https://toonflow.net",
 "note": "named in the resource's own description",
 "probe": {
-"checked_at": "2026-12-15T00:36:08Z",
+"checked_at": "2026-12-21T14:22:31Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -177,7 +177,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:48:45Z",
+"checked_at": "2026-12-21T14:36:08Z",
 "cves": 5,
 "source": "nvd",
 "tier": 1
@@ -185,19 +185,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-01-29T10:25:45Z",
-"github_forks": 4487,
+"github_forks": 4573,
 "github_language": "TypeScript",
-"github_open_issues": 1,
-"github_pushed_at": "2026-12-12T08:26:37Z",
-"github_stars": 24483,
+"github_open_issues": 4,
+"github_pushed_at": "2026-12-19T18:53:22Z",
+"github_stars": 24961,
 "github_topic": "ai-agents",
 "homepage": "https://toonflow.net"
 },
 "slug": "hbai-ltd-toonflow-app",
 "sources": [
 {
-"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
-"retrieved_at": "2026-12-15T00:24:42Z",
+"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
+"retrieved_at": "2026-12-21T14:09:25Z",
 "system": "github",
 "url": "https://github.com/HBAI-Ltd/Toonflow-app"
 }

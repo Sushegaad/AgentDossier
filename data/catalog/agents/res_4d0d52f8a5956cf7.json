@@ -324,7 +324,7 @@
 "external_ids": {
 "github": "crewAIInc/crewAI"
 },
-"first_seen": "2026-12-15T00:23:43Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -346,7 +346,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "MIT",
 "merged_ids": [
 "res_bcb8d1284f57fc92"
@@ -355,41 +355,41 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-11T18:52:28Z",
-"headline": "crewAI release 1.15.52",
+"date": "2026-12-19T01:12:48Z",
+"headline": "crewAI release 1.15.54",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n\n### Features\n- Add native async execution to JevDecisionTool\n- Wire notebooks into rag data type discovery\n- Graduate conversational agents and agent projects from experimental\n- Add decision predicate guardrail\n- Add det",
+"summary": "## What's Changed\n\n### Bug Fixes\n- Fix import of crewai and crewai-tools on a default install\n\n### Documentation\n- Update snapshot and changelog for v1.15.53\n\n## Contributors\n\n@Vidit-Ostwal, @joaomdmoura",
 "tag": "product_update",
-"url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
+"url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-08T22:39:36Z",
-"headline": "crewAI release 1.15.51",
+"date": "2026-12-18T18:13:58Z",
+"headline": "crewAI release 1.15.53",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n\n### Features\n- Add paginated read-only sqlite state history.\n\n### Bug Fixes\n- Fix usage of provider-qualified catalog windows for OpenAI-compatible providers.\n- Fix separation of arxiv results with the rule.\n- Fix handlin",
+"summary": "## What's Changed\n\n### Features\n- Add optional `openpyxl` support for CrewAI.\n- Add optional `pdfplumber` support for CrewAI.\n- Move `instructor` into the CrewAI `litellm` extra.\n- Resume conversational checkpoints as conversations.\n\n### Bu",
 "tag": "product_update",
-"url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51"
+"url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:14Z",
+"checked_at": "2026-12-21T14:20:20Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:13Z",
+"checked_at": "2026-12-21T14:20:19Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:15Z",
+"checked_at": "2026-12-21T14:20:20Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -413,11 +413,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2023-10-27T03:26:59Z",
-"github_forks": 9522,
+"github_forks": 9599,
 "github_language": "Python",
-"github_open_issues": 1135,
-"github_pushed_at": "2026-12-14T19:57:22Z",
-"github_stars": 61876,
+"github_open_issues": 1560,
+"github_pushed_at": "2026-12-21T10:31:42Z",
+"github_stars": 62097,
 "github_topic": "ai-agents",
 "homepage": "https://crewai.com",
 "observed_popularity": "~50k+",
@@ -433,13 +433,13 @@
 "sources": [
 {
 "payload_hash": "119607801fe7263273ffea4762c7b5de21f86af9301727a015fafe20f084d02b",
-"retrieved_at": "2026-12-15T00:23:43Z",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "seed_xlsx",
 "url": "https://github.com/crewAIInc/crewAI"
 },
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/crewAIInc/crewAI"
 }

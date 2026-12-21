@@ -1,0 +1,300 @@
+{
+"canonical_url": "40rty.ai/.well-known/mcp/server-card.json",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"regulatory": [
+"audit"
+],
+"sales": [
+"shopify"
+],
+"technology": [
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "Vendor-claimed (vendor page, 2026-12-21)",
+"evidence_url": "https://40rty.ai/",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-28",
+"payload_hash": "a24f8a7e8b44da2a198cf0095a2b334cee0c38ed3cc8fb55b1390e09fd9c20c2",
+"period_end": null,
+"retrieved_at": "2026-12-21T14:23:47Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": null
+},
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
+"evidence_url": "https://40rty.ai/privacy",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-28",
+"payload_hash": "5d81b317b60721e23e17bc8ee1255ec976666d672e5a0538dde3cc969f8be543",
+"period_end": null,
+"retrieved_at": "2026-12-21T14:23:47Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPA_AVAILABLE"
+},
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "DPF active: Vendor-claimed (vendor page, 2026-12-21)",
+"evidence_url": "https://40rty.ai/privacy",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-28",
+"payload_hash": "5d81b317b60721e23e17bc8ee1255ec976666d672e5a0538dde3cc969f8be543",
+"period_end": null,
+"retrieved_at": "2026-12-21T14:23:47Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPF_ACTIVE"
+}
+],
+"deployment": null,
+"description": "Audit, plan, review and verify agentic-commerce work on a Shopify catalog that has AgentIQ installed. OAuth 2.1; the store owner authorizes.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"regulatory": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": 0.0,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.75,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 37.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+},
+"sales": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": 3.0,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.6,
+"governance_credited": {
+"gdpr": 0.15
+},
+"profile": "commercial",
+"rank": null,
+"score": 34.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+},
+"technology": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": 0.0,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 32.3,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:40rty.ai:server:agentiq"
+},
+"first_seen": "2026-12-21T14:19:04Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_65b21d208bb0ca67",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-21T14:19:04Z",
+"license": null,
+"name": "AgentIQ MCP server",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:40rty.ai:server:agentiq",
+"manifest_url": "https://40rty.ai/.well-known/ai-catalog.json",
+"media_type": "application/mcp-server-card+json",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent"
+},
+"mcp": {
+"server_card_url": "https://40rty.ai/.well-known/mcp/server-card.json",
+"status": "claimed",
+"via": "ard-entry"
+}
+},
+"publisher_domain": "40rty.ai",
+"representative_queries": [
+"what is my store's Autopilot status",
+"run a read-only catalog audit on my Shopify store",
+"which products need work first and why",
+"plan a run on my Snow Pants collection, category fields only",
+"undo the last Autopilot run"
+],
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-21T14:37:13Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "40rty-ai-agentiq-mcp-server",
+"sources": [
+{
+"payload_hash": "e53e612ef0e90593b1328a27c7f10ba843dbbcf01368fa336f7b95c5d8ceca98",
+"retrieved_at": "2026-12-21T14:19:04Z",
+"system": "ard",
+"url": "https://40rty.ai/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_65b21d208bb0ca67_c1ab1bfd",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_65b21d208bb0ca67_c1ab1bfd",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:237c59591381aa75feade7e04e83a4347f3ba578a94a40493d66f82136d01e2b",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of AgentIQ MCP server's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_65b21d208bb0ca67_c1ab1bfd/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 5,
+"vendor_compliance": 4
+},
+"url": "https://40rty.ai/.well-known/mcp/server-card.json",
+"vendor": "40rty.ai"
+}

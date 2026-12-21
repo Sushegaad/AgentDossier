@@ -1,0 +1,222 @@
+{
+"canonical_url": "audit.40rty.ai/.well-known/mcp/server-card.json",
+"capabilities": [
+"audit_store",
+"get_report",
+"preview_listing"
+],
+"category": null,
+"classification": {
+"matched": {
+"regulatory": [
+"audit"
+],
+"technology": [
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "Vendor-claimed (vendor page, 2026-12-21)",
+"evidence_url": "https://audit.40rty.ai/privacy-policy",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-28",
+"payload_hash": "5eb9e1dbdaee4d9f714b366cbd3e57989ef4d9a9de24528ec3f54edb4f414368",
+"period_end": null,
+"retrieved_at": "2026-12-21T14:25:04Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": null
+}
+],
+"deployment": null,
+"description": "Remote MCP server (Streamable HTTP, no auth) at https://audit.40rty.ai/mcp. Tools: audit_store, get_report, preview_listing.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"regulatory": {
+"components": {
+"adoption": null,
+"docs": 10.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": 0.0,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.75,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 37.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+},
+"technology": {
+"components": {
+"adoption": null,
+"docs": 10.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": 0.0,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 32.8,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:audit.40rty.ai:agentiq-audit:mcp"
+},
+"first_seen": "2026-12-21T14:20:16Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_8a61766295734688",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-21T14:20:16Z",
+"license": null,
+"name": "AgentIQ Audit MCP server",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:audit.40rty.ai:agentiq-audit:mcp",
+"manifest_url": "https://audit.40rty.ai/.well-known/ard.json",
+"media_type": "application/mcp-server-card+json",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent"
+},
+"mcp": {
+"server_card_url": "https://audit.40rty.ai/.well-known/mcp/server-card.json",
+"status": "claimed",
+"via": "ard-entry"
+}
+},
+"publisher_domain": "audit.40rty.ai",
+"representative_queries": [
+"is this Shopify store ready for AI shopping agents",
+"why doesn't ChatGPT recommend my store",
+"audit example.com for agentic commerce readiness",
+"what should this store fix first to rank in Shopify Catalog"
+],
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-21T14:47:05Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "audit-40rty-ai-agentiq-audit-mcp-server",
+"sources": [
+{
+"payload_hash": "deabff7abfb6f2e469a1f7d1eaf49d42c370a62e97cfc0399c02006d72c92163",
+"retrieved_at": "2026-12-21T14:20:16Z",
+"system": "ard",
+"url": "https://audit.40rty.ai/.well-known/ard.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_8a61766295734688_47e32389",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_8a61766295734688_47e32389",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:5af13dcdc0f9c1b15c43163da43a0ef3e462e9ef61a6b2d3c8face6f75662ebc",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of AgentIQ Audit MCP server's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_8a61766295734688_47e32389/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 5,
+"vendor_compliance": 4
+},
+"url": "https://audit.40rty.ai/.well-known/mcp/server-card.json",
+"vendor": "audit.40rty.ai"
+}
