@@ -71,7 +71,7 @@
 "external_ids": {
 "mcp_registry": "ac.compare/air-conditioners"
 },
-"first_seen": "2026-12-15T00:23:44Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,7 +93,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:23:44Z",
+"last_seen": "2026-12-21T14:08:22Z",
 "license": null,
 "name": "compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset",
 "news": [],
@@ -101,7 +101,7 @@
 "protocols": {
 "a2a": {
 "card_url": "https://compare.ac/.well-known/agent-card.json",
-"checked_at": "2026-12-15T00:34:10Z",
+"checked_at": "2026-12-21T14:20:17Z",
 "parser_version": "a2a-0.3+1.0",
 "signed": false,
 "skills": [
@@ -109,13 +109,14 @@
 "Calculate room or garage mini-split BTU capacity",
 "Verify 2026/2027 state and utility heat pump rebates and Section 25C status",
 "Interactive BTU & Mini-Split Sizing Calculator",
-"Match replacement HEPA and MERV filters"
+"Match replacement HEPA and MERV filters",
+"Find live winter clearance deals, gift-card picks, and verified store promo codes"
 ],
 "status": "verified",
 "version": "1.2.0"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:10Z",
+"checked_at": "2026-12-21T14:20:16Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -138,7 +139,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:44:32Z",
+"checked_at": "2026-12-21T14:30:11Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -155,8 +156,8 @@
 "slug": "compare-ac-compare-ac-us-air-conditioner-heat-pump-heater-air-quality-prices-and",
 "sources": [
 {
-"payload_hash": "b849ea863248ab6b072af1bcead0eea020cb60a2a3d3a56375f4bd5298c34664",
-"retrieved_at": "2026-12-15T00:23:44Z",
+"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.compare/air-conditioners"
 }
@@ -193,6 +194,37 @@
 "tier": 1,
 "title": "Registry probe of compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset's discovery endpoints",
 "url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_7c18c391848390a7_b5c4db62/",
+"vendor_response": null
+},
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_7c18c391848390a7_b3dcc806",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_7c18c391848390a7_b3dcc806",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agent2Agent (A2A) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "A2A verified (unsigned)",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:25cac6ea2c584045ffba629acaae826dcced2b28c1834cba2ad086475e5cb8c0",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_7c18c391848390a7_b3dcc806/",
 "vendor_response": null
 }
 ],

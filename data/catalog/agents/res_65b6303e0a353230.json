@@ -1,0 +1,230 @@
+{
+"canonical_url": "rakazo.com/sandboxes/digitalocean.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
+"evidence_url": "https://rakazo.com/",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-28",
+"payload_hash": "c872dac84a149b20f9ba7d447f303c68c37d11ed63d7f6bd017653115d0ef65f",
+"period_end": null,
+"retrieved_at": "2026-12-21T14:27:11Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPA_AVAILABLE"
+}
+],
+"deployment": null,
+"description": "Run your AI agents' computers on DigitalOcean Harness Runtime sandboxes: hardware-isolated microVMs billed per second. Pricing per size, a worked monthly cost, limits, and how Rakazo uses one DigitalOcean token for computers, apps and models.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {},
+"external_ids": {
+"ard": "urn:air:rakazo.com:sandbox:digitalocean"
+},
+"first_seen": "2026-12-21T14:22:11Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_65b6303e0a353230",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 8,
+"incidents": 0,
+"links": [
+{
+"date": "2014-01-07",
+"kind": "cve",
+"title": "CVE-2013-6480",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6480"
+},
+{
+"date": "2020-02-12",
+"kind": "cve",
+"title": "CVE-2020-2126",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2020-2126"
+},
+{
+"date": "2024-03-27",
+"kind": "cve",
+"title": "CVE-2024-29795",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-29795"
+},
+{
+"date": "2025-08-14",
+"kind": "cve",
+"title": "CVE-2025-49047",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-49047"
+},
+{
+"date": "2026-03-23",
+"kind": "cve",
+"title": "CVE-2026-24516",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24516"
+},
+{
+"date": "2026-03-27",
+"kind": "cve",
+"title": "CVE-2026-33992",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33992"
+},
+{
+"date": "2026-12-10",
+"kind": "cve",
+"title": "CVE-2026-128114",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128114"
+},
+{
+"date": "2026-12-20",
+"kind": "cve",
+"title": "CVE-2026-156263",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156263"
+}
+],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-21T14:22:11Z",
+"license": null,
+"name": "DigitalOcean",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-21T00:00:00+00:00",
+"headline": "Run Rakazo entirely on DigitalOcean with one token",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "rakazo.com (vendor)",
+"summary": "One DigitalOcean API token now gives self-hosted Rakazo its bot computers, app connections and models. No other vendor to sign up for.",
+"tag": "news",
+"url": "https://rakazo.com/blog/run-rakazo-on-digitalocean-with-one-token/"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-14T00:00:00+00:00",
+"headline": "How to self-host Rakazo on DigitalOcean in minutes",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "rakazo.com (vendor)",
+"summary": "Choose a Droplet, open your private setup link, and give your first Rakazo bot a task. Includes pricing, screenshots, and when to use DigitalOcean sandboxes and Action Gateway.",
+"tag": "pricing",
+"url": "https://rakazo.com/blog/self-host-rakazo-on-digitalocean/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:sandbox:digitalocean",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-21T14:50:04Z",
+"cves": 8,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-digitalocean",
+"sources": [
+{
+"payload_hash": "5e3f0636c271278245e338f04ae05b8e7318585afcfbf0a3ccc374199117eb5f",
+"retrieved_at": "2026-12-21T14:22:11Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_65b6303e0a353230_0287c611",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_65b6303e0a353230_0287c611",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:4c1dd14b913769556993be546868823191a59a043e5e45ba9d8d2a85e57e4d00",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of DigitalOcean's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_65b6303e0a353230_0287c611/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 3,
+"protocols": 1,
+"security": 1,
+"traces": 5,
+"vendor_compliance": 4
+},
+"url": "https://rakazo.com/sandboxes/digitalocean.md",
+"vendor": "rakazo.com"
+}

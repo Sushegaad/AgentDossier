@@ -25,7 +25,7 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 23.77,
+"adoption": 23.78,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -48,7 +48,7 @@
 },
 "sales": {
 "components": {
-"adoption": 23.77,
+"adoption": 23.78,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -71,7 +71,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.77,
+"adoption": 23.78,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -96,7 +96,7 @@
 "external_ids": {
 "github": "MemTensor/MemOS"
 },
-"first_seen": "2026-12-15T00:24:42Z",
+"first_seen": "2026-12-21T14:09:25Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -118,10 +118,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:42Z",
+"last_seen": "2026-12-21T14:09:25Z",
 "license": "Apache-2.0",
 "name": "MemOS",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-19T06:31:06Z",
+"headline": "MemOS Local Plugin v2.0.22",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## Changelog\n\n### Added\n- **ChatGPT sign-in and model picking**: You can now sign in with ChatGPT in the Viewer and choose models for summarization and skill evolution.\n\n### Fixed\n- **Fact recall retention**: Relevant facts now stay eligibl",
+"tag": "product_update",
+"url": "https://github.com/MemTensor/MemOS/releases/tag/memos-local-plugin-v2.0.22"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-09T12:35:22Z",
@@ -132,28 +143,17 @@
 "summary": "## What's Changed\r\n* Fix #2308: LLM facade drops opts.op before providers — per-op provider switches (e.g. think by @Memtensor-AI in https://github.com/MemTensor/MemOS/pull/2309\r\n* fix: restore OpenClaw installation and automatic memory hoo",
 "tag": "product_update",
 "url": "https://github.com/MemTensor/MemOS/releases/tag/v2.0.36"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-04T06:42:20Z",
-"headline": "MemOS Local Plugin v2.0.21-beta.1",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## Changelog\n\n### Prerelease\n- Published MemOS Local Plugin v2.0.21-beta.1 as a package prerelease for validation through the npm `beta` dist-tag.\n\n### Release Evidence\n- Package tag: memos-local-plugin-v2.0.21-beta.1\n- Previous package tag",
-"tag": "product_update",
-"url": "https://github.com/MemTensor/MemOS/releases/tag/memos-local-plugin-v2.0.21-beta.1"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:40Z",
+"checked_at": "2026-12-21T14:21:44Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:07Z",
+"checked_at": "2026-12-21T14:21:15Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -161,7 +161,7 @@
 "evidence_url": "https://memos.openmem.net",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:35:59Z",
+"checked_at": "2026-12-21T14:22:02Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -174,19 +174,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-07-06T09:51:27Z",
-"github_forks": 1145,
+"github_forks": 1153,
 "github_language": "TypeScript",
-"github_open_issues": 112,
-"github_pushed_at": "2026-12-14T08:00:43Z",
-"github_stars": 12641,
+"github_open_issues": 170,
+"github_pushed_at": "2026-12-21T12:56:58Z",
+"github_stars": 12682,
 "github_topic": "ai-agents",
 "homepage": "https://memos.openmem.net"
 },
 "slug": "memtensor-memos",
 "sources": [
 {
-"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
-"retrieved_at": "2026-12-15T00:24:42Z",
+"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
+"retrieved_at": "2026-12-21T14:09:25Z",
 "system": "github",
 "url": "https://github.com/MemTensor/MemOS"
 }

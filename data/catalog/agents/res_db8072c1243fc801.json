@@ -21,7 +21,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.5,
+"adoption": 23.53,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -44,7 +44,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.5,
+"adoption": 23.53,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -58,7 +58,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.2,
+"score": 75.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -69,7 +69,7 @@
 "external_ids": {
 "github": "mobile-next/mobile-mcp"
 },
-"first_seen": "2026-12-15T00:29:57Z",
+"first_seen": "2026-12-21T14:15:28Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -104,10 +104,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:29:57Z",
+"last_seen": "2026-12-21T14:15:28Z",
 "license": "Apache-2.0",
 "name": "mobile-mcp",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-17T21:30:18Z",
+"headline": "mobile-mcp release 1.0.23",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## [1.0.23](https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.23) (2026-12-17)\n* Chore: Upgrade `mobilewright` to 1.3.0, which brings mobilecli 1.0.29 ([#613](https://github.com/mobile-next/mobile-mcp/pull/613))\n* Fix: `mobile_type",
+"tag": "product_update",
+"url": "https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.23"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-12T18:06:35Z",
@@ -118,28 +129,17 @@
 "summary": "## [1.0.22](https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.22) (2026-12-10)\n* Feat: `mobile_fill_text` replaces the focused text field's text, or clears it with `\"\"` ([#587](https://github.com/mobile-next/mobile-mcp/pull/587)),",
 "tag": "product_update",
 "url": "https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.22"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-30T15:01:15Z",
-"headline": "mobile-mcp release 1.0.21",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## [1.0.21](https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.21) (2026-11-30)\n* Chore: Upgrade `mobilewright` to 0.0.73, which brings mobilecli 1.0.25 ([#583](https://github.com/mobile-next/mobile-mcp/pull/583))\n* Fix: iOS real de",
-"tag": "product_update",
-"url": "https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.21"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:11Z",
+"checked_at": "2026-12-21T14:21:19Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:10Z",
+"checked_at": "2026-12-21T14:21:18Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -147,7 +147,7 @@
 "evidence_url": "https://mobilenext.ai",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:35:12Z",
+"checked_at": "2026-12-21T14:21:20Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -159,7 +159,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:49:46Z",
+"checked_at": "2026-12-21T14:37:11Z",
 "cves": 2,
 "source": "nvd",
 "tier": 1
@@ -167,19 +167,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-03-28T16:21:06Z",
-"github_forks": 1004,
+"github_forks": 1020,
 "github_language": "TypeScript",
-"github_open_issues": 73,
-"github_pushed_at": "2026-12-14T18:03:32Z",
-"github_stars": 11346,
+"github_open_issues": 84,
+"github_pushed_at": "2026-12-21T09:06:03Z",
+"github_stars": 11495,
 "github_topic": "mcp-server",
 "homepage": "https://mobilenext.ai"
 },
 "slug": "mobile-next-mobile-mcp",
 "sources": [
 {
-"payload_hash": "d8cec8372ab8862dfcd130d2472411fa75bab52d70979ffbb7e1e2741bced24f",
-"retrieved_at": "2026-12-15T00:29:57Z",
+"payload_hash": "5374539b65a2a9e895be7608cc95885e35fe47ad6acc3840e2f12acd9a170f63",
+"retrieved_at": "2026-12-21T14:15:28Z",
 "system": "github",
 "url": "https://github.com/mobile-next/mobile-mcp"
 }

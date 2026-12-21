@@ -1,0 +1,259 @@
+{
+"canonical_url": "github.com/mvanhorn/last30days-skill",
+"capabilities": [],
+"category": "Open-source project",
+"classification": {
+"matched": {
+"business": [
+"automation"
+],
+"cybersecurity": [
+"osint"
+],
+"data": [
+"search"
+],
+"technology": [
+"code",
+"mcp"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": false,
+"compliance": [],
+"deployment": "self-hosted",
+"description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": 28.61,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.944,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 70.8,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"cybersecurity": {
+"components": {
+"adoption": 28.61,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.9,
+"governance_credited": {},
+"profile": "security",
+"rank": null,
+"score": 64.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"data": {
+"components": {
+"adoption": 28.61,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 72.6,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"technology": {
+"components": {
+"adoption": 28.61,
+"docs": 7.0,
+"domain_fit": 56.4,
+"ecosystem": 6.6,
+"governance": null,
+"health": 20.0,
+"trust": 17.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 78.0,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "mvanhorn/last30days-skill"
+},
+"first_seen": "2026-12-21T14:09:20Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_98ba7fc2055e0028",
+"identity": {
+"evidence": [
+"repository_ownership"
+],
+"rules_version": "identity-1.1",
+"tier": 3
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-21T14:15:28Z",
+"license": "MIT",
+"merged_ids": [
+"res_98ba7fc2055e0028"
+],
+"name": "last30days-skill",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-21T14:23:19Z",
+"headline": "last30days-skill release v5.1.2",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "### Fixed\n\n- OpenRouter reasoning now defaults to Gemini 3.1 Flash Lite GA before the preview retires. Explicit model pins and custom gateway defaults stay unchanged.\n\n\n**Full Changelog**: https://github.com/mvanhorn/last30days-skill/compar",
+"tag": "product_update",
+"url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-21T13:18:57Z",
+"headline": "last30days-skill release v5.1.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "### Fixed\n\n- Opening `last30days-core-windows-amd64.exe` directly now explains that it is a helper program rather than an installer and waits for Enter, instead of showing an empty console window. Release pages now say which file to downloa",
+"tag": "product_update",
+"url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.1"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"not_checked": "code_host",
+"status": "unknown"
+},
+"ard": {
+"not_checked": "code_host",
+"status": "unknown"
+},
+"mcp": {
+"evidence_url": "https://github.com/mvanhorn/last30days-skill",
+"note": "named in the resource's own tags",
+"source": "self_description",
+"status": "claimed"
+}
+},
+"publisher_domain": "github.com",
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-21T14:34:20Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {
+"github_archived": false,
+"github_created_at": "2026-01-23T20:37:37Z",
+"github_forks": 7833,
+"github_language": "Python",
+"github_open_issues": 16,
+"github_pushed_at": "2026-12-21T14:15:16Z",
+"github_stars": 86372,
+"github_topic": "mcp-server",
+"homepage": null
+},
+"slug": "mvanhorn-last30days-skill",
+"sources": [
+{
+"payload_hash": "5374539b65a2a9e895be7608cc95885e35fe47ad6acc3840e2f12acd9a170f63",
+"retrieved_at": "2026-12-21T14:15:28Z",
+"system": "github",
+"url": "https://github.com/mvanhorn/last30days-skill"
+}
+],
+"tags": [
+"agent-skills",
+"ai-agents",
+"artificial-intelligence",
+"automation",
+"claude-code",
+"claude-code-plugin",
+"claude-code-skills",
+"claude-skills",
+"codex",
+"cursor",
+"instagram",
+"llms",
+"mcp-server",
+"openclaw",
+"osint",
+"python3",
+"reddit",
+"tiktok",
+"twitter",
+"youtube"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 3,
+"issues": 1,
+"protocols": 3,
+"security": 1,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://github.com/mvanhorn/last30days-skill",
+"vendor": "mvanhorn"
+}

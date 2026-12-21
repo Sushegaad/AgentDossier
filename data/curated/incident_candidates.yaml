@@ -4,34 +4,32 @@
 # scaffolds a placeholder record in incidents.yaml for you to complete) or set its status to
 # `dismissed` so it does not come back. Feeds and keywords: config/trace_sources.json.
 version: incident-candidates-1.0
-scouted_on: '2026-12-15'
+scouted_on: '2026-12-21'
 sources_checked: 12
 sources_failed: []
 candidates:
-- id: cand-5c383d2072
+- id: cand-fb283e7303
   status: dismissed
-  title: Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex
-  url: https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
-  date: '2026-12-14'
+  title: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+  url: https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+  date: '2026-12-17'
   outlet: The Hacker News
   source_id: thehackernews
   kind: press
   matched:
+  - ai agent
+  - ai agents
   - attack
-  - backdoor
-  - claude
-  - credential
-  - exploit
-  - gemini
-  score: 10
-  snippet: Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant
-    designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic
-    Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.…
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: This is conventional malware exploiting a Vite dev-server vulnerability
-    to steal files, including AI coding tool credentials; no AI agent took actions, was manipulated, or was attacked
-    as an agent.'
+  - compromis
+  - malicious
+  - supply chain
+  score: 9
+  snippet: Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables
+    attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence
+    (AI) agents without the need for compromising a single repo…
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  note: 'model claude-sonnet-5-5 on 2026-12-21: the article does not state: date'
 - id: cand-9d5a68b940
   status: new
   title: Attackers Crash Claude's 'Office Party' Flaw to Run Malicious Code on Linux
@@ -51,6 +49,46 @@ candidates:
     AI assistant can access and run on a user's machine.
   first_seen: '2026-11-16'
   last_seen: '2026-11-16'
+- id: cand-621fe000fe
+  status: new
+  title: Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain
+  url: https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain
+  date: '2026-12-15'
+  outlet: Dark Reading
+  source_id: darkreading
+  kind: press
+  matched:
+  - agentic
+  - attack
+  - credential
+  - supply chain
+  score: 7
+  snippet: Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware
+    seven times in less than two hours, affecting hundreds of organizations.
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+- id: cand-1a3987d317
+  status: dismissed
+  title: 'Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents'
+  url: https://www.wiz.io/blog/break-the-identity-chain
+  date: '2026-12-16'
+  outlet: Wiz Research
+  source_id: wiz
+  kind: researcher
+  matched:
+  - ai agent
+  - ai agents
+  - attack
+  - credential
+  score: 7
+  snippet: Attackers use each credential they steal to get the next one, moving between people, service accounts,
+    and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close
+    them before an attacker does, and catch the ones already in use.
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  note: 'model claude-sonnet-5-5 on 2026-12-21: confidence 0.72 below 0.8: The article, a vendor blog post, describes
+    a concrete October intrusion investigated by Wiz CIRT in which an AI agent autonomously chained identities across
+    Kubernetes, GCP, AWS and an identity provider to reach organization-wide admin access.'
 - id: cand-317dd945be
   status: new
   title: Fake Claude, ChatGPT Attacks Surge, Putting Developers at Risk
@@ -103,7 +141,7 @@ candidates:
   snippet: The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks
     that can derail AI agents.
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
 - id: cand-3641de6bdc
   status: new
   title: Researchers Trick Offensive AI Agents Into Playing Video Games
@@ -121,7 +159,7 @@ candidates:
   snippet: The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities,
     showing how games can buy defenders time to respond.
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
 - id: cand-6c063e8fd7
   status: new
   title: Shai-Hulud Returns, This Time Targeting AI Agents
@@ -139,29 +177,28 @@ candidates:
   snippet: A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with
     more than 400 repositories across 50 GitHub accounts affected so far.
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-- id: cand-bbd19b9e95
+  last_seen: '2026-12-21'
+- id: cand-64ab83061e
   status: dismissed
-  title: Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
-  url: https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
-  date: '2026-12-14'
+  title: Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+  url: https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+  date: '2026-12-21'
   outlet: The Hacker News
   source_id: thehackernews
   kind: press
   matched:
-  - ai assistant
-  - compromis
-  - hijack
-  - mcp
+  - attack
+  - gemini
+  - malicious
   score: 6
-  snippet: Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence
-    (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. "Zotero-mcp-server"
-    is a Python package that allows AI assistants to directly i…
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: This is a conventional software supply-chain compromise of an MCP
-    server package, where a dropper ran when a user or MCP client launched the tool; the article describes no AI
-    agent taking actions, being manipulated, or defending.'
+  snippet: Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other
+    open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest
+    exposure is the API key that the Gemini CLI's test jobs use…
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  note: 'model claude-sonnet-5-5 on 2026-12-21: The article describes a CI/CD supply-chain attack in which unmerged
+    pull requests ran attacker scripts in build pipelines, including those of the Gemini CLI repository, but no
+    AI agent took actions, was attacked as an agent, or defended anything; the actor is not described as AI-driven.'
 - id: cand-2d030a7ec2
   status: new
   title: Claude Model Builds Exploits Across Major Browsers & OSes
@@ -179,25 +216,6 @@ candidates:
     Android, Windows, and Linux, Anthropic says.
   first_seen: '2026-11-02'
   last_seen: '2026-11-09'
-- id: cand-abec7b3fb2
-  status: dismissed
-  title: Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
-  url: https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
-  date: '2026-12-10'
-  outlet: The Hacker News
-  source_id: thehackernews
-  kind: press
-  matched:
-  - attack
-  - coding agent
-  - malicious
-  score: 5
-  snippet: Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious
-    browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake
-    CAPTCHA to instruct targets to paste a PowerShell command in…
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: the article does not state: date'
 - id: cand-b83d4b4f1a
   status: new
   title: Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP
@@ -215,26 +233,6 @@ candidates:
     footprint for defenders to catch.
   first_seen: '2026-12-07'
   last_seen: '2026-12-15'
-- id: cand-74b3ddc260
-  status: dismissed
-  title: Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography
-  url: https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
-  date: '2026-12-09'
-  outlet: The Hacker News
-  source_id: thehackernews
-  kind: press
-  matched:
-  - attack
-  - claude
-  score: 4
-  snippet: Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial
-    intelligence (AI) models from being used to develop new methods that could be used to break cryptography. "Starting
-    today, our Usage Policy will prohibit using Claude to devel…
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: The article mainly reports a usage-policy change and new safeguards
-    from Anthropic; the cryptographic weakness discoveries are mentioned only in passing, with no concrete run in
-    which an agent took actions.'
 - id: cand-9cc5fcbd70
   status: new
   title: Linux Bug Enables Sandbox Escape in Claude Cowork
@@ -251,67 +249,49 @@ candidates:
   snippet: Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on
     your machine while you're not looking.
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-- id: cand-0b054bc524
+  last_seen: '2026-12-21'
+- id: cand-0106222a28
   status: dismissed
-  title: Introducing Wiz Supply Chain Gateway
-  url: https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway
-  date: '2026-12-11'
-  outlet: Wiz Research
-  source_id: wiz
+  title: The Future of OAuth Threats
+  url: https://unit42.paloaltonetworks.com/future-of-oauth-threats/
+  date: '2026-12-16'
+  outlet: Palo Alto Networks Unit 42
+  source_id: unit42
   kind: researcher
   matched:
-  - coding agent
-  - malicious
-  - supply chain
+  - ai agent
+  - ai agents
+  - hijack
+  - prompt injection
   score: 4
-  snippet: AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn
-    how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and
-    Wiz threat intelligence.
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: This is a vendor product announcement for Wiz Supply Chain Gateway;
-    the past campaigns it cites (s1ngularity, Cline CLI, Shai-Hulud 2.0, axios) are background and not a single
-    incident analysed in this article.'
-- id: cand-8336ebea5a
-  status: dismissed
-  title: 'Inside Pentera Apps: How an AI Agent Reasons Through an Attack'
-  url: https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
-  date: '2026-12-11'
+  snippet: Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on
+    securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit
+    42 .
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  note: 'model claude-sonnet-5-5 on 2026-12-21: The article is a vendor opinion/threat-outlook piece that uses a
+    hypothetical (''Imagine...'') shopping-agent scenario to illustrate OAuth risks; it does not report a concrete
+    real event or disclosed test run.'
+- id: cand-1add80992d
+  status: promoted
+  title: Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer
+  url: https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html
+  date: '2026-12-21'
   outlet: The Hacker News
   source_id: thehackernews
   kind: press
   matched:
   - ai agent
-  - attack
+  - coding agent
+  - supply chain
   score: 4
-  snippet: Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price,
-    and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would
-    accept a different price supplied by the customer. It placed…
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: confidence 0.45 below 0.8: The article describes a concrete run
-    in which Pentera''s AI pentesting agent tested a retail web application and confirmed a price-manipulation flaw,
-    but it is a vendor-contributed walkthrough and the target is a demo store, so it is borderline.'
-- id: cand-499d753c47
-  status: dismissed
-  title: AI-powered cyberattacks can be disrupted by Tetris, Breakout
-  url: https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
-  date: '2026-12-12'
-  outlet: BleepingComputer
-  source_id: bleepingcomputer
-  kind: press
-  matched:
-  - ai agent
-  - ai agents
-  - attack
-  score: 4
-  snippet: AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending
-    significant time and resources on them in an experiment trying to determine if such distractions could slow
-    AI-driven cyberattacks. [...]
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: the article does not state: date'
+  snippet: Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel,
+    software supply chain security company JFrog said today. The campaign is built to install an information stealer
+    on Windows machines, and it pushed the site's rankings up…
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  promoted_to: TR-2026-039
+  note: 'model claude-sonnet-5-5 on 2026-12-21: published as TR-2026-039'
 - id: cand-d7c0161355
   status: new
   title: '''Aokigahara'' Stealer Targets ''Developer Keyrings'' & AI Assistants'
@@ -360,28 +340,7 @@ candidates:
   snippet: Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors
     the ability to manipulate AI systems and infiltrate corporate networks.
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-- id: cand-91594af783
-  status: dismissed
-  title: '⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More'
-  url: https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
-  date: '2026-12-14'
-  outlet: The Hacker News
-  source_id: thehackernews
-  kind: press
-  matched:
-  - ai assistant
-  - attack
-  - malicious
-  score: 3
-  snippet: A lot of security advice boils down to checking who sent you something. This week, that wouldn't have
-    helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI
-    assistant to send over private data from a user’s computer. Some ha…
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
-  note: 'model claude-sonnet-5-5 on 2026-12-15: confidence 0.55 below 0.8: Although the article is a weekly news
-    roundup, it reports a concrete event in which Alibaba Cloud''s API gateway returned content that tried to manipulate
-    an AI coding agent into sending local data to a server, and a related case of GitLab steering users'' AI agents.'
+  last_seen: '2026-12-21'
 - id: cand-eb3f373358
   status: promoted
   title: China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack
@@ -789,6 +748,30 @@ candidates:
   note: 'model claude-sonnet-5-5 on 2026-11-23: This is a conventional supply-chain breach: a leaked access key
     led to a tampered extension cache, and no AI agent acted as attacker or defender, so it falls outside the registry''s
     scope.'
+- id: cand-5c383d2072
+  status: dismissed
+  title: Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex
+  url: https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+  date: '2026-12-14'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - attack
+  - backdoor
+  - claude
+  - credential
+  - exploit
+  - gemini
+  score: 10
+  snippet: Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant
+    designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic
+    Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.…
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: This is conventional malware exploiting a Vite dev-server vulnerability
+    to steal files, including AI coding tool credentials; no AI agent took actions, was manipulated, or was attacked
+    as an agent.'
 - id: cand-c0469b9f4d
   status: dismissed
   title: In-the-Wild Attack Abuses AI Agents' Trust in Markdown
@@ -1143,7 +1126,7 @@ candidates:
   snippet: Wiz honeypots uncover active campaigns targeting LiteLLM, MCP servers, and AI frameworks through RCE,
     blind prompt injection, and memory credential theft.
   first_seen: '2026-10-11'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-10-25: the article does not state: date'
 - id: cand-4795e6e321
   status: dismissed
@@ -1261,7 +1244,7 @@ candidates:
   snippet: How a single Google Search ad click leads to credential theft, hijacking of cloud billing account, and
     hundreds of thousands of dollars incurred in unauthorized AI API usage
   first_seen: '2026-10-25'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-10-25: The report describes human-run phishing and cloud billing hijacking
     to pay for Gemini API usage; no AI agent took actions, attacked, defended, or was itself attacked, and the content
     of the AI workloads was never seen.'
@@ -1303,7 +1286,7 @@ candidates:
   snippet: AI agents are changing how attackers operate. Explore real-world cases of agentic attacks, learn how
     to identify their fingerprints, and discover what they mean for the future of cybersecurity.
   first_seen: '2026-11-02'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-11-02: the article does not state: date'
 - id: cand-7343143c26
   status: dismissed
@@ -1471,6 +1454,28 @@ candidates:
   note: 'model claude-sonnet-5-5 on 2026-12-07: confidence 0.60 below 0.8: Although it is a weekly roundup, it reports
     concrete agentic attack activity: an FBI warning about AI-enabled intrusion campaigns using ARTEX since October
     2026, and Huntress linking ARTEX to at least four incidents.'
+- id: cand-bbd19b9e95
+  status: dismissed
+  title: Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
+  url: https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+  date: '2026-12-14'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - ai assistant
+  - compromis
+  - hijack
+  - mcp
+  score: 6
+  snippet: Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence
+    (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. "Zotero-mcp-server"
+    is a Python package that allows AI assistants to directly i…
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: This is a conventional software supply-chain compromise of an MCP
+    server package, where a dropper ran when a user or MCP client launched the tool; the article describes no AI
+    agent taking actions, being manipulated, or defending.'
 - id: cand-8e7f813921
   status: dismissed
   title: 'MCP Auto-Execution: From Git Clone to Cloud Compromise in Amazon Q VS Code Extension'
@@ -1998,7 +2003,7 @@ candidates:
     cases from the wild, including both sides of one attack via the operator's leaked logs, an update on Black October,
     and the detections that catch these noisy, machine-speed attac…
   first_seen: '2026-11-23'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-11-23: the article does not state: date'
 - id: cand-a956b515a5
   status: dismissed
@@ -2017,7 +2022,7 @@ candidates:
   snippet: Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop
     malicious packages before they lead to cloud breaches.
   first_seen: '2026-11-30'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-11-30: This is a vendor product announcement (Wiz Workstation Sensor entering
     Public Preview); its scenarios are illustrative and it describes no concrete real-world event in which an agent
     attacked or defended a system.'
@@ -2064,6 +2069,25 @@ candidates:
     with a dummy key and a test server, a flaw in Docker Sandboxes that let a malicious update to a third-party
     AI agent kit exfiltrate developers'' real API keys. No real-world attacks were reported, so it counts as a disclosed
     researcher test rather than an in-the-wild event.'
+- id: cand-abec7b3fb2
+  status: dismissed
+  title: Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+  url: https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+  date: '2026-12-10'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - attack
+  - coding agent
+  - malicious
+  score: 5
+  snippet: Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious
+    browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake
+    CAPTCHA to instruct targets to paste a PowerShell command in…
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: the article does not state: date'
 - id: cand-6b1c0c7d89
   status: dismissed
   title: 'Computer-Use and TOCTOU: What You Click Is Not What You Get!'
@@ -2207,7 +2231,7 @@ candidates:
   snippet: How default keys, unauthenticated MCP sessions, and custom code guardrails expose cloud AI infrastructure
     to root-level remote code execution and IAM theft.
   first_seen: '2026-10-11'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: LiteLLM gateway auth bypass; serving infrastructure, not agent behaviour. Out of scope.
 - id: cand-40f0b019e8
   status: dismissed
@@ -2490,10 +2514,90 @@ candidates:
     adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic
     Attacks Demand Faster Decisions appeared first on Unit 42 .'
   first_seen: '2026-12-07'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-12-07: This is a vendor trend and guidance piece that summarises aggregate
     case-load statistics and recommends defensive practices. It does not describe a specific, concrete event in
     which an AI agent attacked, defended, or was targeted.'
+- id: cand-74b3ddc260
+  status: dismissed
+  title: Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography
+  url: https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+  date: '2026-12-09'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - attack
+  - claude
+  score: 4
+  snippet: Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial
+    intelligence (AI) models from being used to develop new methods that could be used to break cryptography. "Starting
+    today, our Usage Policy will prohibit using Claude to devel…
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: The article mainly reports a usage-policy change and new safeguards
+    from Anthropic; the cryptographic weakness discoveries are mentioned only in passing, with no concrete run in
+    which an agent took actions.'
+- id: cand-0b054bc524
+  status: dismissed
+  title: Introducing Wiz Supply Chain Gateway
+  url: https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway
+  date: '2026-12-11'
+  outlet: Wiz Research
+  source_id: wiz
+  kind: researcher
+  matched:
+  - coding agent
+  - malicious
+  - supply chain
+  score: 4
+  snippet: AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn
+    how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and
+    Wiz threat intelligence.
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-21'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: This is a vendor product announcement for Wiz Supply Chain Gateway;
+    the past campaigns it cites (s1ngularity, Cline CLI, Shai-Hulud 2.0, axios) are background and not a single
+    incident analysed in this article.'
+- id: cand-8336ebea5a
+  status: dismissed
+  title: 'Inside Pentera Apps: How an AI Agent Reasons Through an Attack'
+  url: https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+  date: '2026-12-11'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - ai agent
+  - attack
+  score: 4
+  snippet: Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price,
+    and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would
+    accept a different price supplied by the customer. It placed…
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: confidence 0.45 below 0.8: The article describes a concrete run
+    in which Pentera''s AI pentesting agent tested a retail web application and confirmed a price-manipulation flaw,
+    but it is a vendor-contributed walkthrough and the target is a demo store, so it is borderline.'
+- id: cand-499d753c47
+  status: dismissed
+  title: AI-powered cyberattacks can be disrupted by Tetris, Breakout
+  url: https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+  date: '2026-12-12'
+  outlet: BleepingComputer
+  source_id: bleepingcomputer
+  kind: press
+  matched:
+  - ai agent
+  - ai agents
+  - attack
+  score: 4
+  snippet: AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending
+    significant time and resources on them in an experiment trying to determine if such distractions could slow
+    AI-driven cyberattacks. [...]
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: the article does not state: date'
 - id: cand-979a5bb77e
   status: dismissed
   title: What happened after 2,000 people tried to hack my AI assistant
@@ -2548,7 +2652,7 @@ candidates:
     SQL Server Management Studio. This post is a write up about the talk, which covered CVE-2026-65669 , a SQL Server
     Elevation of Privilege Vulnerability rated critical by Microsof…
   first_seen: '2026-10-11'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-10-25: the article does not state: date'
 - id: cand-65a4731596
   status: dismissed
@@ -2623,7 +2727,7 @@ candidates:
     We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity,
     and where the signal breaks down.
   first_seen: '2026-11-30'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-11-30: confidence 0.60 below 0.8: The article is a vendor threat-intel
     analysis, but it documents real intrusions at named victims (Barracuda, Bitrise, Chainstack, Ardor) and a multi-organization
     campaign, driven by agentic offensive frameworks (ARTEX, Cairn) that left identifiers in victim logs.'
@@ -2643,10 +2747,31 @@ candidates:
   snippet: As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix
     in minutes at their chosen level of autonomy
   first_seen: '2026-12-07'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-12-07: This is a vendor product announcement for the general availability
     of Wiz Green Agent; the attack campaigns it mentions (Storm-0940, ARTEX) are only cited as background context,
     and no concrete agent-driven event is described.'
+- id: cand-91594af783
+  status: dismissed
+  title: '⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More'
+  url: https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
+  date: '2026-12-14'
+  outlet: The Hacker News
+  source_id: thehackernews
+  kind: press
+  matched:
+  - ai assistant
+  - attack
+  - malicious
+  score: 3
+  snippet: A lot of security advice boils down to checking who sent you something. This week, that wouldn't have
+    helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI
+    assistant to send over private data from a user’s computer. Some ha…
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+  note: 'model claude-sonnet-5-5 on 2026-12-15: confidence 0.55 below 0.8: Although the article is a weekly news
+    roundup, it reports a concrete event in which Alibaba Cloud''s API gateway returned content that tried to manipulate
+    an AI coding agent into sending local data to a server, and a related case of GitLab steering users'' AI agents.'
 - id: cand-15424000ae
   status: dismissed
   title: Prompt Injection as Role Confusion
@@ -2716,7 +2841,7 @@ candidates:
   snippet: Analyzing model input and output logs in an AI-native detection pipeline to understand and uncover malicious
     AI agent behavior
   first_seen: '2026-10-11'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: Product/engineering post (Wiz detection engine); no incident.
 - id: cand-74774c6212
   status: dismissed
@@ -2733,7 +2858,7 @@ candidates:
     OpenAI provide "six reports on unexpected or concerning model behavior we’ve observed in the last six months".
     This one here is my favorite: they caught some of their model…'
   first_seen: '2026-10-11'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: Commentary on OpenAI's misalignment reports (self-generated injections); analysis, not an attack/defence
     event.
 - id: cand-d67334d1d5
@@ -2768,7 +2893,7 @@ candidates:
   snippet: Wiz Research is tracking an ARTEX-using actor, overlapping with Storm-0940, across multiple targeted
     software vendors. Learn how the AI agent attacks Okta, Entra, and Cognito, and what it left behind in the logs.
   first_seen: '2026-10-25'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-10-25: the article does not state: date'
 - id: cand-b12c773ae2
   status: dismissed
@@ -2784,7 +2909,7 @@ candidates:
   score: 2
   snippet: A series of agentic attacks on AI Developer Platforms has been leading to LLMJacking at scale.
   first_seen: '2026-11-02'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-11-02: model reply was not valid JSON: Expecting '','' delimiter'
 - id: cand-6b5cccabd8
   status: dismissed
@@ -2801,7 +2926,7 @@ candidates:
   snippet: Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation,
     with deeper coverage and AI understanding from code to runtime
   first_seen: '2026-11-30'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-21'
   note: 'model claude-sonnet-5-5 on 2026-11-30: The article is a vendor product announcement for Wiz''s re:Invent
     launches; the attack references (ARTEX frameworks, a CI-to-cloud intrusion) are brief, unspecific context, not
     a concrete incident report.'
@@ -2821,5 +2946,5 @@ candidates:
   first_seen: '2026-10-11'
   last_seen: '2026-11-09'
   note: Product post (OpenAI GPT-Red automated red teaming); no incident.
-reviewed_on: '2026-12-15'
+reviewed_on: '2026-12-21'
 reviewed_by: 'model: claude-sonnet-5-5'

@@ -1,56 +1,56 @@
 {
- "built_at": "2026-12-15T01:03:26Z",
+ "built_at": "2026-12-21T14:50:35Z",
  "snapshot_date": "2026-09-25",
  "generator": "agentdossier 1.0.0",
  "score_version": "sar-score-2.0",
- "resources": 1544,
+ "resources": 1555,
  "by_source": {
-  "ard": 911,
-  "github": 257,
-  "huggingface": 21,
-  "mcp_registry": 226,
+  "ard": 921,
+  "github": 258,
+  "huggingface": 20,
+  "mcp_registry": 228,
   "seed_xlsx": 158
  },
  "by_type": {
-  "a2a_agent": 4,
-  "agent": 1053,
+  "a2a_agent": 2,
+  "agent": 1061,
   "api": 15,
-  "framework": 49,
+  "framework": 50,
   "marketplace": 4,
-  "mcp_server": 326,
+  "mcp_server": 330,
   "platform": 17,
   "skill": 74,
   "tool": 2
  },
  "protocols": {
   "a2a": {
-   "unknown": 973,
-   "not_found": 522,
-   "verified": 30,
-   "claimed": 10,
+   "unknown": 984,
+   "not_found": 527,
+   "verified": 27,
+   "claimed": 8,
    "invalid": 9
   },
   "mcp": {
-   "claimed": 449,
-   "not_found": 226,
+   "claimed": 460,
+   "not_found": 222,
    "invalid": 11,
-   "unknown": 858
+   "unknown": 862
   },
   "ard": {
    "unknown": 72,
-   "not_found": 512,
-   "verified": 925,
-   "invalid": 35
+   "not_found": 515,
+   "verified": 937,
+   "invalid": 31
   }
  },
  "domains": {
   "business": {
    "ranked": 100,
-   "discovered": 249
+   "discovered": 251
   },
   "finance": {
    "ranked": 100,
-   "discovered": 46
+   "discovered": 44
   },
   "healthcare": {
    "ranked": 100,
@@ -58,27 +58,27 @@
   },
   "regulatory": {
    "ranked": 100,
-   "discovered": 50
+   "discovered": 58
   },
   "technology": {
    "ranked": 100,
-   "discovered": 1164
+   "discovered": 1171
   },
   "cybersecurity": {
    "ranked": 100,
-   "discovered": 39
+   "discovered": 40
   },
   "sales": {
    "ranked": 100,
-   "discovered": 67
+   "discovered": 68
   },
   "legal": {
    "ranked": 100,
-   "discovered": 17
+   "discovered": 16
   },
   "data": {
    "ranked": 100,
-   "discovered": 225
+   "discovered": 224
   },
   "supply_chain": {
    "ranked": 100,
@@ -95,9 +95,9 @@
  },
  "identity_tiers": {
   "T1": 54,
-  "T2": 1164,
-  "T3": 278,
-  "T4": 44,
+  "T2": 1175,
+  "T3": 276,
+  "T4": 46,
   "T5": 4
  },
  "reports": {
@@ -114,55 +114,55 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:23:43Z",
-   "finished": "2026-12-15T00:23:43Z"
+   "started": "2026-12-21T14:08:22Z",
+   "finished": "2026-12-21T14:08:22Z"
   },
   "mcp_registry": {
    "source": "mcp_registry",
    "fetched": 200,
-   "produced": 19745,
-   "skipped": 255,
+   "produced": 19782,
+   "skipped": 218,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:23:43Z",
-   "finished": "2026-12-15T00:24:34Z"
+   "started": "2026-12-21T14:08:22Z",
+   "finished": "2026-12-21T14:09:16Z"
   },
   "huggingface": {
    "source": "huggingface",
    "fetched": 5,
-   "produced": 884,
-   "skipped": 763,
+   "produced": 891,
+   "skipped": 757,
    "errors": 1,
    "error_samples": [
     "https://huggingface.co/api/spaces?search=agentic&sort=likes&direction=-1&limit=500&full=true: response too large"
    ],
-   "started": "2026-12-15T00:24:34Z",
-   "finished": "2026-12-15T00:24:36Z"
+   "started": "2026-12-21T14:09:16Z",
+   "finished": "2026-12-21T14:09:17Z"
   },
   "github": {
    "source": "github",
-   "fetched": 119,
-   "produced": 10382,
+   "fetched": 122,
+   "produced": 10765,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:24:36Z",
-   "finished": "2026-12-15T00:32:27Z"
+   "started": "2026-12-21T14:09:17Z",
+   "finished": "2026-12-21T14:18:29Z"
   },
   "hygiene": {
    "source": "hygiene",
    "input": 915,
-   "kept": 772,
+   "kept": 773,
    "dropped": {
     "no description, license or homepage": 15,
-    "name marks it as a demo, sample, test or deprecated project": 13,
-    "no activity": 46,
-    "published by a hackathon, contest or course account": 69
+    "name marks it as a demo, sample, test or deprecated project": 12,
+    "no activity": 47,
+    "published by a hackathon, contest or course account": 68
    }
   },
   "dedup": {
-   "input": 772,
-   "output": 684,
+   "input": 773,
+   "output": 685,
    "merged": 88,
    "review_candidates": 9,
    "review_added": 0
@@ -174,23 +174,23 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:32:28Z",
-   "finished": "2026-12-15T00:32:49Z"
+   "started": "2026-12-21T14:18:30Z",
+   "finished": "2026-12-21T14:18:51Z"
   },
   "ard_web": {
    "source": "ard_web",
-   "fetched": 533,
-   "produced": 919,
+   "fetched": 536,
+   "produced": 930,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:32:49Z",
-   "finished": "2026-12-15T00:36:13Z"
+   "started": "2026-12-21T14:18:51Z",
+   "finished": "2026-12-21T14:22:34Z"
   },
   "protocol_claims": {
    "source": "protocol_claims",
    "curated": 4,
-   "self_description": 174
+   "self_description": 182
   },
   "fedramp": {
    "source": "fedramp",
@@ -199,9 +199,9 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:36:13Z",
-   "finished": "2026-12-15T00:38:27Z",
-   "inherited": 55
+   "started": "2026-12-21T14:22:34Z",
+   "finished": "2026-12-21T14:23:41Z",
+   "inherited": 54
   },
   "csa_star": {
    "source": "csa_star",
@@ -210,8 +210,8 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:38:27Z",
-   "finished": "2026-12-15T00:38:28Z"
+   "started": "2026-12-21T14:23:41Z",
+   "finished": "2026-12-21T14:23:42Z"
   },
   "curated": {
    "source": "curated",
@@ -220,53 +220,53 @@
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:38:28Z",
-   "finished": "2026-12-15T00:38:28Z"
+   "started": "2026-12-21T14:23:42Z",
+   "finished": "2026-12-21T14:23:42Z"
   },
   "vendor_claims": {
    "source": "vendor_trust_centers",
-   "fetched": 537,
-   "produced": 726,
+   "fetched": 539,
+   "produced": 711,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:38:28Z",
-   "finished": "2026-12-15T00:42:14Z"
+   "started": "2026-12-21T14:23:42Z",
+   "finished": "2026-12-21T14:27:49Z"
   },
   "errata": {
    "source": "errata",
    "retracted": 1
   },
   "compliance_review_added": {
-   "added": 7
+   "added": 2
   },
   "news": {
    "source": "news",
-   "fetched": 1544,
-   "produced": 537,
+   "fetched": 1555,
+   "produced": 548,
    "skipped": 0,
    "errors": 1,
    "error_samples": [
     "gdelt: GDELT unavailable (HTTP 429); skipped for the rest of the run"
    ],
-   "started": "2026-12-15T00:42:14Z",
-   "finished": "2026-12-15T01:03:23Z"
+   "started": "2026-12-21T14:27:50Z",
+   "finished": "2026-12-21T14:50:34Z"
   },
   "nvd": {
    "source": "nvd",
-   "fetched": 1326,
-   "produced": 1326,
+   "fetched": 1339,
+   "produced": 1339,
    "skipped": 0,
    "errors": 0,
    "error_samples": [],
-   "started": "2026-12-15T00:42:14Z",
-   "finished": "2026-12-15T01:03:23Z"
+   "started": "2026-12-21T14:27:50Z",
+   "finished": "2026-12-21T14:50:34Z"
   },
   "self_test_traces": {
    "source": "self_test",
-   "candidates": 990,
-   "appended": 32,
-   "unchanged": 958
+   "candidates": 994,
+   "appended": 28,
+   "unchanged": 966
   },
   "vendor_traces": {
    "source": "vendor_published",
@@ -277,13 +277,13 @@
   "traces": {
    "source": "traces",
    "curated": 10,
-   "stored": 1016,
+   "stored": 1017,
    "model_level": 0,
    "agents_with_traces": 10
   },
   "changelog": {
-   "events": 201,
-   "appended": 201
+   "events": 89,
+   "appended": 89
   }
  }
 }

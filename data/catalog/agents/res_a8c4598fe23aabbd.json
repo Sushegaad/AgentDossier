@@ -24,16 +24,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "Vendor-claimed (vendor page, 2026-12-15)",
+"display": "Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://cua.ai/privacy-policy",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "398fc5480edb711abed392507503338756e12489e166a9b192ea4191aa0e01e3",
+"next_check": "2026-12-28",
+"payload_hash": "ae81b5da95000ca6af844f2f7408e70319fdfab40a775e5000bfa70f4c46b797",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:40:10Z",
+"retrieved_at": "2026-12-21T14:25:31Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -50,7 +50,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.39,
+"adoption": 26.45,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -64,14 +64,14 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 65.2,
+"score": 65.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "data": {
 "components": {
-"adoption": 26.39,
+"adoption": 26.45,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -92,7 +92,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.39,
+"adoption": 26.45,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -106,7 +106,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 69.1,
+"score": 69.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -115,7 +115,7 @@
 "external_ids": {
 "github": "trycua/cua"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -137,47 +137,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "MIT",
 "name": "cua",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-15T00:23:00Z",
-"headline": "cua-driver-rs: v0.76.1",
+"date": "2026-12-21T06:09:03Z",
+"headline": "cua-driver-rs: v0.82.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# Cua Driver 0.76.1\n\n## Summary\n\nThis release includes 3 fixes.\n\n## Fixes\n\n- the KWin harness passes keep-groups only to Podman. ([#9626](https://github.com/trycua/cua/pull/9626)) reported by @riony.\n- launch_app starts apps from an SDK hos",
+"summary": "# Cua Driver 0.82.1\n\n## Summary\n\nThis release includes 1 fix.\n\n## Fixes\n\n- match the macOS Chromium consent sheet in any language. ([#9909](https://github.com/trycua/cua/pull/9909)) Thanks @Jin-Doh; reported by @tsuhha.\n\n## Contributors\n\nTh",
 "tag": "product_update",
-"url": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.1"
+"url": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.82.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-14T22:48:56Z",
-"headline": "cua SDK 0.31.27",
+"date": "2026-12-21T04:09:59Z",
+"headline": "cua-driver-rs: v0.82.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "cua SDK 0.31.27 release assets.",
+"summary": "# Cua Driver 0.82.0\n\n## Summary\n\nThis release adds 2 features and includes 1 fixes.\n\n## Features\n\n- attach to an approved existing Dia profile on macOS. ([#8955](https://github.com/trycua/cua/pull/8955)) Thanks @terra-alex.\n- remove depreca",
 "tag": "product_update",
-"url": "https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.27"
+"url": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.82.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:15Z",
+"checked_at": "2026-12-21T14:20:21Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:15Z",
+"checked_at": "2026-12-21T14:20:19Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:16Z",
+"checked_at": "2026-12-21T14:20:21Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -188,19 +188,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-01-31T15:02:49Z",
-"github_forks": 2677,
+"github_forks": 2786,
 "github_language": "Rust",
-"github_open_issues": 1684,
-"github_pushed_at": "2026-12-15T00:24:43Z",
-"github_stars": 35764,
+"github_open_issues": 1783,
+"github_pushed_at": "2026-12-21T14:08:58Z",
+"github_stars": 36660,
 "github_topic": "ai-agent",
 "homepage": "https://cua.ai"
 },
 "slug": "trycua-cua",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/trycua/cua"
 }

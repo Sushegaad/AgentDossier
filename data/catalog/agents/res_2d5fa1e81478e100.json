@@ -1,5 +1,5 @@
 {
-"canonical_url": "contextmode.ai",
+"canonical_url": "contextmode.ai/engine",
 "category": "Open-source project",
 "classification": {
 "matched": {
@@ -27,16 +27,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-15)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://contextmode.ai/security",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "a05c8c9c830d81e40555756fdf1d3352a3bd958219fbcdf381adac8197597882",
+"next_check": "2026-12-28",
+"payload_hash": "12af7f9984b74c8da553bc56afbb999c63fed7ba27797f0e2aa2fe360b61faef",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:40:07Z",
+"retrieved_at": "2026-12-21T14:25:28Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -53,7 +53,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.69,
+"adoption": 26.89,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -67,14 +67,14 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 69.0,
+"score": 69.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "data": {
 "components": {
-"adoption": 26.69,
+"adoption": 26.89,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -88,14 +88,14 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 71.0,
+"score": 71.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "technology": {
 "components": {
-"adoption": 26.69,
+"adoption": 26.89,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -109,7 +109,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 78.5,
+"score": 78.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -118,7 +118,7 @@
 "external_ids": {
 "github": "mksglu/context-mode"
 },
-"first_seen": "2026-12-15T00:29:57Z",
+"first_seen": "2026-12-21T14:15:28Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -134,7 +134,7 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 6,
+"cves": 8,
 "incidents": 0,
 "links": [
 {
@@ -172,55 +172,67 @@
 "kind": "cve",
 "title": "CVE-2026-147800",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147800"
+},
+{
+"date": "2026-12-15",
+"kind": "cve",
+"title": "CVE-2026-150231",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150231"
+},
+{
+"date": "2026-12-15",
+"kind": "cve",
+"title": "CVE-2026-150232",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150232"
 }
 ],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:29:57Z",
+"last_seen": "2026-12-21T14:15:28Z",
 "license": "Other",
 "name": "context-mode",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-13T21:39:42Z",
-"headline": "context-mode release v2.2.20",
+"date": "2026-12-21T04:56:30Z",
+"headline": "context-mode release v2.2.23",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Fixes\n- fix: the dead-project sweep reads other stores as they are and keeps stores in use by file time (#1457)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update w",
+"summary": "### Fixes\n- fix(search): indexing a path or URL again replaces its old text; unchanged is stored once (#1595)\n- fix(search): a token across the 4096-byte cut is indexed whole in the chunk title (#1596)\n- fix(store): an in-call or hook open",
 "tag": "product_update",
-"url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.20"
+"url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.23"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T20:21:48Z",
-"headline": "context-mode release v2.2.19",
+"date": "2026-12-18T22:09:26Z",
+"headline": "context-mode release v2.2.22",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Fixes\n- fix: the first ctx_* call replies before the index build, which runs after it (#1457)\n- fix: recall picks rows first and ranks units only with room and within the hook deadline (#1504)\n- fix: a claude plugin list killed at the b",
+"summary": "### Fixes\n- fix: with a live owner, retention still ages out and caps the rows of sessions no live host works in (#1559)\n- fix: a Pi or OMP host that refuses the ctx tools gets its output whole and its calls run, and the refusal is logged (",
 "tag": "product_update",
-"url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.19"
+"url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.22"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:12Z",
+"checked_at": "2026-12-21T14:20:17Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:11Z",
+"checked_at": "2026-12-21T14:20:16Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"evidence_url": "https://contextmode.ai",
+"evidence_url": "https://contextmode.ai/engine",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:34:13Z",
+"checked_at": "2026-12-21T14:20:18Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -232,27 +244,27 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:48:10Z",
-"cves": 6,
+"checked_at": "2026-12-21T14:35:05Z",
+"cves": 8,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-02-23T05:56:28Z",
-"github_forks": 2725,
+"github_forks": 2871,
 "github_language": "JavaScript",
-"github_open_issues": 36,
-"github_pushed_at": "2026-12-14T21:35:21Z",
-"github_stars": 40310,
+"github_open_issues": 39,
+"github_pushed_at": "2026-12-21T13:26:18Z",
+"github_stars": 43560,
 "github_topic": "mcp-server",
-"homepage": "https://contextmode.ai"
+"homepage": "https://contextmode.ai/engine"
 },
 "slug": "mksglu-context-mode",
 "sources": [
 {
-"payload_hash": "d8cec8372ab8862dfcd130d2472411fa75bab52d70979ffbb7e1e2741bced24f",
-"retrieved_at": "2026-12-15T00:29:57Z",
+"payload_hash": "5374539b65a2a9e895be7608cc95885e35fe47ad6acc3840e2f12acd9a170f63",
+"retrieved_at": "2026-12-21T14:15:28Z",
 "system": "github",
 "url": "https://github.com/mksglu/context-mode"
 }
@@ -290,6 +302,6 @@
 "traces": 5,
 "vendor_compliance": 4
 },
-"url": "https://contextmode.ai",
+"url": "https://contextmode.ai/engine",
 "vendor": "mksglu"
 }

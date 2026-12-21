@@ -13,7 +13,8 @@
 "trading"
 ],
 "technology": [
-"llm"
+"llm",
+"mcp"
 ]
 },
 "taxonomy_version": "sar-taxonomy-1.0"
@@ -26,13 +27,13 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 28.33,
+"adoption": 28.35,
 "docs": 7.0,
 "domain_fit": 56.4,
-"ecosystem": 2.1,
+"ecosystem": 6.6,
 "governance": null,
 "health": 20.0,
-"trust": 16.0
+"trust": 17.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.564,
@@ -40,7 +41,7 @@
 "governance_credited": {},
 "profile": "data",
 "rank": null,
-"score": 70.5,
+"score": 75.8,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -49,13 +50,13 @@
 },
 "finance": {
 "components": {
-"adoption": 28.33,
+"adoption": 28.35,
 "docs": 7.0,
 "domain_fit": 71.3,
-"ecosystem": 2.1,
+"ecosystem": 6.6,
 "governance": null,
 "health": 20.0,
-"trust": 16.0
+"trust": 17.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.713,
@@ -63,7 +64,7 @@
 "governance_credited": {},
 "profile": "regulated",
 "rank": null,
-"score": 59.3,
+"score": 63.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -72,21 +73,21 @@
 },
 "technology": {
 "components": {
-"adoption": 28.33,
+"adoption": 28.35,
 "docs": 7.0,
-"domain_fit": 34.0,
-"ecosystem": 2.1,
+"domain_fit": 56.4,
+"ecosystem": 6.6,
 "governance": null,
 "health": 20.0,
-"trust": 16.0
+"trust": 17.0
 },
 "components_version": "components-from-signals-1.0",
-"confidence": 0.34,
+"confidence": 0.564,
 "evidence_coverage": 1.0,
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 70.1,
+"score": 77.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -97,7 +98,7 @@
 "external_ids": {
 "github": "ZhuLinsen/daily_stock_analysis"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -119,10 +120,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "MIT",
 "name": "daily_stock_analysis",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-20T14:14:55Z",
+"headline": "daily_stock_analysis release v3.37.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## 发布亮点\n\n- **美股选股**覆盖 11 个行业，按 6 项因子评分，每个行业最多入选 2 只，并展示入选依据。\n- **标准个股分析**可参考同一股票近 30 天内最多 3 份报告的评分、建议和关键价位。报告还会展示近期已确认的 K 线形态。\n- **持仓页**记住上次选择的账户和成本口径。首页可按日期筛选全部历史报告。\n- **跨资产分析**可选用铜、黄金、白银和 WTI 原油期货行情。A 股收盘情绪快照支持按需生成 AI 解读，原评分不变。\n- **行情与信号*",
+"tag": "product_update",
+"url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-06T15:15:25Z",
@@ -133,35 +145,29 @@
 "summary": "## v3.36.0\n\n## 发布亮点\n\n- feat: 切换至零 LiteLLM 依赖的原生 4 协议 HTTPX 传输引擎，新增 Azure、Cohere、Vertex AI 直连及跨模型工具调用回退。\n- feat: 新增原生澳股（`.AX`）支持并扩至七大市场；富途扩展沪深与美股，新增 IBKR 持仓同步/导入、企微智能机器人与 Server酱 Max。\n- feat: 升级多端原生报告卡片渲染（Email、飞书 2.0、Telegram、企微），支持大盘结构化复盘、",
 "tag": "product_update",
 "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.36.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-16T13:21:05Z",
-"headline": "daily_stock_analysis release v3.35.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## v3.35.0\r\n\r\n## 发布亮点\r\n\r\n- feat: 新增台股大盘复盘与组合市场支持，接入可选 TickPlus A 股 / ETF 数据源和 x6.ai 模型渠道。\r\n- improve: Tushare 按接口隔离权限失败并回退备用源；基本面复用本轮行情，多 Agent 首阶段并行获取技术与资讯信息。\r\n- fix: 对齐实时行情交易日与历史比较基准，修正 Yahoo 除息日价格口径、韩股代码和韩文报告数据源名称回退。\r\n- fix: 完整报告表格支持长文本折",
-"tag": "product_update",
-"url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.35.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:31Z",
+"checked_at": "2026-12-21T14:20:36Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:30Z",
+"checked_at": "2026-12-21T14:20:35Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:32Z",
-"parser_version": "mcp-2025-06-18",
+"evidence_url": "https://dsa.zhulinsen.tech",
+"note": "named in the resource's own tags",
+"probe": {
+"checked_at": "2026-12-21T14:20:37Z",
 "status": "not_found"
+},
+"source": "self_description",
+"status": "claimed"
 }
 },
 "publisher_domain": "dsa.zhulinsen.tech",
@@ -169,7 +175,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:47:45Z",
+"checked_at": "2026-12-21T14:34:26Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -177,19 +183,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-01-10T06:43:20Z",
-"github_forks": 60034,
+"github_forks": 60268,
 "github_language": "Python",
-"github_open_issues": 47,
-"github_pushed_at": "2026-12-13T15:44:59Z",
-"github_stars": 77343,
+"github_open_issues": 58,
+"github_pushed_at": "2026-12-21T13:59:03Z",
+"github_stars": 77919,
 "github_topic": "ai-agent",
 "homepage": "https://dsa.zhulinsen.tech"
 },
 "slug": "zhulinsen-daily-stock-analysis",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
 }
@@ -198,10 +204,18 @@
 "a-stock",
 "ai-agent",
 "aigc",
+"desktop-app",
+"electron",
+"equity-research",
+"hk-stock",
 "llm",
+"mcp",
 "quant",
 "quantitative-finance",
-"quantitative-trading"
+"quantitative-trading",
+"stock-analysis",
+"taiwan-stock",
+"us-stock"
 ],
 "tenant": null,
 "traces": [],
@@ -209,7 +223,7 @@
 "compliance": 5,
 "identity": 3,
 "issues": 1,
-"protocols": 5,
+"protocols": 3,
 "security": 1,
 "traces": 5,
 "vendor_compliance": null

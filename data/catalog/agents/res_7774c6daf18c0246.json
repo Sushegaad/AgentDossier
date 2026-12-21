@@ -298,7 +298,7 @@
 "external_ids": {
 "github": "aaif-goose/goose"
 },
-"first_seen": "2026-12-15T00:23:43Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -320,13 +320,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "Apache-2.0",
 "merged_ids": [
 "res_b980b1e6cdce5cd2"
 ],
 "name": "Goose",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-17T17:58:54Z",
+"headline": "goose release v1.64.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## ✨ Features\n\n- Pass the tool result and the error to PostToolUse hooks [#13624](https://github.com/aaif-goose/goose/pull/13624)\n- One provider list backed by the models.dev catalog [#14122](https://github.com/aaif-goose/goose/pull/14122)",
+"tag": "product_update",
+"url": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-10T16:52:13Z",
@@ -337,28 +348,17 @@
 "summary": "## 🐛 **Bug Fixes**\n\n- Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)\n- Avoid reloading ancestor hints [#13223](https://github.com/aaif-goose/goose/pull/13223)",
 "tag": "product_update",
 "url": "https://github.com/aaif-goose/goose/releases/tag/v1.63.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-04T18:39:36Z",
-"headline": "goose release v1.62.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## ✨ Features\n\n- Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)\n- Show verified elicitation requester in desktop [#13922](https://github.com/aaif-goose/goose/pull/13922)\n- Reuse existing",
-"tag": "product_update",
-"url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:44Z",
+"checked_at": "2026-12-21T14:20:50Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:43Z",
+"checked_at": "2026-12-21T14:20:49Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -366,7 +366,7 @@
 "evidence_url": "https://github.com/block/goose",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:34:45Z",
+"checked_at": "2026-12-21T14:20:50Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -392,11 +392,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-08-23T19:03:36Z",
-"github_forks": 6784,
+"github_forks": 6825,
 "github_language": "Rust",
 "github_open_issues": 657,
-"github_pushed_at": "2026-12-15T00:30:12Z",
-"github_stars": 57678,
+"github_pushed_at": "2026-12-19T12:20:03Z",
+"github_stars": 57979,
 "github_topic": "ai-agents",
 "homepage": "https://goose-docs.ai/",
 "observed_popularity": "Not captured",
@@ -413,13 +413,13 @@
 "sources": [
 {
 "payload_hash": "9641a1b2083edac4e20c647017e0f00883c2648d87ad44053410799eafd33f75",
-"retrieved_at": "2026-12-15T00:23:43Z",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "seed_xlsx",
 "url": "https://github.com/block/goose"
 },
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/aaif-goose/goose"
 }

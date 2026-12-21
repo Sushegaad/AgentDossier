@@ -26,7 +26,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.64,
+"adoption": 23.66,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -49,7 +49,7 @@
 },
 "data": {
 "components": {
-"adoption": 23.64,
+"adoption": 23.66,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -72,7 +72,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.64,
+"adoption": 23.66,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -97,7 +97,7 @@
 "external_ids": {
 "github": "EKKOLearnAI/ekko-studio"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -144,47 +144,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "Other",
 "name": "ekko-studio",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T05:35:07Z",
-"headline": "ekko-studio: Ekko Studio v0.8.44",
+"date": "2026-12-19T05:30:20Z",
+"headline": "ekko-studio: Ekko Studio v0.8.47",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- 工作流中的每个 Hermes 节点可以选择有权访问的 Profile，并使用该 Profile 的模型和技能；未选择时继承工作流的 Profile。运行记录会保留所用选择。 (#4038)\n- 桌面端设备列表会检查 Tailscale 设备上的 Studio 是否可用，并在服务无法访问时更新状态和打开按钮。 (#4030)\n- Hermes 不可用时，性能页和 Profile 状态不再误报 Bridge 连接错误，并禁用无效的 Profile 或 Gateway 重启操作",
+"summary": "- 在聊天、附件、工作流和文件面板中预览图片时，可以右键下载，保存后仍可继续查看大图。 (#4062)\n- 桌面端运行 Hermes 时，Python 不再把字节码缓存写入已签名的应用资源目录。 (#4070)\n- 在侧栏切换 Profile 后，新聊天和会话列表会使用当前选择，旧会话链接和已保存的表单不会带入上一个 Profile 的模型或手动凭证。 (#4073)\n- 桌面端可为每台 Studio 设备设置自动登录。本机超级管理员可让 AI 浏览已连接设备的会话，并把所选",
 "tag": "product_update",
-"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.44"
+"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.47"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T10:44:05Z",
-"headline": "ekko-studio: Ekko Studio v0.8.43",
+"date": "2026-12-16T05:22:19Z",
+"headline": "ekko-studio: Ekko Studio v0.8.46",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- 桌面端的「设备连接 → Studio」会同时列出已保存的设备和通过 Tailscale 发现的设备。可以在独立窗口并排使用多个 Studio，再次打开同一设备会回到原窗口。本地超级管理员可启用内置 Tailscale，无需另装 VPN 客户端。 (#4027)\n- 在侧栏账号菜单登录 EkkoCloud 并核对浏览器确认码后，即可查看 App 使用权、云端服务状态和适用的到期日期。权益暂时无法加载时，可以直接重试。 (#4019, #4024)\n- 在配套手机 App 的",
+"summary": "- 单聊消息队列支持在兼容 Agent 的工具执行完毕后安全插入纯文本，也可选择立即中断插入。队列图标和状态提示已改进；AGY 需 1.5.31 且运行时 Hook 就绪。 (#4055, #4056, #4058)\n- Bot 补充任务建议时会优先尝试安全插入；任务详情也支持手动安全插入。不支持或明确拒收时消息继续排队，送达情况不明时不会自动重发。 (#4059)\n- 已配对的设备所有者可通过 App 浏览器访问电脑本机回环地址的任意有效 TCP 端口，包括仅限本机访问且没",
 "tag": "product_update",
-"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.43"
+"url": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.46"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:35Z",
+"checked_at": "2026-12-21T14:20:45Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:32Z",
+"checked_at": "2026-12-21T14:20:37Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:36Z",
+"checked_at": "2026-12-21T14:20:46Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -194,7 +194,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:49:36Z",
+"checked_at": "2026-12-21T14:37:03Z",
 "cves": 4,
 "source": "nvd",
 "tier": 1
@@ -202,19 +202,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-11T07:38:18Z",
-"github_forks": 1486,
+"github_forks": 1488,
 "github_language": "TypeScript",
-"github_open_issues": 615,
-"github_pushed_at": "2026-12-14T14:11:23Z",
-"github_stars": 12000,
+"github_open_issues": 640,
+"github_pushed_at": "2026-12-21T08:51:51Z",
+"github_stars": 12064,
 "github_topic": "ai-agent",
 "homepage": "https://ekkostudio.xyz"
 },
 "slug": "ekkolearnai-ekko-studio",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/EKKOLearnAI/ekko-studio"
 }

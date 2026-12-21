@@ -1,0 +1,226 @@
+{
+"canonical_url": "rakazo.com/blog/enterprise-controls.md",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"business": [
+"enterprise"
+],
+"regulatory": [
+"controls"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [
+{
+"certificate_id": null,
+"covers_resource": "unknown",
+"credited": true,
+"detail": {
+"pages_visited": 5
+},
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
+"evidence_url": "https://rakazo.com/",
+"framework": "gdpr",
+"issued": null,
+"issuer": null,
+"match_confidence": 1.0,
+"next_check": "2026-12-28",
+"payload_hash": "c872dac84a149b20f9ba7d447f303c68c37d11ed63d7f6bd017653115d0ef65f",
+"period_end": null,
+"retrieved_at": "2026-12-21T14:27:11Z",
+"review_reason": "framework named on the vendor's own page",
+"reviewer": null,
+"scope": "entity",
+"source": "vendor_trust_centers",
+"status": "active",
+"tier": 4,
+"valid_until": null,
+"variant": "DPA_AVAILABLE"
+}
+],
+"deployment": null,
+"description": "Manage who joins your team, which models agents use and what they can do with shared tools. See connected apps across your organization in Rakazo.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": 0.0,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.556,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 28.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+},
+"regulatory": {
+"components": {
+"adoption": null,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 4.0,
+"governance": 0.0,
+"health": null,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.75,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 33.0,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:rakazo.com:blog:enterprise-controls"
+},
+"first_seen": "2026-12-21T14:22:11Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_7315a090c93af72b",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-21T14:22:11Z",
+"license": null,
+"name": "Introducing enterprise controls for Rakazo agents",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-16T00:00:00+00:00",
+"headline": "Introducing enterprise controls for Rakazo agents",
+"kind": "vendor",
+"link_confidence": 0.95,
+"outlet": "rakazo.com (vendor)",
+"summary": "Manage who joins your team, which models agents use and what they can do with shared tools. See connected apps across your organization in Rakazo.",
+"tag": "launch",
+"url": "https://rakazo.com/blog/enterprise-controls/"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:rakazo.com:blog:enterprise-controls",
+"manifest_url": "https://rakazo.com/.well-known/ai-catalog.json",
+"media_type": "text/markdown",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"status": "unknown"
+}
+},
+"publisher_domain": "rakazo.com",
+"representative_queries": [],
+"resource_type": "agent",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-21T14:49:26Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "rakazo-com-introducing-enterprise-controls-for-rakazo-agents",
+"sources": [
+{
+"payload_hash": "5332f02eb9741af00814e666af45c3278167a1906e23fdf68c5b788670b3e7d7",
+"retrieved_at": "2026-12-21T14:22:11Z",
+"system": "ard",
+"url": "https://rakazo.com/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_7315a090c93af72b_a5c55856",
+"checked_on": null,
+"date": "2026-12-21",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_7315a090c93af72b_a5c55856",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:106b6d0ca6d642391a7bbcb79e962b45c4fc3a1e01ac1be501184e97d358d3f8",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of Introducing enterprise controls for Rakazo agents's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_7315a090c93af72b_a5c55856/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 5,
+"vendor_compliance": 4
+},
+"url": "https://rakazo.com/blog/enterprise-controls.md",
+"vendor": "rakazo.com"
+}

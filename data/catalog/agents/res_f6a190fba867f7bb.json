@@ -20,16 +20,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-15)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://openworklabs.com/privacy",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "25a3e3e7c265b6ea85fab861bec44caa82b1c354978695be65ad2e3b9b69a2db",
+"next_check": "2026-12-28",
+"payload_hash": "1ff8a8dab96d2d36be72a7049e78b66c756d6406575c83beb4013afd33e64873",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:41:29Z",
+"retrieved_at": "2026-12-21T14:26:59Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -46,16 +46,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "ISO 27001: Vendor-claimed (vendor page, 2026-12-15)",
+"display": "ISO 27001: Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://trust.openworklabs.com/",
 "framework": "iso27001",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "9bd3d03f101a98bf58c991f8698a06c8023fd8903dce0ad3dcd5516cf265817c",
+"next_check": "2026-12-28",
+"payload_hash": "bdaf8c4a37257bbad8d41293a2cab02abf7fae75f321e2c03554b1a6e274ec48",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:41:29Z",
+"retrieved_at": "2026-12-21T14:26:59Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -72,16 +72,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type I: Vendor-claimed (vendor page, 2026-12-15)",
+"display": "SOC 2 Type I: Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://trust.openworklabs.com/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "9bd3d03f101a98bf58c991f8698a06c8023fd8903dce0ad3dcd5516cf265817c",
+"next_check": "2026-12-28",
+"payload_hash": "bdaf8c4a37257bbad8d41293a2cab02abf7fae75f321e2c03554b1a6e274ec48",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:41:29Z",
+"retrieved_at": "2026-12-21T14:26:59Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -98,16 +98,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-15)",
+"display": "SOC 2 Type II: Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://openworklabs.com/",
 "framework": "soc2",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "07fc4e486c5f938e17a45f8ca81d7e0ad7a5a16d2e23bb24e8ccd17a5b8565f6",
+"next_check": "2026-12-28",
+"payload_hash": "9f3084c9011d7d9590cbd7888c3857498987aba1bd96d2503a376c2eb44b846e",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:41:29Z",
+"retrieved_at": "2026-12-21T14:26:59Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -147,7 +147,7 @@
 "external_ids": {
 "github": "different-ai/openwork"
 },
-"first_seen": "2026-12-15T00:24:42Z",
+"first_seen": "2026-12-21T14:09:25Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -169,13 +169,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "Other",
 "merged_ids": [
 "res_f6a190fba867f7bb"
 ],
 "name": "openwork",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-15T18:34:14Z",
+"headline": "OpenWork v0.18.81",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## Keep your tools up to date after a connection drops\n\n- **Desktop refreshes your tools after a disconnect.** If a server restarts while you’re working, the new engine reconnects to tool updates automatically. It picks up changes made whil",
+"tag": "product_update",
+"url": "https://github.com/different-ai/openwork/releases/tag/v0.18.81"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-14T21:00:43Z",
@@ -186,28 +197,17 @@
 "summary": "## Visual Office previews, smoother chat, and more self-hosted features by default\n\n- **Word and PowerPoint files render visually beside chat.** Opening a `.docx` or `.pptx` workspace file in the side panel now displays formatted pages and",
 "tag": "product_update",
 "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.80"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-10T01:34:03Z",
-"headline": "OpenWork v0.18.79",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## What's new\n\nOpenWork v0.18.79 desktop release.\n\n- Public artifacts use the openwork-* naming convention.\n- Cloud artifacts use openwork-cloud-* and require sign-in without enterprise activation.\n- Enterprise artifacts use openwork-enterp",
-"tag": "product_update",
-"url": "https://github.com/different-ai/openwork/releases/tag/v0.18.79"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:35:24Z",
+"checked_at": "2026-12-21T14:21:32Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:35:23Z",
+"checked_at": "2026-12-21T14:21:31Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -216,7 +216,7 @@
 "note": "named in the resource's own tags",
 "probe": {
 "card_url": "https://openworklabs.com/.well-known/mcp.json",
-"checked_at": "2026-12-15T00:35:25Z",
+"checked_at": "2026-12-21T14:21:33Z",
 "status": "invalid"
 },
 "source": "self_description",
@@ -228,7 +228,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:48:44Z",
+"checked_at": "2026-12-21T14:36:09Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -236,19 +236,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-01-14T01:39:31Z",
-"github_forks": 2541,
+"github_forks": 2556,
 "github_language": "TypeScript",
-"github_open_issues": 449,
-"github_pushed_at": "2026-12-15T00:17:12Z",
-"github_stars": 24777,
+"github_open_issues": 481,
+"github_pushed_at": "2026-12-21T14:01:36Z",
+"github_stars": 24840,
 "github_topic": "ai-agents",
 "homepage": "https://openworklabs.com"
 },
 "slug": "different-ai-openwork",
 "sources": [
 {
-"payload_hash": "790407da6282a37c8c07acd403ccddc281b0fbff014a2cff770380e9b524e9f9",
-"retrieved_at": "2026-12-15T00:24:42Z",
+"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
+"retrieved_at": "2026-12-21T14:09:25Z",
 "system": "github",
 "url": "https://github.com/different-ai/openwork"
 }

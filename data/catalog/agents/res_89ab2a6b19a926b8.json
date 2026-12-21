@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 29.9,
+"adoption": 29.92,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 1.5,
@@ -32,7 +32,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 73.3,
+"score": 73.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "garrytan/gstack"
 },
-"first_seen": "2026-12-15T00:24:38Z",
+"first_seen": "2026-12-21T14:09:20Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,31 +65,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "MIT",
 "name": "gstack",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T23:53:25Z",
-"headline": "gstack v1.111.7.0",
+"date": "2026-12-18T21:24:00Z",
+"headline": "gstack v1.113.1.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## gstack v1.111.7.0\n\n### What's new\n\n- Accept carried review passes bound to the current tree: Allow review eligibility checks to accept a review pass bound to either the current tree or the verified carried tree after clean plain-docs or",
+"summary": "## gstack v1.113.1.0 (regression release)\n\n**Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carr",
 "tag": "product_update",
-"url": "https://github.com/garrytan/gstack/releases/tag/v1.111.7.0"
+"url": "https://github.com/garrytan/gstack/releases/tag/v1.113.1.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T23:52:00Z",
-"headline": "gstack v1.111.2.0",
+"date": "2026-12-18T02:03:50Z",
+"headline": "gstack v1.113.0.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## gstack v1.111.2.0 (hotfix release)\n\n### What's new\n\n- Scoped `/gstack-ship` outside-voice briefs for docs-only diffs and added a fail-closed pre-dispatch incompatibility stop path. ([#5376](https://github.com/garrytan/gstack/pull/5376))",
+"summary": "## gstack v1.113.0.0\n\n### What's new\n\n- Retired the one-off `measure-journal-read.yml` workflow and redundant `pr-title-sync.yml` workflow while keeping `bin/gstack-pr-title-rewrite.sh` and `crew/scripts/measure-journal-read.ts` intact. ([#",
 "tag": "product_update",
-"url": "https://github.com/garrytan/gstack/releases/tag/v1.111.2.0"
+"url": "https://github.com/garrytan/gstack/releases/tag/v1.113.0.0"
 }
 ],
 "news_checked": true,
@@ -113,19 +113,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-11T21:22:45Z",
-"github_forks": 21391,
+"github_forks": 21488,
 "github_language": "TypeScript",
-"github_open_issues": 59,
-"github_pushed_at": "2026-12-15T00:17:15Z",
-"github_stars": 144041,
+"github_open_issues": 71,
+"github_pushed_at": "2026-12-21T13:59:21Z",
+"github_stars": 145223,
 "github_topic": "ai-agents",
 "homepage": null
 },
 "slug": "garrytan-gstack",
 "sources": [
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/garrytan/gstack"
 }

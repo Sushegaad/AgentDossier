@@ -11,16 +11,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "Vendor-claimed (vendor page, 2026-12-15)",
+"display": "Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://docs.composio.dev/docs/security/vendor-security-review",
 "framework": "fedramp",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "c08a5a06b89153622a3d1c21b381290834c84050dd3f3aa9632009121f5f71f1",
+"next_check": "2026-12-28",
+"payload_hash": "b59dfd74d4c5e4e93bb872e7e73fe3567fa0cb3c3fc3d4dba6a9c92e533214a7",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:40:21Z",
+"retrieved_at": "2026-12-21T14:25:43Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -37,16 +37,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-15)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
 "evidence_url": "https://docs.composio.dev/docs/security/overview",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
-"payload_hash": "9f988dab54f05f116bd43217bcf02cd094dd608f1d4d5b1277b82901ecdf5e5a",
+"next_check": "2026-12-28",
+"payload_hash": "54be083e63f0dddfc47f21b3387761c86c09dcb18caca93808fc9b755b921301",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:40:21Z",
+"retrieved_at": "2026-12-21T14:25:43Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -113,7 +113,7 @@
 "external_ids": {
 "github": "ComposioHQ/composio"
 },
-"first_seen": "2026-12-15T00:23:43Z",
+"first_seen": "2026-12-21T14:08:22Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -196,7 +196,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "Apache-2.0",
 "merged_ids": [
 "res_46affc1a027cd9da"
@@ -205,36 +205,36 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T21:47:55Z",
-"headline": "composio release 0.14.1",
+"date": "2026-12-21T11:09:15Z",
+"headline": "composio: CLI Beta @composio/cli@0.6.10-beta.655",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Patch Changes\n\n- Updated dependencies [f664bb0]\n- Updated dependencies [4937355]\n- Updated dependencies [2091be8]\n  - @composio/core@0.35.0",
+"summary": "## What's Changed\n* docs: document managed app rate limits by @shashwatsnghcomposio in https://github.com/ComposioHQ/composio/pull/5767\n* docs: add rate limits section to Instant Tools by @shashwatsnghcomposio in https://github.com/Composio",
 "tag": "product_update",
-"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/vercel%400.14.1"
+"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/cli%400.6.10-beta.655"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-14T21:47:53Z",
-"headline": "composio release 0.3.1",
+"date": "2026-12-20T23:50:21Z",
+"headline": "composio: CLI @composio/cli@0.6.9",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Patch Changes\n\n- Updated dependencies [f664bb0]\n- Updated dependencies [4937355]\n- Updated dependencies [2091be8]\n  - @composio/core@0.35.0",
+"summary": "## What's Changed\n* docs: update toolkits, API spec, and meta tools data by @sdkrelease[bot] in https://github.com/ComposioHQ/composio/pull/5859\n* docs: update guides for SDK changes by @sdkrelease[bot] in https://github.com/ComposioHQ/comp",
 "tag": "product_update",
-"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/typesafe%400.3.1"
+"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/cli%400.6.9"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:27Z",
+"checked_at": "2026-12-21T14:20:32Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:26Z",
+"checked_at": "2026-12-21T14:20:31Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -242,7 +242,7 @@
 "evidence_url": "https://github.com/ComposioHQ/composio",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-15T00:34:27Z",
+"checked_at": "2026-12-21T14:20:33Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -254,7 +254,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:43:52Z",
+"checked_at": "2026-12-21T14:29:51Z",
 "cves": 13,
 "source": "nvd",
 "tier": 1
@@ -275,11 +275,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-02-23T13:58:27Z",
-"github_forks": 5040,
+"github_forks": 5053,
 "github_language": "TypeScript",
-"github_open_issues": 153,
-"github_pushed_at": "2026-12-15T00:06:57Z",
-"github_stars": 31603,
+"github_open_issues": 155,
+"github_pushed_at": "2026-12-21T13:14:36Z",
+"github_stars": 31697,
 "github_topic": "ai-agents",
 "homepage": "https://docs.composio.dev",
 "observed_popularity": "Not captured",
@@ -295,13 +295,13 @@
 "sources": [
 {
 "payload_hash": "437a4f7602ed2d97d35fbf01e0d776a176d1df76e8b63ac0c3134989f55866ef",
-"retrieved_at": "2026-12-15T00:23:43Z",
+"retrieved_at": "2026-12-21T14:08:22Z",
 "system": "seed_xlsx",
 "url": "https://github.com/ComposioHQ/composio"
 },
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/ComposioHQ/composio"
 }

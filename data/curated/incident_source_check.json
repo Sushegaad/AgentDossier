@@ -1,13 +1,13 @@
 {
   "version": "incident-source-check-1.0",
-  "checked_on": "2026-12-15",
-  "incidents_checked": 32,
-  "sources_checked": 51,
+  "checked_on": "2026-12-21",
+  "incidents_checked": 33,
+  "sources_checked": 52,
   "summary": {
     "ok": 42,
     "moved": 0,
     "gone": 1,
-    "unverified": 8,
+    "unverified": 9,
     "error": 0
   },
   "needs_attention": [
@@ -97,8 +97,10 @@
       },
       {
         "url": "https://www.radware.com/blog/threat-intelligence/shadowleak/",
-        "status": "ok",
-        "http": 200
+        "status": "unverified",
+        "http": 200,
+        "final_url": "http://validate.perfdrive.com/?ssa=e428cb59-fcc5-4038-839a-fbd67913f75b&ssb=00582284071&ssc=https%3A%2F%2Fwww.radware.com%2Fblog%2Fthreat-intelligence%2Fshadowleak%2F&ssi=531ac345-bsff-419f-b3bc-53049dd349df&ssk=support@shieldsquare.com&ssm=08729193848066040100060814416493&ssn=03b334524a738b568394aab355593d419abe187a44c4-e4ef-4502-89e030&sso=f8c57b56-2b7b0f79dcc15ff84b2fe5b8acb3ae635a5a74cc3733ca91&ssp=31576005371797804837179783780788084&ssq=17145816472204069599764722038376182700503&ssr=NC4xNTAuMTk3LjEyMw==&sst=AgentDossier/1.0.0%20(+https://github.com/Sushegaad/AgentDossier;%20metadata-only%20discovery)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxODdhNDRjNC1lNGVmLTQ1MDItOGI1Ni0yYjdiMGY3OWRjYzExLTE3OTc4NjQ3MjI1OTgwLTAwNjc3MjBiNTk0NDIzMTg4OTAxMCIsInV6bXgiOiI3ZmMwMDAzNmZmMzE5Zi05ZGY4LTRlNDAtOGQ1My00MzM2ZmRiNjUwMTMxLTE3OTc4NjQ3MjI1OTcwLTAxMzQwMDFhY2I3ZDgwYWQxM2UxMCIsInJkIjoicmFkd2FyZS5jb20ifQ==",
+        "error": "bot-protection challenge page"
       }
     ],
     "TR-2026-011": [
@@ -338,6 +340,13 @@
       },
       {
         "url": "https://thehackernews.com/2026/07/openai-agent-used-exposed-credentials.html",
+        "status": "ok",
+        "http": 200
+      }
+    ],
+    "TR-2026-039": [
+      {
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
         "status": "ok",
         "http": 200
       }

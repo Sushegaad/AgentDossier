@@ -70,7 +70,7 @@
 "external_ids": {
 "github": "zeroclaw-labs/zeroclaw"
 },
-"first_seen": "2026-12-15T00:32:08Z",
+"first_seen": "2026-12-21T14:18:10Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -86,7 +86,7 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 1,
+"cves": 2,
 "incidents": 0,
 "links": [
 {
@@ -94,12 +94,18 @@
 "kind": "cve",
 "title": "CVE-2026-101885",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101885"
+},
+{
+"date": "2026-12-20",
+"kind": "cve",
+"title": "CVE-2026-91977",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91977"
 }
 ],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:32:08Z",
+"last_seen": "2026-12-21T14:18:10Z",
 "license": "Apache-2.0",
 "name": "zeroclaw",
 "news": [
@@ -129,17 +135,17 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:36:11Z",
+"checked_at": "2026-12-21T14:22:21Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:36:09Z",
+"checked_at": "2026-12-21T14:22:18Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:36:11Z",
+"checked_at": "2026-12-21T14:22:22Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -149,27 +155,27 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:48:20Z",
-"cves": 1,
+"checked_at": "2026-12-21T14:35:44Z",
+"cves": 2,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-02-13T08:56:04Z",
-"github_forks": 5094,
+"github_forks": 5105,
 "github_language": "Rust",
-"github_open_issues": 1338,
-"github_pushed_at": "2026-12-14T19:33:19Z",
-"github_stars": 33776,
+"github_open_issues": 1125,
+"github_pushed_at": "2026-12-21T10:09:17Z",
+"github_stars": 33857,
 "github_topic": "agentic",
 "homepage": "https://www.zeroclaw.com/"
 },
 "slug": "zeroclaw-labs-zeroclaw",
 "sources": [
 {
-"payload_hash": "5f8cf0e071e6096e98106893af611633f25c3b09201ed5d8d567b2664fa0ee22",
-"retrieved_at": "2026-12-15T00:32:08Z",
+"payload_hash": "82e0d38569a8e82b19e52a1a14535d92024251c7c561734fa2e87348ed11a71a",
+"retrieved_at": "2026-12-21T14:18:10Z",
 "system": "github",
 "url": "https://github.com/zeroclaw-labs/zeroclaw"
 }

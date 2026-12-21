@@ -26,16 +26,16 @@
 "fedramp_status": "FedRAMP Authorized",
 "impact_level": "High"
 },
-"display": "FedRAMP High: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-15)",
+"display": "FedRAMP High: FedRAMP Authorized (FedRAMP Marketplace, 2026-12-21)",
 "evidence_url": "https://marketplace.fedramp.gov/products/F1206081364",
 "framework": "fedramp",
 "issued": "2021-10-28",
 "issuer": "JAB / 3PAO Coalfire Systems, Inc.",
 "match_confidence": 1.0,
-"next_check": "2026-12-22",
+"next_check": "2026-12-28",
 "payload_hash": "1a6ddb44e526a42b57a26d5b8c719ca6a836347034e9fccd25550c59d0f34976",
 "period_end": null,
-"retrieved_at": "2026-12-15T00:37:01Z",
+"retrieved_at": "2026-12-21T14:22:58Z",
 "review_reason": "vendor authorization for Google Workspace; entity 1.00",
 "reviewer": null,
 "scope": "entity",
@@ -52,7 +52,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 25.7,
+"adoption": 25.76,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 3.0,
@@ -75,7 +75,7 @@
 "external_ids": {
 "github": "google/elephant-goldfish-model"
 },
-"first_seen": "2026-12-15T00:24:38Z",
+"first_seen": "2026-12-21T14:09:20Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -97,7 +97,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "Apache-2.0",
 "name": "elephant-goldfish-model",
 "news": [
@@ -140,17 +140,17 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:33Z",
+"checked_at": "2026-12-21T14:20:38Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:32Z",
+"checked_at": "2026-12-21T14:20:37Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:33Z",
+"checked_at": "2026-12-21T14:20:38Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -160,7 +160,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:48:38Z",
+"checked_at": "2026-12-21T14:36:00Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -168,19 +168,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-09-13T16:31:06Z",
-"github_forks": 2027,
+"github_forks": 2070,
 "github_language": "Python",
-"github_open_issues": 132,
-"github_pushed_at": "2026-12-15T00:20:43Z",
-"github_stars": 27178,
+"github_open_issues": 137,
+"github_pushed_at": "2026-12-20T13:32:47Z",
+"github_stars": 27804,
 "github_topic": "ai-agents",
 "homepage": "https://egm.dev"
 },
 "slug": "google-elephant-goldfish-model",
 "sources": [
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/google/elephant-goldfish-model"
 }

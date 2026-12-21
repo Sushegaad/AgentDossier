@@ -29,7 +29,7 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 23.74,
+"adoption": 23.77,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -52,7 +52,7 @@
 },
 "finance": {
 "components": {
-"adoption": 23.74,
+"adoption": 23.77,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 3.0,
@@ -75,7 +75,7 @@
 },
 "technology": {
 "components": {
-"adoption": 23.74,
+"adoption": 23.77,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -100,7 +100,7 @@
 "external_ids": {
 "github": "simonlin1212/a-stock-data"
 },
-"first_seen": "2026-12-15T00:27:36Z",
+"first_seen": "2026-12-21T14:12:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -122,10 +122,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:27:36Z",
+"last_seen": "2026-12-21T14:12:44Z",
 "license": "Apache-2.0",
 "name": "a-stock-data",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-18T15:13:33Z",
+"headline": "a-stock-data release v3.11.2",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "- 修 §1.6 `apply_adjust()` 遇到 `20220112` 这种 8 位日期会套上未来的复权因子：原来按字符串比日期，`\"20220112\"` 排在 `\"2022-01-14\"` 后面。例：纳指 ETF（513100）2022-01-12 前复权收盘应为 1.0384，日期写成 `20220112` 时旧版给 5.192。**自己拼 K 线、日期写成 8 位数字的请更新。** 感谢 @cgn2shs（#68）。\n- 日期只认 `YYYY-MM-DD` 开头",
+"tag": "product_update",
+"url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.11.2"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-14T14:20:54Z",
@@ -136,17 +147,6 @@
 "summary": "- 修 `tencent_kline(adjust='hfq')` 最近一个交易日的价格出错（v3.9.0 起就有）：腾讯旧接口会把缓存的历史和当天实时价拼在一起。例：宁德时代 12 月 14 日后复权收盘应为 414.04，旧版给 207.84。**用过后复权算收益率的请更新。** 前复权的最新价不受影响。\n- 日 / 周 / 月线改走腾讯新接口，多返回 `amount`（成交额）和 `turnover_rate_pct`（换手率）两列，放在最后，原有列不变。\n- 亏损公司",
 "tag": "product_update",
 "url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.11.1"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-14T12:23:07Z",
-"headline": "a-stock-data release v3.11.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "15→16 层，87→106 个能力入口（主入口 82→94，备胎 5→12），34→37 个来源。全部零鉴权，没有新增依赖，原有函数的返回值不变。\n\n### 新增主入口（12 个）\n\n| 位置 | 函数 | 内容 |\n|---|---|---|\n| §1.8 | `market_snapshot(board)` | 沪深北全部 A 股实时快照：价、涨跌幅、PE、PB、市值、换手、主力净流入、是否停牌；约 35 页、7~10 秒。盘中翻页时名次会变：相邻两页重叠、按代码去重，",
-"tag": "product_update",
-"url": "https://github.com/simonlin1212/a-stock-data/releases/tag/v3.11.0"
 }
 ],
 "news_checked": true,
@@ -169,7 +169,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:49:34Z",
+"checked_at": "2026-12-21T14:36:58Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -177,19 +177,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-05-11T01:08:15Z",
-"github_forks": 2241,
+"github_forks": 2263,
 "github_language": "Python",
-"github_open_issues": 0,
-"github_pushed_at": "2026-12-14T14:20:51Z",
-"github_stars": 12496,
+"github_open_issues": 1,
+"github_pushed_at": "2026-12-18T15:13:30Z",
+"github_stars": 12641,
 "github_topic": "ai-agent",
 "homepage": null
 },
 "slug": "simonlin1212-a-stock-data",
 "sources": [
 {
-"payload_hash": "0a2cad1243ade5d601bac3ff320f474292ab269732451767436aca9b331160a3",
-"retrieved_at": "2026-12-15T00:27:36Z",
+"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
+"retrieved_at": "2026-12-21T14:12:44Z",
 "system": "github",
 "url": "https://github.com/simonlin1212/a-stock-data"
 }

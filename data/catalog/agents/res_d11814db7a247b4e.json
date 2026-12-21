@@ -14,7 +14,7 @@
 "external_ids": {
 "github": "deepseek-ai/deepseek-harness"
 },
-"first_seen": "2026-12-15T00:24:38Z",
+"first_seen": "2026-12-21T14:09:20Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -30,7 +30,7 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 7,
+"cves": 8,
 "incidents": 0,
 "links": [
 {
@@ -74,36 +74,55 @@
 "kind": "cve",
 "title": "CVE-2026-150619",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150619"
+},
+{
+"date": "2026-12-18",
+"kind": "cve",
+"title": "CVE-2026-155214",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155214"
 }
 ],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-15T00:24:38Z",
+"last_seen": "2026-12-21T14:09:20Z",
 "license": "MIT",
 "name": "deepseek-harness",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T08:36:36Z",
-"headline": "deepseek-harness release dsh-v0.3.0-rc.2",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "[中文](#cn-v0.3.0-rc.2) | [English](#en-v0.3.0-rc.2)\n\n<h3 id=\"cn-v0.3.0-rc.2\">新增功能</h3>\n\n- 自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng\n\n### 问题修复\n\n- 针对经 NPM 发布的 Computer Use 辅助程序进行签名。 @yudshj\n- 兼容旧版",
-"tag": "product_update",
-"url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2"
+"date": "2026-12-17T22:30:17Z",
+"discussion_url": "https://news.ycombinator.com/item?id=50943885",
+"engagement": 100,
+"headline": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "news",
+"url": "https://lukstei.com/dsh-plugins/"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-12T12:06:13Z",
-"headline": "deepseek-harness release dsh-v0.3.0-rc.1",
+"date": "2026-12-17T11:51:53Z",
+"headline": "deepseek-harness release dsh-v0.3.0-rc.4",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)\r\n\r\n作为 0.3.0 系列的首个候选版本，本版本汇总了自 v0.2.2-rc.5 以来的主要用户和开发者相关变更。\r\n\r\n<h3 id=\"cn-v0.3.0-rc.1\">新增功能</h3>\r\n\r\n- 新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai, @shigma, @imcc",
+"summary": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)\n\n<h3 id=\"cn-v0.3.0-rc.4\">体验优化</h3>\n\n- 优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99\n\n<h3 id=\"en-v0.3.0-rc.4\">Improvements</h3>\n\n- Improve Bash tool parameter compatibility so",
 "tag": "product_update",
-"url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1"
+"url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-16T08:22:41Z",
+"headline": "deepseek-harness release dsh-v0.3.0-rc.3",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)\n\n<h3 id=\"cn-v0.3.0-rc.3\">新增功能</h3>\n\n- 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu\n\n### 体验优化\n\n- 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj\n\n### 问题修复\n\n-",
+"tag": "product_update",
+"url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"
 },
 {
 "cluster_size": 1,
@@ -130,35 +149,22 @@
 "summary": null,
 "tag": "news",
 "url": "https://www.deepseek.com/en/harness/"
-},
-{
-"cluster_size": 1,
-"date": "2026-09-19T22:46:43Z",
-"discussion_url": "https://news.ycombinator.com/item?id=49770744",
-"engagement": 6,
-"headline": "Ask HN: Anyone using DeepSeek Harness (dsh) as part of a customer-facing agent?",
-"kind": "community",
-"link_confidence": 0.88,
-"outlet": "Hacker News",
-"summary": null,
-"tag": "news",
-"url": "https://news.ycombinator.com/item?id=49770744"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-15T00:34:17Z",
+"checked_at": "2026-12-21T14:20:24Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-15T00:34:16Z",
+"checked_at": "2026-12-21T14:20:23Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-15T00:34:18Z",
+"checked_at": "2026-12-21T14:20:24Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -168,27 +174,27 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-15T00:47:28Z",
-"cves": 7,
+"checked_at": "2026-12-21T14:34:09Z",
+"cves": 8,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-08-13T11:56:32Z",
-"github_forks": 37109,
+"github_forks": 37579,
 "github_language": "TypeScript",
 "github_open_issues": 0,
-"github_pushed_at": "2026-12-14T08:37:38Z",
-"github_stars": 295061,
+"github_pushed_at": "2026-12-17T11:51:47Z",
+"github_stars": 298218,
 "github_topic": "ai-agents",
 "homepage": "https://deepseek.com/harness"
 },
 "slug": "deepseek-ai-deepseek-harness",
 "sources": [
 {
-"payload_hash": "9278f03b65c7a474932e43ff0ee61152d59a0382ed20d9cb31a82e9ba863cd12",
-"retrieved_at": "2026-12-15T00:24:38Z",
+"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
+"retrieved_at": "2026-12-21T14:09:20Z",
 "system": "github",
 "url": "https://github.com/deepseek-ai/deepseek-harness"
 }
