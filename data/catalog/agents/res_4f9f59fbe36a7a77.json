@@ -25,7 +25,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.24,
+"adoption": 26.26,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -48,7 +48,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.24,
+"adoption": 26.26,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 6.6,
@@ -73,7 +73,7 @@
 "external_ids": {
 "github": "jackwener/OpenCLI"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -95,13 +95,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:12:44Z",
+"last_seen": "2026-12-28T15:34:36Z",
 "license": "Apache-2.0",
 "merged_ids": [
 "res_4f9f59fbe36a7a77"
 ],
 "name": "OpenCLI",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-22T18:12:49Z",
+"headline": "OpenCLI release v2.2.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## What's Changed\n* feat(app): open-source OpenCLIApp in app/ with shadcn/ui + Base UI redesign and systemic fixes by @jackwener in https://github.com/jackwener/OpenCLI/pull/2944\n* fix(app,core): systematically harden OpenCLIApp security, I",
+"tag": "product_update",
+"url": "https://github.com/jackwener/OpenCLI/releases/tag/v2.2.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-09T18:09:34Z",
@@ -112,28 +123,17 @@
 "summary": "## What's Changed\n* chore: add GitHub Sponsors FUNDING.yml by @jackwener in https://github.com/jackwener/OpenCLI/pull/2894\n* fix(deps): bump ws to ^8.23.1 to resolve Security Audit (GHSA-37g9-w4hg-h9qr) by @jackwener in https://github.com/j",
 "tag": "product_update",
 "url": "https://github.com/jackwener/OpenCLI/releases/tag/v2.1.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-07T17:45:12Z",
-"headline": "OpenCLI release v2.0.3",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "Includes Chrome extension **1.0.27**. Update the extension for loopback connectivity, native keyboard input, and browser-window recovery fixes.\n\n### Features\n\n- Add Pinduoduo search and Twitter list-members commands.\n- Include replies and r",
-"tag": "product_update",
-"url": "https://github.com/jackwener/OpenCLI/releases/tag/v2.0.3"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:21:31Z",
+"checked_at": "2026-12-28T15:42:45Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:21:30Z",
+"checked_at": "2026-12-28T15:42:44Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -141,7 +141,7 @@
 "evidence_url": "https://opencli.info/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:21:31Z",
+"checked_at": "2026-12-28T15:42:45Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -154,19 +154,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-14T22:10:23Z",
-"github_forks": 3276,
+"github_forks": 3310,
 "github_language": "JavaScript",
-"github_open_issues": 120,
-"github_pushed_at": "2026-12-21T08:02:13Z",
-"github_stars": 33690,
+"github_open_issues": 186,
+"github_pushed_at": "2026-12-23T12:17:29Z",
+"github_stars": 33893,
 "github_topic": "ai-agents",
 "homepage": "https://opencli.info/"
 },
 "slug": "jackwener-opencli",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/jackwener/OpenCLI"
 }

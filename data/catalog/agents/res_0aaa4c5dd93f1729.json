@@ -26,7 +26,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.77,
+"adoption": 26.8,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -49,7 +49,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.77,
+"adoption": 26.8,
 "docs": 7.0,
 "domain_fit": 94.5,
 "ecosystem": 6.6,
@@ -63,7 +63,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 79.9,
+"score": 80.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -74,7 +74,7 @@
 "external_ids": {
 "github": "can1357/oh-my-pi"
 },
-"first_seen": "2026-12-21T14:12:44Z",
+"first_seen": "2026-12-28T15:34:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -96,31 +96,44 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:12:44Z",
+"last_seen": "2026-12-28T15:34:36Z",
 "license": "MIT",
 "name": "oh-my-pi",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-20T03:48:12Z",
-"headline": "oh-my-pi release v19.8.6",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## @oh-my-pi/pi-agent-core\n\n### Added\n\n- `AgentTelemetryConfig.userId` and `AgentTelemetryConfig.sessionId` stamp every span with the semconv `user.id` and `session.id`; `session.id` defaults to the conversation, so a host can keep subagent",
-"tag": "product_update",
-"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.6"
+"date": "2026-12-27T16:12:04Z",
+"discussion_url": "https://news.ycombinator.com/item?id=51075286",
+"engagement": 13,
+"headline": "Pushing to main from an unmerged PR in oh-my-pi's review bot",
+"kind": "community",
+"link_confidence": 0.88,
+"outlet": "Hacker News",
+"summary": null,
+"tag": "review",
+"url": "https://threat.exposed/pushing-to-main-from-an-unmerged-pr-in-oh-my-pi"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-19T07:21:12Z",
-"headline": "oh-my-pi release v19.8.4",
+"date": "2026-12-27T16:19:23Z",
+"headline": "oh-my-pi release v19.8.15",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## @oh-my-pi/pi-coding-agent\n\n### Changed\n\n- Pastes over the new `paste.autoFileThreshold` setting (2000 lines by default; 0 disables) now save straight to a `local://` file instead of opening the large-paste menu.\n\n### Fixed\n\n- `edit` no l",
+"summary": "## @oh-my-pi/pi-agent-core\n\n### Added\n\n- `Agent.carryWireTools()` can now redefine declared tools on supported providers. The original tool definitions remain available in `WireTools.superseded`.\n- Added `transformSideProviderContext` to cu",
 "tag": "product_update",
-"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.4"
+"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.15"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-24T04:57:55Z",
+"headline": "oh-my-pi release v19.8.14",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## @oh-my-pi/pi-catalog\n\n### Changed\n\n- Changed the default OpenAI API model from GPT-5.5 to GPT-6.1 Sol. With both an OpenAI API key and a ChatGPT sign-in, omp now starts on the ChatGPT subscription instead of the paid API.\n\n### Fixed\n\n- F",
+"tag": "product_update",
+"url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14"
 },
 {
 "cluster_size": 1,
@@ -139,12 +152,12 @@
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:21:27Z",
+"checked_at": "2026-12-28T15:42:42Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:21:26Z",
+"checked_at": "2026-12-28T15:42:41Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -152,7 +165,7 @@
 "evidence_url": "https://omp.sh",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:21:28Z",
+"checked_at": "2026-12-28T15:42:42Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -164,7 +177,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:35:07Z",
+"checked_at": "2026-12-28T15:56:34Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -172,19 +185,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-12-31T14:01:28Z",
-"github_forks": 4980,
+"github_forks": 5091,
 "github_language": "TypeScript",
-"github_open_issues": 2158,
-"github_pushed_at": "2026-12-21T13:37:28Z",
-"github_stars": 41646,
+"github_open_issues": 2460,
+"github_pushed_at": "2026-12-28T14:56:07Z",
+"github_stars": 42128,
 "github_topic": "ai-agent",
 "homepage": "https://omp.sh"
 },
 "slug": "can1357-oh-my-pi",
 "sources": [
 {
-"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
-"retrieved_at": "2026-12-21T14:12:44Z",
+"payload_hash": "5e84497ff04aee7185b26319640f88cc0df47af7cc6e543fa352126fd2721b74",
+"retrieved_at": "2026-12-28T15:34:36Z",
 "system": "github",
 "url": "https://github.com/can1357/oh-my-pi"
 }

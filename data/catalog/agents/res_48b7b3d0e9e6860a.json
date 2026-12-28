@@ -19,13 +19,13 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 29.25,
+"adoption": 29.34,
 "docs": 7.0,
 "domain_fit": 71.3,
-"ecosystem": 6.6,
+"ecosystem": 10.6,
 "governance": null,
 "health": 20.0,
-"trust": 17.0
+"trust": 22.0
 },
 "components_version": "components-from-signals-1.0",
 "confidence": 0.713,
@@ -33,7 +33,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 80.1,
+"score": 88.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -44,7 +44,7 @@
 "external_ids": {
 "github": "heygen-com/hyperframes"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -53,10 +53,10 @@
 "id": "res_48b7b3d0e9e6860a",
 "identity": {
 "evidence": [
-"repository_ownership"
+"standards_metadata_at_publisher_domain"
 ],
 "rules_version": "identity-1.1",
-"tier": 3
+"tier": 2
 },
 "issues": {
 "advisories": 0,
@@ -91,50 +91,54 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "Apache-2.0",
 "name": "hyperframes",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-20T21:18:18Z",
-"headline": "hyperframes release v0.10.58",
+"date": "2026-12-28T11:12:36Z",
+"headline": "hyperframes release v0.10.80",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# HyperFrames v0.10.58\n\nReleased on 2026-12-20.\n\nUse `--background-output plate.png` when removing a still image’s background to save the cutout and background separately. The background has a transparent hole where the subject was so you c",
+"summary": "# HyperFrames v0.10.80\n\nReleased on 2026-12-28.\n\nTwo renders started in the same second now get separate default filenames. Studio and the CLI also preserve edits made while a save or media check is in progress.\n\n## Breaking change for scri",
 "tag": "product_update",
-"url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58"
+"url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-20T14:10:58Z",
-"headline": "hyperframes release v0.10.57",
+"date": "2026-12-27T14:51:15Z",
+"headline": "hyperframes release v0.10.79",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# HyperFrames v0.10.57\n\nReleased on 2026-12-20.\n\nOn iOS, jumping to the end of a paused clip could leave the screen black. The player now restarts loading if the first frame stalls.\n\n## Fixes\n\n- **Core:** Resume loading on iOS if a paused v",
+"summary": "# HyperFrames v0.10.79\n\nReleased on 2026-12-27.\n\nExports keep sound that is embedded in the page, the US, world and Spain map blocks no longer miss their map in an export when a download fails, and quick edits to an animation in Studio no l",
 "tag": "product_update",
-"url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.57"
+"url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.79"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:58Z",
+"checked_at": "2026-12-28T15:42:13Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:57Z",
+"checked_at": "2026-12-28T15:42:13Z",
+"entries": 1,
 "parser_version": "ard-0.91",
-"status": "not_found"
+"sources": [
+"https://hyperframes.studio/.well-known/ard.json"
+],
+"status": "verified"
 },
 "mcp": {
 "evidence_url": "https://hyperframes.studio",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:20:59Z",
+"checked_at": "2026-12-28T15:42:14Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -146,7 +150,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:34:15Z",
+"checked_at": "2026-12-28T15:56:00Z",
 "cves": 4,
 "source": "nvd",
 "tier": 1
@@ -154,19 +158,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-10T01:51:06Z",
-"github_forks": 10426,
+"github_forks": 11101,
 "github_language": "TypeScript",
-"github_open_issues": 306,
-"github_pushed_at": "2026-12-21T13:57:38Z",
-"github_stars": 111389,
+"github_open_issues": 295,
+"github_pushed_at": "2026-12-28T15:23:11Z",
+"github_stars": 115466,
 "github_topic": "ai-agents",
 "homepage": "https://hyperframes.studio"
 },
 "slug": "heygen-com-hyperframes",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/heygen-com/hyperframes"
 }
@@ -225,13 +229,44 @@
 "title": "Registry probe of hyperframes's discovery endpoints",
 "url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_48b7b3d0e9e6860a_f4e97e0c/",
 "vendor_response": null
+},
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_48b7b3d0e9e6860a_c8188902",
+"checked_on": null,
+"date": "2026-12-28",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_48b7b3d0e9e6860a_c8188902",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:dc7f59ce6c185239acb2ccfdbcb42c85c11ed3511b1343b5e6d6ce04d6e4623d",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of hyperframes's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_48b7b3d0e9e6860a_c8188902/",
+"vendor_response": null
 }
 ],
 "trust": {
 "compliance": 5,
-"identity": 3,
+"identity": 2,
 "issues": 3,
-"protocols": 3,
+"protocols": 1,
 "security": 1,
 "traces": 5,
 "vendor_compliance": null

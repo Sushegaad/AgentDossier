@@ -24,7 +24,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 27.28,
+"adoption": 27.38,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -38,7 +38,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 66.0,
+"score": 66.1,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -47,7 +47,7 @@
 },
 "technology": {
 "components": {
-"adoption": 27.28,
+"adoption": 27.38,
 "docs": 7.0,
 "domain_fit": 87.5,
 "ecosystem": 3.0,
@@ -61,7 +61,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 75.3,
+"score": 75.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -72,7 +72,7 @@
 "external_ids": {
 "github": "yetone/magpie"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -94,47 +94,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "MIT",
 "name": "magpie",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-21T10:56:59Z",
-"headline": "magpie v0.1.7040",
+"date": "2026-12-28T15:44:48Z",
+"headline": "magpie v0.1.7924",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Improvements\n### Agents\n- Magpie now uses the provider's native context compaction when available.\n\n### Install\n\nDownload from [usemagpie.ai](https://usemagpie.ai), or `curl -fsSL https://usemagpie.ai/install.sh | sh`. An installed magpi",
+"summary": "## Bug Fixes\n### Routing\n- A provider's reply holding very many tool calls no longer keeps a processor busy. The time now grows with the reply's length: 60,000 calls took 5 to 17 seconds (over 4 minutes in the worst case) and now take 2.6 s",
 "tag": "product_update",
-"url": "https://github.com/yetone/magpie/releases/tag/v0.1.7040"
+"url": "https://github.com/yetone/magpie/releases/tag/v0.1.7924"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-21T10:56:16Z",
-"headline": "magpie v0.1.7041",
+"date": "2026-12-28T14:59:52Z",
+"headline": "magpie v0.1.7923",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Bug Fixes\n### Library\n- Preserve server environment variable references in command arguments instead of rewriting them to agent environment syntax.\n\n### Install\n\nDownload from [usemagpie.ai](https://usemagpie.ai), or `curl -fsSL https://",
+"summary": "## Improvements\n### Other\n- The macOS window now appears without a shadow.\n\n### Install\n\nDownload from [usemagpie.ai](https://usemagpie.ai), or `curl -fsSL https://usemagpie.ai/install.sh | sh`. An installed magpie updates itself.\n\n- **macO",
 "tag": "product_update",
-"url": "https://github.com/yetone/magpie/releases/tag/v0.1.7041"
+"url": "https://github.com/yetone/magpie/releases/tag/v0.1.7923"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:22:10Z",
+"checked_at": "2026-12-28T15:43:17Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:22:09Z",
+"checked_at": "2026-12-28T15:43:16Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:22:10Z",
+"checked_at": "2026-12-28T15:43:18Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -145,19 +145,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-09-23T16:22:35Z",
-"github_forks": 4843,
+"github_forks": 5082,
 "github_language": "Go",
-"github_open_issues": 7421,
-"github_pushed_at": "2026-12-21T10:31:29Z",
-"github_stars": 50979,
+"github_open_issues": 7849,
+"github_pushed_at": "2026-12-28T15:12:43Z",
+"github_stars": 53057,
 "github_topic": "ai-agents",
 "homepage": "https://usemagpie.ai"
 },
 "slug": "yetone-magpie",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/yetone/magpie"
 }

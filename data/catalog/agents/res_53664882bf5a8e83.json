@@ -29,16 +29,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "Vendor-claimed (vendor page, 2026-12-21)",
+"display": "Vendor-claimed (vendor page, 2026-12-28)",
 "evidence_url": "https://cocoindex.io/privacy-policy/",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-28",
-"payload_hash": "f6f58aa2d7fe0bd60f8f63b547da27e6475664eb5b2759aaa54154784ed39f77",
+"next_check": "2027-01-04",
+"payload_hash": "d2250796e27e814966d93a90be0599fb7520aa3c5f3002b8100d85836a2bb621",
 "period_end": null,
-"retrieved_at": "2026-12-21T14:25:22Z",
+"retrieved_at": "2026-12-28T15:47:10Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -120,7 +120,7 @@
 "external_ids": {
 "github": "cocoindex-io/cocoindex"
 },
-"first_seen": "2026-12-21T14:09:25Z",
+"first_seen": "2026-12-28T15:31:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -136,7 +136,7 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 1,
+"cves": 2,
 "incidents": 0,
 "links": [
 {
@@ -144,15 +144,32 @@
 "kind": "cve",
 "title": "CVE-2026-28438",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28438"
+},
+{
+"date": "2026-12-23",
+"kind": "cve",
+"title": "CVE-2026-158947",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158947"
 }
 ],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:25Z",
+"last_seen": "2026-12-28T15:31:31Z",
 "license": "Apache-2.0",
 "name": "cocoindex",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-23T19:54:42Z",
+"headline": "cocoindex release v1.4.1",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## What's Changed\n\n### Fixes\n\n* fix(engine): an app that mounts a container target again and again (a table per update, say) no longer keeps every target handler it built, with the handlers of their attachments, alive for the life of the pr",
+"tag": "product_update",
+"url": "https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.1"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-08T06:47:01Z",
@@ -163,33 +180,22 @@
 "summary": "## What's Changed\n\n### SQLite: indexes, FTS5 full-text search and SQL commands\n\nA SQLite table target takes three kinds of attachments. Each is a target state of its own: created when declared, changed when its definition changes, and dropp",
 "tag": "product_update",
 "url": "https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-01T12:00:00+00:00",
-"headline": "How CocoIndex works: the primitives behind every app",
-"kind": "vendor",
-"link_confidence": 0.95,
-"outlet": "cocoindex.io (vendor)",
-"summary": "The primitives behind a CocoIndex v1 app: App, processing component, target state, memoization, context and live mode, each shown at work in one example app.",
-"tag": "product_update",
-"url": "https://cocoindex.io/blogs/how-cocoindex-works/"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:13Z",
+"checked_at": "2026-12-28T15:41:27Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:12Z",
+"checked_at": "2026-12-28T15:41:26Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:14Z",
+"checked_at": "2026-12-28T15:41:27Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -199,27 +205,27 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:37:01Z",
-"cves": 1,
+"checked_at": "2026-12-28T15:58:23Z",
+"cves": 2,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-03-03T23:03:09Z",
-"github_forks": 948,
+"github_forks": 956,
 "github_language": "Rust",
-"github_open_issues": 120,
-"github_pushed_at": "2026-12-17T13:57:53Z",
-"github_stars": 12065,
+"github_open_issues": 133,
+"github_pushed_at": "2026-12-28T13:16:16Z",
+"github_stars": 12081,
 "github_topic": "ai-agents",
 "homepage": "https://cocoindex.io"
 },
 "slug": "cocoindex-io-cocoindex",
 "sources": [
 {
-"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
-"retrieved_at": "2026-12-21T14:09:25Z",
+"payload_hash": "76848bbe2db00eb05c326e9b0ed6498b123a43cf70971471e22d5e5d7c6c7029",
+"retrieved_at": "2026-12-28T15:31:31Z",
 "system": "github",
 "url": "https://github.com/cocoindex-io/cocoindex"
 }

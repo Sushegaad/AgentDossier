@@ -1,0 +1,44 @@
+{
+ "agent": "res_7c18c391848390a7",
+ "date": "2026-12-28",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_7c18c391848390a7_fd963a67",
+ "kind": "self_test",
+ "name": "compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices",
+ "protocols": {
+  "a2a": {
+   "card_url": "https://compare.ac/.well-known/agent-card.json",
+   "checked_at": "2026-12-28T15:41:31Z",
+   "parser_version": "a2a-0.3+1.0",
+   "signed": false,
+   "skills": [
+    "Search live HVAC and indoor climate store prices",
+    "Calculate room or garage mini-split BTU capacity",
+    "Verify 2026/2027 state and utility heat pump rebates and Section 25C status",
+    "Interactive BTU & Mini-Split Sizing Calculator",
+    "Match replacement HEPA and MERV filters",
+    "Find live winter clearance deals, gift-card picks, and verified store promo codes",
+    "Match top 3 ACs, heat pumps, or air-quality units with live prices and 2027 rebates",
+    "Compare 22 whole-house central heat pumps by line set, backup heat, and 5F output",
+    "Compare 38 VEVOR diesel air heaters by DOE real heat output, safety, and live price",
+    "Compare 12 portable air conditioners sold in Australia by kW, room size, and cost per hour",
+    "Check whether an HVAC contractor installation or repair quote is fair",
+    "Compare US HVAC contractor field-service software pricing by crew size"
+   ],
+   "status": "verified",
+   "version": "1.3.0"
+  },
+  "ard": {
+   "checked_at": "2026-12-28T15:41:30Z",
+   "errors": [
+    "entries[0]: missing required term 'displayName'"
+   ],
+   "parser_version": "ard-0.91",
+   "sources": [
+    "https://compare.ac/.well-known/ai-catalog.json"
+   ],
+   "status": "invalid"
+  }
+ },
+ "slug": "compare-ac-compare-ac-hvac-quote-check-2027-rebates-central-diesel-heaters-ac-pr"
+}

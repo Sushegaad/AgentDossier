@@ -4,8 +4,12 @@
 "category": null,
 "classification": {
 "matched": {
+"business": [
+"email"
+],
 "technology": [
-"api"
+"api",
+"infrastructure"
 ]
 },
 "taxonomy_version": "sar-taxonomy-1.0"
@@ -13,10 +17,10 @@
 "commercial": null,
 "compliance": [],
 "deployment": null,
-"description": "Confidential computers for AI swarms by the hour, sealed sandboxes by the minute and pay-per-request inference, quoted and paid over x402 USDC. No signup.",
+"description": "Infrastructure and services for AI swarms: VPS, confidential VMs, GPUs, sandboxes, AI models, phone numbers, calls and email. Pay by card, USDC, SOL or x402. No signup.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
-"technology": {
+"business": {
 "components": {
 "adoption": null,
 "docs": 9.0,
@@ -30,9 +34,34 @@
 "confidence": 0.34,
 "evidence_coverage": 0.5,
 "governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 32.4,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+},
+"technology": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 56.4,
+"ecosystem": 5.5,
+"governance": null,
+"health": null,
+"trust": 22.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.564,
+"evidence_coverage": 0.5,
+"governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 31.0,
+"score": 33.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -45,7 +74,7 @@
 "external_ids": {
 "ard": "urn:air:agentgates.ai:platform:api"
 },
-"first_seen": "2026-12-21T14:19:20Z",
+"first_seen": "2026-12-28T15:40:44Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -67,7 +96,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:19:20Z",
+"last_seen": "2026-12-28T15:40:44Z",
 "license": null,
 "name": "Agentgates REST API (x402)",
 "news": [],
@@ -99,7 +128,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:46:42Z",
+"checked_at": "2026-12-28T16:09:34Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -108,8 +137,8 @@
 "slug": "agentgates-ai-agentgates-rest-api-x402",
 "sources": [
 {
-"payload_hash": "147108ad8b2213350c00eec8ded13ce91c18d64b6208a29a3f561fad231752dc",
-"retrieved_at": "2026-12-21T14:19:20Z",
+"payload_hash": "1cc27c76fa55da3db245588ea990f2674869320b79d2e5d462b37289cf2a5808",
+"retrieved_at": "2026-12-28T15:40:44Z",
 "system": "ard",
 "url": "https://agentgates.ai/.well-known/ard.json"
 }

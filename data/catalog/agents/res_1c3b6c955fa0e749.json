@@ -45,7 +45,7 @@
 "external_ids": {
 "github": "slopus/happy"
 },
-"first_seen": "2026-12-21T14:09:25Z",
+"first_seen": "2026-12-28T15:31:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -67,47 +67,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:25Z",
+"last_seen": "2026-12-28T15:31:31Z",
 "license": "MIT",
 "name": "happy",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-07T03:36:45Z",
-"headline": "Happy CLI v1.2.8",
+"date": "2026-12-27T11:17:55Z",
+"headline": "Happy CLI v1.2.10",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- `happy auth login` now starts the background daemon, so the computer shows up in the app right after you log in.\n- Claude model chip (#2127): the CLI reports the current model, `--model` reaches local Claude, and the session scanner honou",
+"summary": "## Stable refresh\n\nThis release promotes the 1.2.10 beta to stable. It works the same as Happy CLI 1.2.9, including support for Opus 5.6 and Sonnet 5.6, and has no other changes since 1.2.9.",
 "tag": "product_update",
-"url": "https://github.com/slopus/happy/releases/tag/cli-1.2.8"
+"url": "https://github.com/slopus/happy/releases/tag/cli-1.2.10"
 },
 {
 "cluster_size": 1,
-"date": "2026-10-09T08:00:27Z",
-"headline": "Happy CLI v1.2.6-beta.1",
+"date": "2026-12-24T03:05:38Z",
+"headline": "Happy CLI v1.2.10-beta.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- **Offline reconnect fix:** a session started while the Happy server was unreachable now receives messages, Stop and kill from the app after it reconnects (acp, gemini, agy, openclaw). Thanks @rophy (#1858, fixes #1857).\n- **Agent SDK 0.3.",
+"summary": "## Beta refresh\n\nThis beta brings the beta channel up to date with Happy CLI 1.2.9, including support for Opus 5.6 and Sonnet 5.6. It has no other changes since 1.2.9.",
 "tag": "product_update",
-"url": "https://github.com/slopus/happy/releases/tag/cli-1.2.6-beta.1"
+"url": "https://github.com/slopus/happy/releases/tag/cli-1.2.10-beta.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:53Z",
+"checked_at": "2026-12-28T15:42:09Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:52Z",
+"checked_at": "2026-12-28T15:42:08Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:54Z",
+"checked_at": "2026-12-28T15:42:09Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -118,19 +118,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-07-18T05:53:18Z",
-"github_forks": 2181,
+"github_forks": 2189,
 "github_language": "Swift",
-"github_open_issues": 1151,
-"github_pushed_at": "2026-12-21T14:07:12Z",
-"github_stars": 25159,
+"github_open_issues": 1160,
+"github_pushed_at": "2026-12-28T11:37:56Z",
+"github_stars": 25221,
 "github_topic": "ai-agents",
 "homepage": "https://happy.engineering/"
 },
 "slug": "slopus-happy",
 "sources": [
 {
-"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
-"retrieved_at": "2026-12-21T14:09:25Z",
+"payload_hash": "76848bbe2db00eb05c326e9b0ed6498b123a43cf70971471e22d5e5d7c6c7029",
+"retrieved_at": "2026-12-28T15:31:31Z",
 "system": "github",
 "url": "https://github.com/slopus/happy"
 }

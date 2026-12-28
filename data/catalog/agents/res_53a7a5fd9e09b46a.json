@@ -20,7 +20,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 25.47,
+"adoption": 25.54,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 6.6,
@@ -34,7 +34,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 76.3,
+"score": 76.4,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -45,7 +45,7 @@
 "external_ids": {
 "github": "zhouxiaoka/autoclip"
 },
-"first_seen": "2026-12-21T14:12:44Z",
+"first_seen": "2026-12-28T15:34:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -67,22 +67,45 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:15:28Z",
+"last_seen": "2026-12-28T15:37:11Z",
 "license": "MIT",
 "merged_ids": [
 "res_53a7a5fd9e09b46a"
 ],
 "name": "autoclip",
-"news": [],
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-25T19:24:55Z",
+"headline": "AutoClip Desktop v1.8.3",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## AutoClip Desktop v1.8.3\n\n[English](#english) · [中文](#中文)\n\n## English\n\n### Highlights\n\n- **AutoMotion Beta**: Automatically enhances your top pick in the background (`Top 1 / All / Off` in Preferences), adds one-click optional component i",
+"tag": "product_update",
+"url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-23T08:06:42Z",
+"headline": "AutoClip Desktop v1.8.2",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## AutoClip Desktop v1.8.2\n\n[English](#english) · [中文](#中文)\n\n## English\n\n### Highlights\n\n- **Single-Core Output Quality Architecture (`ShotFramingSolver`, `SpeechUnit`, `SelectionBudget`)**: introduces unified single-core shot framing (auto",
+"tag": "product_update",
+"url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.2"
+}
+],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:19:57Z",
+"checked_at": "2026-12-28T15:41:09Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:19:56Z",
+"checked_at": "2026-12-28T15:41:08Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -90,7 +113,7 @@
 "evidence_url": "https://autoclip.tv/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:19:57Z",
+"checked_at": "2026-12-28T15:41:10Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -102,7 +125,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:36:10Z",
+"checked_at": "2026-12-28T15:57:20Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -110,19 +133,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-07-08T04:51:15Z",
-"github_forks": 3153,
+"github_forks": 3126,
 "github_language": "Python",
-"github_open_issues": 12,
-"github_pushed_at": "2026-12-21T13:14:07Z",
-"github_stars": 24753,
-"github_topic": "ai-agent",
+"github_open_issues": 50,
+"github_pushed_at": "2026-12-28T15:29:14Z",
+"github_stars": 25499,
+"github_topic": "mcp-server",
 "homepage": "https://autoclip.tv/"
 },
 "slug": "zhouxiaoka-autoclip",
 "sources": [
 {
-"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
-"retrieved_at": "2026-12-21T14:12:44Z",
+"payload_hash": "616b93648ab8bca28a30756560e1203ab7d2a5c1661f43c09d058bf8e30c5d28",
+"retrieved_at": "2026-12-28T15:37:11Z",
 "system": "github",
 "url": "https://github.com/zhouxiaoka/autoclip"
 }

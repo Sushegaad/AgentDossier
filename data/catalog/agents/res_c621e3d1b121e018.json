@@ -17,7 +17,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 24.74,
+"adoption": 24.76,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 1.8,
@@ -31,7 +31,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 68.6,
+"score": 68.7,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -42,7 +42,7 @@
 "external_ids": {
 "github": "opensandbox-group/OpenSandbox"
 },
-"first_seen": "2026-12-21T14:12:44Z",
+"first_seen": "2026-12-28T15:34:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -71,47 +71,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:12:44Z",
+"last_seen": "2026-12-28T15:34:36Z",
 "license": "Apache-2.0",
 "name": "OpenSandbox",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-20T10:41:56Z",
-"headline": "OpenSandbox 1.3.2-rc.1",
+"date": "2026-12-27T04:22:42Z",
+"headline": "OpenSandbox 1.3.2-rc.3",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "First release candidate on the `1.3.2` patch line, cut from `release-1.3.1` (2026-12-14, BOM `32f4a2d`), which serves as the baseline for every section. Operators on `1.3.1` validating `1.3.2` should review Upgrade & Compatibility before ro",
+"summary": "Third release candidate on the `1.3.2` patch line, cut from `release-1.3.2-rc.2` (2026-12-24, BOM `ad8e0a2`), which serves as the baseline for every section. Operators testing the `1.3.2` patch line should upgrade to validate the latest Fas",
 "tag": "product_update",
-"url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.2-rc.1"
+"url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.2-rc.3"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-14T03:50:40Z",
-"headline": "OpenSandbox 1.3.1",
+"date": "2026-12-24T03:17:06Z",
+"headline": "OpenSandbox 1.3.2-rc.2",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Stable patch release for users upgrading from `1.3.0` (2026-11-30, BOM `380db89`) or `1.3.1-rc.*`, shipping platform images (`release-1.3.1`), Helm charts, server, CLI, and all five SDKs together at `1.3.1`. Review Upgrade & Compatibility b",
+"summary": "Second release candidate on the `1.3.2` patch line, cut from `release-1.3.2-rc.1` (2026-12-20, BOM `f49958e`), which serves as the baseline for every section. Operators testing the `1.3.2` patch line should upgrade to validate the latest Fa",
 "tag": "product_update",
-"url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.1"
+"url": "https://github.com/opensandbox-group/OpenSandbox/releases/tag/release-1.3.2-rc.2"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:21:29Z",
+"checked_at": "2026-12-28T15:42:43Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:21:28Z",
+"checked_at": "2026-12-28T15:42:42Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:21:29Z",
+"checked_at": "2026-12-28T15:42:44Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -121,7 +121,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:36:27Z",
+"checked_at": "2026-12-28T15:57:43Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -129,19 +129,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-12-17T08:41:09Z",
-"github_forks": 1869,
+"github_forks": 1903,
 "github_language": "Go",
-"github_open_issues": 329,
-"github_pushed_at": "2026-12-21T12:25:05Z",
-"github_stars": 18549,
+"github_open_issues": 367,
+"github_pushed_at": "2026-12-28T11:59:48Z",
+"github_stars": 18676,
 "github_topic": "ai-agent",
 "homepage": "https://open-sandbox.ai"
 },
 "slug": "opensandbox-group-opensandbox",
 "sources": [
 {
-"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
-"retrieved_at": "2026-12-21T14:12:44Z",
+"payload_hash": "5e84497ff04aee7185b26319640f88cc0df47af7cc6e543fa352126fd2721b74",
+"retrieved_at": "2026-12-28T15:34:36Z",
 "system": "github",
 "url": "https://github.com/opensandbox-group/OpenSandbox"
 }

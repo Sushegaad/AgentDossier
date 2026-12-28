@@ -17,7 +17,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 28.99,
+"adoption": 29.04,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -42,7 +42,7 @@
 "external_ids": {
 "github": "Ebony-Vinyl/dsh-our-free-model"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -64,31 +64,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "Other",
 "name": "dsh-our-free-model",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-21T06:51:40Z",
-"headline": "dsh-our-free-model release v3.2.1",
+"date": "2026-12-26T15:36:27Z",
+"headline": "dsh-our-free-model: OFM v3.2.8",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# OFM v3.2.1\n\n这是一个紧急修复版，解决 3.1.5 和 3.2.0 启用插件后 DSH 宿主进程卡死的问题。\n\n- 修复宿主进程卡死：本机没有可用的原生模型账号时，插件会反复响应自己发出的模型目录更新通知，占满宿主的事件循环，导致 DSH 的插件页、插件市场、模型列表和其他插件全部无响应。现在插件能识别自己的通知，目录没有变化时不再重复广播。\n- 模型目录刷新时，没有变化的模型选择列表不再重复通知宿主。\n- 本地渠道登录状态读取失败时，改为提示稍后重试，不再一直",
+"summary": "# OFM v3.2.8\n\n本版把内置渠道目录扩到 62 个锁定包、106 条渠道记录，并补齐额度中心、账号路由、分权网关与本地工作室能力说明。3.2.7 已上线但此前说明未展开的工作流、CLI 计划、代码审查、记忆/检索和多 Agent 图谱，也在本说明中完整列出。\n\n## 渠道与账号\n\n- 渠道目录改为“经典渠道 / 更多渠道”双来源，默认锁定包扩到 62 个包、106 条渠道记录。\n- 支持按真实请求量自动排序、置顶/上移/下移、隐藏与恢复，偏好持久化；切换来源会重置筛",
 "tag": "product_update",
-"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.1"
+"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.8"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-21T05:29:53Z",
-"headline": "dsh-our-free-model release v3.2.0",
+"date": "2026-12-26T00:39:55Z",
+"headline": "dsh-our-free-model release v3.2.7",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "# OFM v3.2.0\n\n这一版新增了任务选模指南、Local Studio 和工作流工作室，并集中修复了更新、Windows 权限和多个渠道的稳定性问题。\n\n**新功能**\n\n- 任务选模指南：按任务类型和模型事实筛选合适的模型；模型目录支持按服务商搜索和单独测试。\n- Local Studio：接入本地运行时和独立 Studio 入口，启动改为异步，不再卡住主界面。\n- 工作流工作室：统一编排入口，可实时查看智能体调用图谱。\n- 独立端完善 Token Saver、用量",
+"summary": "﻿# OFM v3.2.7\r\n\r\n模型清单会自动保持最新，工作台与对话中的工具调用也更稳。\r\n\r\n- 插件与独立服务启动后每 30 分钟刷新一次模型清单；手动刷新和自动刷新会合并，不会重复请求，也不会因为一次空结果清掉已有模型。\r\n- 完善对话中的工具结果回传、图片上传和参数拼装；工具参数不完整时会明确报错，不会把残缺参数交给工具执行。\r\n- 停止生成会立即中断等待中的上游请求，不再留下超时后才结束的后台调用。\r\n- 独立版概览、插件页与侧边导航优化：用量趋势按真实日期显示，",
 "tag": "product_update",
-"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.0"
+"url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.7"
 }
 ],
 "news_checked": true,
@@ -111,7 +111,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:34:17Z",
+"checked_at": "2026-12-28T15:56:02Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -119,19 +119,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-09-24T16:17:19Z",
-"github_forks": 2929,
+"github_forks": 3019,
 "github_language": "JavaScript",
-"github_open_issues": 88,
-"github_pushed_at": "2026-12-21T08:15:13Z",
-"github_stars": 100505,
+"github_open_issues": 32,
+"github_pushed_at": "2026-12-28T14:49:50Z",
+"github_stars": 102626,
 "github_topic": "ai-agents",
 "homepage": null
 },
 "slug": "ebony-vinyl-dsh-our-free-model",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
 }

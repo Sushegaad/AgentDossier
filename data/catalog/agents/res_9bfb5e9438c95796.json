@@ -1,0 +1,166 @@
+{
+"canonical_url": "newscience.ac/api/mcp/biotech-stock-screener/server-card",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"finance": [
+"stock"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": null,
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"finance": {
+"components": {
+"adoption": null,
+"docs": 3.0,
+"domain_fit": 34.0,
+"ecosystem": 3.6,
+"governance": null,
+"health": null,
+"trust": 19.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.6,
+"governance_credited": {},
+"profile": "regulated",
+"rank": null,
+"score": 29.7,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:newscience.ac:mcp:biotech-stock-screener"
+},
+"first_seen": "2026-12-28T15:42:51Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_9bfb5e9438c95796",
+"identity": {
+"evidence": [
+"vendor_domain_product_page"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-28T15:42:51Z",
+"license": null,
+"name": "biotech-stock-screener",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"errors": [
+"missing required term 'displayName'"
+],
+"identifier": "urn:air:newscience.ac:mcp:biotech-stock-screener",
+"manifest_url": "https://newscience.ac/.well-known/ai-catalog.json",
+"media_type": "application/mcp-server-card+json",
+"parser_version": "ard-0.91",
+"status": "invalid",
+"trust_manifest": "absent",
+"warnings": [
+"representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+]
+},
+"mcp": {
+"server_card_url": "https://newscience.ac/api/mcp/biotech-stock-screener/server-card",
+"status": "claimed",
+"via": "ard-entry"
+}
+},
+"publisher_domain": "newscience.ac",
+"representative_queries": [],
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-28T16:11:22Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "newscience-ac-biotech-stock-screener",
+"sources": [
+{
+"payload_hash": "456459c6b4f5716fc0d4cae329380e61e90f1fa406a632ea6a0f34b8097842f6",
+"retrieved_at": "2026-12-28T15:42:51Z",
+"system": "ard",
+"url": "https://newscience.ac/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_9bfb5e9438c95796_7bc53671",
+"checked_on": null,
+"date": "2026-12-28",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_9bfb5e9438c95796_7bc53671",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD invalid (1 validation error)",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:b058732a191f5fa6312af8e1fbd15ff48cbc1f7cc090ee51dce285b16c8e2790",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of biotech-stock-screener's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_9bfb5e9438c95796_7bc53671/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 3,
+"security": 1,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://newscience.ac/api/mcp/biotech-stock-screener/server-card",
+"vendor": "newscience.ac"
+}

@@ -72,7 +72,7 @@
 "github": "modelcontextprotocol/registry",
 "mcp_registry": "agency.ottobot/business-contact-finder"
 },
-"first_seen": "2026-12-21T14:08:22Z",
+"first_seen": "2026-12-28T15:30:04Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -94,7 +94,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:08:22Z",
+"last_seen": "2026-12-28T15:30:04Z",
 "license": null,
 "merged_ids": [
 "res_a66f73376e049ced"
@@ -103,25 +103,25 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-19T17:58:44Z",
-"headline": "registry release v1.8.41",
+"date": "2026-12-28T10:40:41Z",
+"headline": "registry release v1.8.46",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Promote registry v1.8.40 with website setup checks in preview mode by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2036\n* Flag website setup references to known malware for manual review by @rdimit",
+"summary": "The registry sweep shares supplemental verification capacity across container images, bundles and other packages. Docker Hub availability checks get priority before ownership sampling, and deferred checks can be retried without reusing evid",
 "tag": "product_update",
-"url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.41"
+"url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.46"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-19T14:07:12Z",
-"headline": "registry release v1.8.40",
+"date": "2026-12-27T09:48:08Z",
+"headline": "registry release v1.8.45",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* Promote registry v1.8.39 with explicit sweep approvals by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2032\n* Review website setup options before recommending broken-package holds by @rdimitrov in",
+"summary": "The registry sweep prioritizes repeat checks for missing image tags and can verify healthy sibling tags on Docker Hub and GHCR. Container recommendations remain preview-only. The existing sweep schedule and enforcement rules are unchanged.",
 "tag": "product_update",
-"url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.40"
+"url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.45"
 }
 ],
 "news_checked": true,
@@ -153,7 +153,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:30:58Z",
+"checked_at": "2026-12-28T15:53:21Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -170,14 +170,14 @@
 "slug": "ottobot-agency-business-contact-finder",
 "sources": [
 {
-"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
-"retrieved_at": "2026-12-21T14:08:22Z",
+"payload_hash": "b09a45480337f26c164ef5f6564e04c5aefbeab8f5a4bd9793cdddde502ee3a1",
+"retrieved_at": "2026-12-28T15:30:04Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=agency.ottobot/business-contact-finder"
 },
 {
-"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
-"retrieved_at": "2026-12-21T14:08:22Z",
+"payload_hash": "b09a45480337f26c164ef5f6564e04c5aefbeab8f5a4bd9793cdddde502ee3a1",
+"retrieved_at": "2026-12-28T15:30:04Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=agency.ottobot/contractor-license-changes"
 }

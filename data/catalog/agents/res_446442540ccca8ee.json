@@ -23,7 +23,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 28.86,
+"adoption": 28.91,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 9.6,
@@ -46,7 +46,7 @@
 },
 "technology": {
 "components": {
-"adoption": 28.86,
+"adoption": 28.91,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 9.6,
@@ -71,7 +71,7 @@
 "external_ids": {
 "github": "cheaper-inference/OmniRoute"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -118,13 +118,24 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:18:03Z",
+"last_seen": "2026-12-28T15:39:21Z",
 "license": "MIT",
 "merged_ids": [
 "res_446442540ccca8ee"
 ],
 "name": "OmniRoute",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-24T11:56:13Z",
+"headline": "OmniRoute release v3.8.56",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "# OmniRoute v3.8.56\n\n_Full per-change ledger: [`CHANGELOG.md` → `[3.8.56]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.56/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.56.md`._\n\n## ⚠️ Before you upgrade\n\n- **",
+"tag": "product_update",
+"url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-06T14:42:39Z",
@@ -135,17 +146,6 @@
 "summary": "# OmniRoute v3.8.55\n\n_Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._\n\n## 📊 Release by the numbers\n\n|",
 "tag": "product_update",
 "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-17T14:04:45Z",
-"headline": "OmniRoute release v3.8.54",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## OmniRoute v3.8.54\n\n- **Providers:** official \"Sign in with ChatGPT\" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual au",
-"tag": "product_update",
-"url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54"
 }
 ],
 "news_checked": true,
@@ -154,14 +154,14 @@
 "evidence_url": "https://omniroute.online",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:21:27Z",
+"checked_at": "2026-12-28T15:42:42Z",
 "status": "not_found"
 },
 "source": "self_description",
 "status": "claimed"
 },
 "ard": {
-"checked_at": "2026-12-21T14:21:25Z",
+"checked_at": "2026-12-28T15:42:40Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -169,7 +169,7 @@
 "evidence_url": "https://omniroute.online",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:21:27Z",
+"checked_at": "2026-12-28T15:42:42Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -181,7 +181,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:34:18Z",
+"checked_at": "2026-12-28T15:56:03Z",
 "cves": 4,
 "source": "nvd",
 "tier": 1
@@ -189,19 +189,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-02-13T12:38:31Z",
-"github_forks": 15240,
+"github_forks": 15604,
 "github_language": "TypeScript",
-"github_open_issues": 715,
-"github_pushed_at": "2026-12-21T14:07:59Z",
-"github_stars": 95388,
+"github_open_issues": 649,
+"github_pushed_at": "2026-12-28T15:39:01Z",
+"github_stars": 97230,
 "github_topic": "a2a",
 "homepage": "https://omniroute.online"
 },
 "slug": "cheaper-inference-omniroute",
 "sources": [
 {
-"payload_hash": "ab2f88fa72174185abe0d18a797db9a9621ddd4b633f2889588bbd2416a2d348",
-"retrieved_at": "2026-12-21T14:18:03Z",
+"payload_hash": "9293cdaca012a0b854ef82b89b35d817669c342565304f10b31db8ca51a3490b",
+"retrieved_at": "2026-12-28T15:39:21Z",
 "system": "github",
 "url": "https://github.com/cheaper-inference/OmniRoute"
 }

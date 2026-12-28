@@ -22,7 +22,7 @@
 "domains": {
 "data": {
 "components": {
-"adoption": 24.93,
+"adoption": 25.0,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 9.6,
@@ -45,7 +45,7 @@
 },
 "technology": {
 "components": {
-"adoption": 24.93,
+"adoption": 25.0,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 9.6,
@@ -70,7 +70,7 @@
 "external_ids": {
 "github": "a2ui-project/a2ui"
 },
-"first_seen": "2026-12-21T14:18:03Z",
+"first_seen": "2026-12-28T15:39:21Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -92,31 +92,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:18:03Z",
+"last_seen": "2026-12-28T15:39:21Z",
 "license": "Apache-2.0",
 "name": "a2ui",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T16:50:03Z",
-"headline": "A2UI CLI v0.7.0",
+"date": "2026-12-22T03:21:41Z",
+"headline": "A2UI CLI v0.8.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- Breaking: Requires `a2ui_core` `^0.11.0` (`a2ui_cli` exposes `a2ui_core` types in its public API). Migration: update `a2ui_core: ^0.10.0` -> `a2ui_core: ^0.11.0` in `pubspec.yaml` and apply the `a2ui_core` `0.11.0` breaking changes.\n- Fix",
+"summary": "- Breaking: Requires `a2ui_core` `^0.12.0` for compatibility with the breaking `a2ui_core` `0.12.0` release (see `dart-a2ui_core` `0.12.0` in upstream release notes). Migration: update your `a2ui_core` dependency constraint to `^0.12.0` and",
 "tag": "product_update",
-"url": "https://github.com/a2ui-project/a2ui/releases/tag/cli-v0.7.0"
+"url": "https://github.com/a2ui-project/a2ui/releases/tag/cli-v0.8.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-11T17:32:27Z",
-"headline": "a2ui-agent-experimental 0.2.0",
+"date": "2026-12-22T00:30:40Z",
+"headline": "a2ui-agent-experimental 0.2.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "- Add the `a2ui.experimental.decision.format` subpackage, a catalog-agnostic inference format in which the model writes a compact `DecisionBlock` and `ComposedDecisionSynthesizer` turns it into A2UI v1.0 messages: `CatalogPreset` templates",
+"summary": "- Fix `form` in `a2ui.experimental.decision.presets.basic.blocks` to wrap non-`DataBinding` numeric values in `FormatNumber(value=...)` for compatibility with `a2ui-agent-sdk` `0.15.0`'s return-typed `FunctionCall` enforcement ([#4565](http",
 "tag": "product_update",
-"url": "https://github.com/a2ui-project/a2ui/releases/tag/python/a2ui-agent-experimental/v0.2.0"
+"url": "https://github.com/a2ui-project/a2ui/releases/tag/python/a2ui-agent-experimental/v0.2.1"
 }
 ],
 "news_checked": true,
@@ -125,14 +125,14 @@
 "evidence_url": "https://a2ui.org/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:18:57Z",
+"checked_at": "2026-12-28T15:40:19Z",
 "status": "not_found"
 },
 "source": "self_description",
 "status": "claimed"
 },
 "ard": {
-"checked_at": "2026-12-21T14:18:56Z",
+"checked_at": "2026-12-28T15:40:18Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -140,7 +140,7 @@
 "evidence_url": "https://a2ui.org/",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:18:58Z",
+"checked_at": "2026-12-28T15:40:20Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -153,19 +153,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-09-24T23:14:02Z",
-"github_forks": 1588,
+"github_forks": 1637,
 "github_language": "TypeScript",
-"github_open_issues": 563,
-"github_pushed_at": "2026-12-21T05:19:34Z",
-"github_stars": 19996,
+"github_open_issues": 624,
+"github_pushed_at": "2026-12-28T01:37:29Z",
+"github_stars": 20565,
 "github_topic": "a2a",
 "homepage": "https://a2ui.org/"
 },
 "slug": "a2ui-project-a2ui",
 "sources": [
 {
-"payload_hash": "ab2f88fa72174185abe0d18a797db9a9621ddd4b633f2889588bbd2416a2d348",
-"retrieved_at": "2026-12-21T14:18:03Z",
+"payload_hash": "9293cdaca012a0b854ef82b89b35d817669c342565304f10b31db8ca51a3490b",
+"retrieved_at": "2026-12-28T15:39:21Z",
 "system": "github",
 "url": "https://github.com/a2ui-project/a2ui"
 }

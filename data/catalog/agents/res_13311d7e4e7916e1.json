@@ -28,7 +28,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 26.43,
+"adoption": 26.44,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -42,7 +42,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 65.2,
+"score": 65.3,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -51,7 +51,7 @@
 },
 "cybersecurity": {
 "components": {
-"adoption": 26.43,
+"adoption": 26.44,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -74,7 +74,7 @@
 },
 "data": {
 "components": {
-"adoption": 26.43,
+"adoption": 26.44,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -97,7 +97,7 @@
 },
 "technology": {
 "components": {
-"adoption": 26.43,
+"adoption": 26.44,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -122,7 +122,7 @@
 "external_ids": {
 "github": "CloakHQ/CloakBrowser"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -151,10 +151,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "MIT",
 "name": "CloakBrowser",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-23T18:34:21Z",
+"headline": "CloakBrowser: Chromium v159.0.8154.58.4 — Stealth Build (Pro)",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## CloakBrowser Pro: Stable advances to Chromium 159.0.8154.58.4 (all platforms)\n\nChromium `159.0.8154.58.4` is now Stable on **Linux** (x64 and ARM64), **Windows** (x64), and **macOS** (Apple Silicon and Intel).\n\nWith a valid CloakBrowser",
+"tag": "product_update",
+"url": "https://github.com/CloakHQ/CloakBrowser/releases/tag/chromium-v159.0.8154.58.4-pro"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-15T18:14:01Z",
@@ -165,33 +176,22 @@
 "summary": "## CloakBrowser Pro: Stable advances to Chromium 159.0.8154.58.1 (all platforms)\n\nChromium `159.0.8154.58.1` is now Stable on **Linux** (x64 and ARM64), **Windows** (x64), and **macOS** (Apple Silicon and Intel).\n\nWith a valid CloakBrowser",
 "tag": "product_update",
 "url": "https://github.com/CloakHQ/CloakBrowser/releases/tag/chromium-v159.0.8154.58.1-pro"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-30T20:02:43Z",
-"headline": "CloakBrowser: Chromium v158.0.8127.36.1 — Stealth Build (Pro)",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "## CloakBrowser Pro: Stable advances to Chromium 158.0.8127.36.1 (all platforms)\n\nChromium `158.0.8127.36.1` is now Stable on **Linux** (x64 and ARM64), **Windows** (x64), and **macOS** (Apple Silicon and Intel).\n\nWith a valid CloakBrowser",
-"tag": "product_update",
-"url": "https://github.com/CloakHQ/CloakBrowser/releases/tag/chromium-v158.0.8127.36.1-pro"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:11Z",
+"checked_at": "2026-12-28T15:41:25Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:10Z",
+"checked_at": "2026-12-28T15:41:24Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:11Z",
+"checked_at": "2026-12-28T15:41:26Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -201,7 +201,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:35:38Z",
+"checked_at": "2026-12-28T15:56:45Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -209,19 +209,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-02-22T08:09:57Z",
-"github_forks": 3102,
+"github_forks": 3111,
 "github_language": "Python",
-"github_open_issues": 185,
-"github_pushed_at": "2026-12-20T20:12:32Z",
-"github_stars": 36267,
+"github_open_issues": 187,
+"github_pushed_at": "2026-12-27T20:12:29Z",
+"github_stars": 36445,
 "github_topic": "ai-agents",
 "homepage": "https://cloakbrowser.dev/"
 },
 "slug": "cloakhq-cloakbrowser",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/CloakHQ/CloakBrowser"
 }

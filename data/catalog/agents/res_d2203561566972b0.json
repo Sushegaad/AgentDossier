@@ -1,0 +1,285 @@
+{
+"canonical_url": "agent-reach.ai",
+"capabilities": [],
+"category": "MCP server",
+"classification": {
+"matched": {
+"business": [
+"automation"
+],
+"data": [
+"search"
+],
+"sales": [
+"e-commerce"
+],
+"technology": [
+"api",
+"cli",
+"cloud",
+"code",
+"infrastructure",
+"llm",
+"mcp",
+"python"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": "self-hosted",
+"description": "Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaohongshu, Douyin).",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": 29.6,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": null,
+"health": 20.0,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.944,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 75.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"data": {
+"components": {
+"adoption": 29.6,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": null,
+"health": 20.0,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 76.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"sales": {
+"components": {
+"adoption": 29.6,
+"docs": 7.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": null,
+"health": 20.0,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.95,
+"governance_credited": {},
+"profile": "commercial",
+"rank": null,
+"score": 71.9,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+},
+"technology": {
+"components": {
+"adoption": 29.6,
+"docs": 7.0,
+"domain_fit": 98.4,
+"ecosystem": 7.6,
+"governance": null,
+"health": 20.0,
+"trust": 20.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.984,
+"evidence_coverage": 1.0,
+"governance_credited": {},
+"profile": "technology",
+"rank": null,
+"score": 86.5,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"governance"
+]
+}
+},
+"external_ids": {
+"github": "Panniantong/Agent-Reach",
+"mcp_registry": "ai.agent-reach/agent-reach"
+},
+"first_seen": "2026-12-28T15:30:05Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_d2203561566972b0",
+"identity": {
+"evidence": [
+"vendor_domain_product_page"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-28T15:34:36Z",
+"license": "MIT",
+"merged_ids": [
+"res_696ba26b4bf79ee5"
+],
+"name": "Agent Reach Cloud",
+"news": [
+{
+"cluster_size": 1,
+"date": "2026-12-22T08:48:39Z",
+"headline": "Agent-Reach release v1.6.3",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "中文：\n\n- YouTube 字幕不再默认先抢机器翻译，避免频繁触发限流；点开播放列表里的视频链接，也只读你给的那一条，避免为展开整个列表而超时或拿错字幕。\n- 网页阅读器遇到限流时会自动改用备用通道，不影响全网搜索；目标网页返回 404 时不再当成成功内容返回。\n- GitHub 的文件、目录和发布页链接可以直接用 `read` 读取；Reddit 被网络封锁时的提示页不再被当成帖子正文。\n- 雪球现在可以正常查沪市 ETF（如 `510300`）和美股分类股、OTC 股票",
+"tag": "product_update",
+"url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3"
+},
+{
+"cluster_size": 1,
+"date": "2026-12-12T07:18:31Z",
+"headline": "Agent-Reach release v1.6.2",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "中文：\n\n- 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。\n- 11 月以来新装时专用浏览器装不上、只能退回用电脑上的 Chrome，这个问题修好了；之前没装上的，让 AI 重新装一次专用浏览器就行。\n- B站扫码后其实没存下登录、领英中文页面查不到职位、雪球查不到北交所股票、YouTube 字幕内容缺失、V2",
+"tag": "product_update",
+"url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2"
+}
+],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"checked_at": "2026-12-28T15:40:40Z",
+"parser_version": "a2a-0.3+1.0",
+"status": "not_found"
+},
+"ard": {
+"checked_at": "2026-12-28T15:40:39Z",
+"parser_version": "ard-0.91",
+"status": "not_found"
+},
+"mcp": {
+"parser_version": "mcp-2025-06-18",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://agent-reach.ai/mcp/"
+}
+],
+"server_name": "ai.agent-reach/agent-reach",
+"status": "claimed",
+"version": "1.0.1",
+"via": "mcp_registry"
+}
+},
+"publisher_domain": "agent-reach.ai",
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-28T15:54:45Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {
+"github_archived": false,
+"github_created_at": "2026-02-24T02:10:24Z",
+"github_forks": 11578,
+"github_language": "Python",
+"github_open_issues": 299,
+"github_pushed_at": "2026-12-28T09:25:09Z",
+"github_stars": 128167,
+"github_topic": "ai-agent",
+"homepage": "https://agent-reach.ai",
+"mcp_packages": 0,
+"mcp_registry_published_at": "2026-12-26T11:53:39.997638Z",
+"mcp_registry_status": "active",
+"mcp_registry_updated_at": "2026-12-26T11:53:39.997638Z",
+"mcp_transports": [
+"streamable-http"
+]
+},
+"slug": "agent-reach-ai-agent-reach-cloud",
+"sources": [
+{
+"payload_hash": "e3c0a710ac42a964b7f9ae6c56deb7a86cca3ea94c7d403eeb90a9ac95179979",
+"retrieved_at": "2026-12-28T15:30:05Z",
+"system": "mcp_registry",
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agent-reach/agent-reach"
+},
+{
+"payload_hash": "5e84497ff04aee7185b26319640f88cc0df47af7cc6e543fa352126fd2721b74",
+"retrieved_at": "2026-12-28T15:34:36Z",
+"system": "github",
+"url": "https://github.com/Panniantong/Agent-Reach"
+}
+],
+"tags": [
+"agent-infrastructure",
+"ai-agent",
+"ai-search",
+"automation",
+"bilibili",
+"claude-code",
+"cli",
+"cursor",
+"free-api",
+"llm-tools",
+"mcp",
+"python",
+"reddit-scraper",
+"twitter-scraper",
+"web-scraper",
+"xiaohongshu",
+"youtube-transcript"
+],
+"tenant": null,
+"traces": [],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 3,
+"security": 1,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://agent-reach.ai",
+"vendor": "agent-reach.ai"
+}

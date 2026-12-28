@@ -1,0 +1,201 @@
+{
+"canonical_url": "hirevana.ae/.well-known/ard.json",
+"capabilities": [
+"search",
+"fetch",
+"draft_job_post"
+],
+"category": null,
+"classification": {
+"matched": {
+"business": [
+"assistant"
+],
+"data": [
+"search"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Find vetted remote virtual assistants and real estate specialists, and post a job to hire free.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": null,
+"docs": 10.0,
+"domain_fit": 34.0,
+"ecosystem": 8.8,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 34.5,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+},
+"data": {
+"components": {
+"adoption": null,
+"docs": 10.0,
+"domain_fit": 34.0,
+"ecosystem": 8.8,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.55,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 35.7,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:hirevana.ae:hirevana"
+},
+"first_seen": "2026-12-28T15:42:14Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_16fade77afc3943a",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-28T15:42:14Z",
+"license": null,
+"name": "HireVAna",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:hirevana.ae:hirevana",
+"manifest_url": "https://hirevana.ae/.well-known/ard.json",
+"media_type": "application/mcp-server-card+json",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent"
+},
+"mcp": {
+"status": "claimed",
+"via": "ard-entry"
+}
+},
+"publisher_domain": "hirevana.ae",
+"representative_queries": [
+"hire a virtual assistant for a Dubai real estate agency",
+"find a remote listings admin",
+"remote cold caller for property leads",
+"post a job for a virtual assistant"
+],
+"resource_type": "mcp_server",
+"scope": "public",
+"security": {
+"advisories": 0,
+"checked_at": "2026-12-28T16:10:15Z",
+"cves": 0,
+"source": "nvd",
+"tier": 1
+},
+"signals": {},
+"slug": "hirevana-ae-hirevana",
+"sources": [
+{
+"payload_hash": "be03edce504a8fb6bb6ab226a9df4c9f85c11e3058b93fa499a5935fb5e3dc91",
+"retrieved_at": "2026-12-28T15:42:14Z",
+"system": "ard",
+"url": "https://hirevana.ae/.well-known/ard.json"
+}
+],
+"tags": [
+"hiring",
+"virtual-assistant",
+"real-estate",
+"uae"
+],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_16fade77afc3943a_9e487f10",
+"checked_on": null,
+"date": "2026-12-28",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_16fade77afc3943a_9e487f10",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:d8a6b5d9ee6a46d1a9b57adc2bb0122acfa475dfbc355663cf3f0acd6cb46e23",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of HireVAna's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_16fade77afc3943a_9e487f10/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": 1,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://hirevana.ae/.well-known/ard.json",
+"vendor": "hirevana.ae"
+}

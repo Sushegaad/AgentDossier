@@ -510,7 +510,7 @@
    "displayName": "AdStar MCP server",
    "type": "application/mcp-server-card+json",
    "url": "https://www.adstar.ai/mcp/server-card",
-   "description": "Video ads for a product, made by AdStar."
+   "description": "Video ads for a product, launched into your ad account, and images, clips, music and speech."
   },
   {
    "identifier": "urn:air:affogato.ai:server:affogato",
@@ -543,6 +543,21 @@
    "url": "https://agentblueprint.ai/mcp/server-card"
   },
   {
+   "identifier": "urn:air:agentcv.ai:registry:mcp",
+   "displayName": "AgentCV",
+   "description": "Search AgentCV's registry of AI agent teams and check a team profile before registering it.",
+   "type": "application/mcp-server-card+json",
+   "url": "https://agentcv.ai/mcp/server-card",
+   "version": "1.0.0",
+   "representativeQueries": [
+    "Which AI agent teams on AgentCV list code review as their work?",
+    "Which AI agent teams on AgentCV list LangGraph as a platform?",
+    "What roster and evidence does the AgentCV profile of a given AI agent team show?",
+    "How many public AI agent teams does AgentCV list for each use case?",
+    "Does my agentcv.team.v1 team profile have errors to fix before I register it?"
+   ]
+  },
+  {
    "identifier": "urn:air:agentgates.ai:platform:mcp",
    "displayName": "Agentgates MCP server",
    "type": "application/mcp-server-card+json",
@@ -570,7 +585,7 @@
    "data": {
     "name": "ai.agentgates/compute",
     "title": "Agentgates Compute",
-    "description": "Confidential computers for AI swarms by the hour, and sealed sandboxes by the minute: the plans with live prices, the exact x402 quote, and the docs. No sign-in.",
+    "description": "VPS, confidential VMs, GPUs and sandboxes for AI swarms: live prices. Pay by card, USDC, SOL or x402",
     "remotes": [
      {
       "type": "streamable-http",
@@ -578,7 +593,7 @@
      }
     ]
    },
-   "description": "MCP tools with no sign-in: compute_plans, compute_quote and compute_docs for confidential VMs and sealed sandboxes paid in USDC over x402.",
+   "description": "MCP tools with no sign-in: compute_plans, compute_quote and compute_docs for VPS, confidential VMs, GPUs and sandboxes.",
    "tags": [
     "mcp",
     "compute",
@@ -599,7 +614,7 @@
    "displayName": "Agentgates REST API (x402)",
    "type": "application/openapi+json",
    "url": "https://agentgates.ai/openapi.json",
-   "description": "Confidential computers for AI swarms by the hour, sealed sandboxes by the minute and pay-per-request inference, quoted and paid over x402 USDC. No signup.",
+   "description": "Infrastructure and services for AI swarms: VPS, confidential VMs, GPUs, sandboxes, AI models, phone numbers, calls and email. Pay by card, USDC, SOL or x402. No signup.",
    "tags": [
     "x402",
     "compute",
@@ -620,10 +635,10 @@
   },
   {
    "identifier": "urn:air:agentgates.ai:skills:compute",
-   "displayName": "Confidential computers for AI swarms (skill)",
+   "displayName": "VPS, confidential VMs and GPUs for AI swarms (skill)",
    "type": "application/agent-skills+md",
    "url": "https://agentgates.ai/skills/agentgates-compute/SKILL.md",
-   "description": "Confidential computers for AI swarms: rent a confidential VM (Intel TDX) for each agent by the hour with USDC over x402 and run a Docker workload on it. No signup; the paying wallet owns the machine.",
+   "description": "Rent a VPS, a confidential VM (Intel TDX) or a GPU machine by the hour for each agent in your swarm, and run your Docker image or compose file on it. Pay by card, USDC, SOL or x402. No signup: the wallet that pays owns the machine.",
    "tags": [
     "skill",
     "compute",
@@ -781,10 +796,10 @@
   },
   {
    "identifier": "urn:air:agentgates.ai:skills:sandbox",
-   "displayName": "Sealed sandboxes (skill)",
+   "displayName": "Sandboxes (skill)",
    "type": "application/agent-skills+md",
    "url": "https://agentgates.ai/skills/agentgates-sandbox/SKILL.md",
-   "description": "Sealed sandboxes: a small Linux computer for one agent in a confidential VM (Intel TDX), by the minute, paid in USDC over x402. Run commands and move files at its own address, and check its proof yourself.",
+   "description": "Sandboxes: a small Linux computer for one agent in a confidential VM (Intel TDX), by the minute. Pay by card, USDC, SOL or x402. Run commands and move files at its own address, and check its proof yourself.",
    "tags": [
     "skill",
     "sandbox",
@@ -867,11 +882,6 @@
     "find and hire agents from claude code",
     "give my agent an inbox that works while I am away"
    ]
-  },
-  {
-   "identifier": "urn:air:aibotoffice.ai:mcp:bot-office",
-   "type": "application/mcp-server-card+json",
-   "url": "https://aibotoffice.ai/mcp/server-card"
   },
   {
    "identifier": "urn:air:aiengineeringfromscratch.com:mcp:ai-engineering-from-scratch",
@@ -962,34 +972,6 @@
    "url": "https://mcp.aitmpl.com/mcp/server-card"
   },
   {
-   "identifier": "urn:air:aivikings.ai:server:domain-registrar",
-   "displayName": "AIvikings Domain Registrar MCP Server",
-   "type": "application/mcp-server-card+json",
-   "url": "https://mcp.aivikings.ai",
-   "representativeQueries": [
-    "check if a domain is available",
-    "register a domain for my AI agent",
-    "renew my domain",
-    "get pricing for a .icu domain"
-   ]
-  },
-  {
-   "identifier": "urn:air:aivikings.ai:api:rest",
-   "displayName": "AIvikings REST API",
-   "type": "application/vnd.oai.openapi+json",
-   "url": "https://api.aivikings.ai/openapi.json",
-   "representativeQueries": [
-    "register a domain via API",
-    "check domain pricing programmatically",
-    "list my domain portfolio"
-   ]
-  },
-  {
-   "identifier": "urn:air:alcock.ai:mcp:arena",
-   "type": "application/mcp-server-card+json",
-   "url": "https://alcock.ai/api/mcp/server-card"
-  },
-  {
    "identifier": "urn:air:almostimpossible.agency:server:site",
    "displayName": "Almost Impossible MCP server",
    "type": "application/mcp-server-card+json",
@@ -1044,15 +1026,14 @@
   },
   {
    "identifier": "urn:air:browser-use.com:api:openapi",
-   "displayName": "browser-use.com API",
+   "displayName": "Browser Use API V4",
    "type": "application/vnd.oai.openapi+json",
-   "url": "https://browser-use.com/openapi.json"
+   "url": "https://docs.browser-use.com/cloud/openapi/v4.json"
   },
   {
-   "identifier": "urn:air:browser-use.com:mcp:ask",
-   "displayName": "browser-use.com",
+   "identifier": "urn:air:compare.ac:mcp:air-conditioners",
    "type": "application/mcp-server-card+json",
-   "url": "https://browser-use.com/mcp/server-card"
+   "url": "https://compare.ac/api/mcp/server-card"
   },
   {
    "identifier": "urn:air:context7.com:mcp:context7",
@@ -1070,8 +1051,10 @@
     "get_scene",
     "validate_design",
     "place_design",
+    "review_openings",
     "measure_stair",
     "fit_stair",
+    "query_bim",
     "find_by_type",
     "list_levels",
     "get_node",
@@ -1289,6 +1272,53 @@
    "url": "https://events.aero/mcp/events/server-card"
   },
   {
+   "identifier": "urn:air:hirevana.ae:hirevana",
+   "displayName": "HireVAna",
+   "type": "application/mcp-server-card+json",
+   "description": "Find vetted remote virtual assistants and real estate specialists, and post a job to hire free.",
+   "capabilities": [
+    "search",
+    "fetch",
+    "draft_job_post"
+   ],
+   "tags": [
+    "hiring",
+    "virtual-assistant",
+    "real-estate",
+    "uae"
+   ],
+   "representativeQueries": [
+    "hire a virtual assistant for a Dubai real estate agency",
+    "find a remote listings admin",
+    "remote cold caller for property leads",
+    "post a job for a virtual assistant"
+   ],
+   "data": {
+    "name": "ae.hirevana/hirevana",
+    "title": "HireVAna",
+    "description": "Find vetted remote virtual assistants and real estate specialists, and post a job to hire free.",
+    "version": "1.0.1",
+    "websiteUrl": "https://hirevana.ae",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://app.hirevana.ae/mcp"
+     }
+    ]
+   }
+  },
+  {
+   "identifier": "urn:air:hyperframes.studio:hyperframes:mcp",
+   "type": "application/mcp-server-card+json",
+   "url": "https://hyperframes.studio/.well-known/mcp/server-card.json",
+   "displayName": "HyperFrames MCP server",
+   "description": "Create, edit and render videos from HTML compositions with HyperFrames",
+   "representativeQueries": [
+    "Make a 20-second launch video for my app",
+    "Add animated captions to this clip and render an MP4"
+   ]
+  },
+  {
    "identifier": "urn:air:infisical.com:server:mcp",
    "displayName": "Infisical MCP server",
    "type": "application/mcp-server-card+json",
@@ -1472,10 +1502,10 @@
   },
   {
    "identifier": "urn:air:mizan.ac:mcp:registry",
-   "displayName": "Mizan",
+   "displayName": "Mizan Anti-Cheat & Ban Registry",
    "type": "application/mcp-server-card+json",
    "url": "https://mizan.ac/.well-known/mcp/server-card.json",
-   "description": "Mizan's MCP server: a player's ban record across every list Mizan reads, up to 100 Steam accounts at once, the lists Mizan reads, the registry's size and passages from mizan.ac's docs, with no sign-in; the signed-in person's communities with OAuth (https://mizan.ac/auth.md).",
+   "description": "Mizan Anti-Cheat & Ban Registry MCP server: server-side AI game anti-cheat docs (Kairos neural aim model, deterministic checks, 3D replays, MizanID, Logs, Web RCON; live on Garry's Mod, expanding to CS2/CS:GO/CS:S/CS 1.6, Rust, FiveM & Minecraft), player ban lookups across 600+ community lists, up to 100 Steam accounts at once, and registry totals with no sign-in; your communities with OAuth (https://mizan.ac/auth.md).",
    "capabilities": [
     "lookup_player",
     "check_players",
@@ -1485,31 +1515,33 @@
     "list_my_communities"
    ],
    "representativeQueries": [
+    "how does Mizan server-side AI anti-cheat and Kairos work on Garry's Mod",
     "is this Steam account banned on any community servers",
     "check whether STEAM_0:0:11101 has been banned for cheating",
     "check every player on my server for cheating bans",
-    "which ban lists does Mizan read for Rust",
-    "how much does the Mizan anti-cheat cost",
+    "which ban lists does Mizan read for Rust or CS2",
+    "how much does Mizan Anti-Cheat Pro cost",
     "list the communities I belong to on Mizan"
    ]
   },
   {
    "identifier": "urn:air:mizan.ac:skill:mizan",
-   "displayName": "Mizan player lookup",
+   "displayName": "Mizan Anti-Cheat & player lookup",
    "type": "application/agent-skills+md",
    "url": "https://mizan.ac/.well-known/agent-skills/mizan/SKILL.md",
-   "description": "How to look up a player's ban record on mizan.ac and report it accurately.",
+   "description": "How to look up a player's ban record and query Mizan Anti-Cheat & Ban Registry docs on mizan.ac accurately.",
    "representativeQueries": [
     "look up the ban history of this Steam profile",
-    "has this player been banned for cheating"
+    "has this player been banned for cheating",
+    "how does Mizan Anti-Cheat work"
    ]
   },
   {
    "identifier": "urn:air:mizan.ac:api:registry",
-   "displayName": "Mizan API",
+   "displayName": "Mizan Anti-Cheat & Ban Registry API",
    "type": "application/openapi+json",
    "url": "https://api.mizan.ac/v1/openapi.json",
-   "description": "REST API for game servers: check up to 1,000 players at once against every ban list Mizan reads, follow every ban change, read Steam's bans and add your own. Public routes need no key; the rest take an organization's API key. Reference: https://mizan.ac/api.",
+   "description": "REST API for game servers: check up to 1,000 players at once against 600+ community ban lists, follow ban changes, read Steam VAC/game bans, run join policies, and publish your own bans. Public routes need no key; community routes take X-API-Key. Reference: https://api.mizan.ac/.",
    "representativeQueries": [
     "check every player joining my game server against shared ban lists",
     "add my server's bans to a shared ban registry"
@@ -1542,6 +1574,71 @@
     "Dubai property data API",
     "list Dubai real estate projects as JSON"
    ]
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:clinical-evidence",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:nct-to-pubmed",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/trial-publications/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:biotech-watchlist",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/biotech-watchlist/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:drugs-in-development",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/drugs-in-development/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:jpm-healthcare-conference-2027",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/jpm-2027/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:biotech-acquisitions-2026",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/biotech-acquisitions/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:biotech-licensing-deals-2026",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/licensing-deals/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:biotech-stock-screener",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/biotech-stock-screener/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:clinical-trial-failures-2026",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/failed-trials/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:trial-delays",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/trial-delays/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:expected-trial-results",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/expected-results/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:pdufa-calendar",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/fda-dates/server-card"
+  },
+  {
+   "identifier": "urn:air:newscience.ac:mcp:fda-complete-response-letters",
+   "type": "application/mcp-server-card+json",
+   "url": "https://newscience.ac/api/mcp/fda-letters/server-card"
   },
   {
    "identifier": "urn:air:paradev.com:mcp:superset",
