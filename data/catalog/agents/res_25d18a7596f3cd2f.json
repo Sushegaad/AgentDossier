@@ -23,16 +23,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-28)",
 "evidence_url": "https://cindy.app/privacy/index.html",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-28",
-"payload_hash": "852d0848d819519f5477711be67fc08548ffd299ef25fef0e60e9179948acfa0",
+"next_check": "2027-01-04",
+"payload_hash": "e732d8d9566a94f8ed09102fec52cd0ef8b84910a45deb89fa8e2748a6300dd5",
 "period_end": null,
-"retrieved_at": "2026-12-21T14:25:23Z",
+"retrieved_at": "2026-12-28T15:47:13Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -49,7 +49,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 23.51,
+"adoption": 23.58,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -63,14 +63,14 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 62.5,
+"score": 62.6,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
 },
 "technology": {
 "components": {
-"adoption": 23.51,
+"adoption": 23.58,
 "docs": 7.0,
 "domain_fit": 71.3,
 "ecosystem": 3.0,
@@ -84,7 +84,7 @@
 "governance_credited": {},
 "profile": "technology",
 "rank": null,
-"score": 69.9,
+"score": 70.0,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": []
@@ -93,7 +93,7 @@
 "external_ids": {
 "github": "makecindy/cindy"
 },
-"first_seen": "2026-12-21T14:12:44Z",
+"first_seen": "2026-12-28T15:34:36Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -115,47 +115,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:12:44Z",
+"last_seen": "2026-12-28T15:34:36Z",
 "license": "Apache-2.0",
 "name": "cindy",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-21T12:45:14Z",
-"headline": "cindy release v0.1.199-beta",
+"date": "2026-12-28T13:52:18Z",
+"headline": "cindy release v0.1.213-beta",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Desktop release 0.1.199\n\n## 更新说明\n### 🔗 任务迁移与跨设备\n任务可在两台 Host 间搬迁，运行中任务可等待或停止后搬迁，或搬入已有项目；修复 macOS 迁移误报内存不足、Windows 目录迁移受阻、远程桌面长文件名保存失败，分享文件续聊不改写原任务。 @Andrewyuan34 @KKgeigei @dashhuang\n\n### 💬 即时通讯与伙伴\n正式清单开放企业微信与钉钉组织机器人入口；IM 新任务在共享来源无订阅账号时按路由切源",
+"summary": "Desktop release 0.1.213\n\n## 更新说明\n### ✨ Host 新能力：共享模型与插件协作\nHost 现在可以使用同账号其他电脑和他人分享的模型，接上桌面后插件设置、按钮、命令、拖拽附件以及开团队、申请完全访问照常可用；微信群等插件可用共享 IM 项目并标明发言人。手机和共享任务访客能打开 Host 聊天里的图片、视频和文件，远程控制支持收发附件，手机也能编辑排队消息、设置和管理目标。 @dashhuang\n\n### 🤖 模型与引擎能力\n新增 Trus",
 "tag": "product_update",
-"url": "https://github.com/makecindy/cindy/releases/tag/v0.1.199-beta"
+"url": "https://github.com/makecindy/cindy/releases/tag/v0.1.213-beta"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-21T00:39:51Z",
-"headline": "cindy release v0.1.198",
+"date": "2026-12-28T04:57:28Z",
+"headline": "cindy release v0.1.212",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "Desktop release 0.1.198\n\n## 更新说明\n### ⚙️ Host 后台服务\n设置迁移把记忆设置、市场与团队技能及 11 类设置交给 Host 写入，混合选择先由 Host 执行再由桌面续完；Host 同时接管插件单次文本生成、目录选择和工作区草稿请求。 @dashhuang\n\n### 💬 即时通讯\n企业微信 9 项与微信 3 项设置改由 Host 处理。Discord 上下线私信改由用户开关决定，只在手动操作时发送，Host 自动启停一律静默。 @da",
+"summary": "Desktop release 0.1.212\n\n## 更新说明\n### ✨ 新能力与体验提升\n文件下载支持并行与断点续传并显示视频封面；Host 可导出上传大文件，接上 Host 后插件卡片、页面和回答结束处理照常可用。项目与模型页可移除并加回项目，分享遵循宿主机最低保留配额，独占模式支持企业自带密钥，伙伴侧栏新增紧凑列表。 @dashhuang @kafeifei @pricky777 @zqchris\n\n### 🔒 安全与隐私\n群友在插件群聊里说的话不再算本人授权；共享",
 "tag": "product_update",
-"url": "https://github.com/makecindy/cindy/releases/tag/v0.1.198"
+"url": "https://github.com/makecindy/cindy/releases/tag/v0.1.212"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:14Z",
+"checked_at": "2026-12-28T15:41:27Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:09Z",
+"checked_at": "2026-12-28T15:41:23Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:17Z",
+"checked_at": "2026-12-28T15:41:30Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -166,19 +166,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-07-22T17:49:34Z",
-"github_forks": 1572,
+"github_forks": 1660,
 "github_language": "TypeScript",
-"github_open_issues": 3311,
-"github_pushed_at": "2026-12-21T14:10:19Z",
-"github_stars": 11365,
+"github_open_issues": 3386,
+"github_pushed_at": "2026-12-28T15:33:40Z",
+"github_stars": 11718,
 "github_topic": "ai-agent",
 "homepage": "https://cindy.app"
 },
 "slug": "makecindy-cindy",
 "sources": [
 {
-"payload_hash": "ad5ee0e99f40bc4138ec5da46a2b6614b214f4d53378ff835e485a6ff9ea497d",
-"retrieved_at": "2026-12-21T14:12:44Z",
+"payload_hash": "5e84497ff04aee7185b26319640f88cc0df47af7cc6e543fa352126fd2721b74",
+"retrieved_at": "2026-12-28T15:34:36Z",
 "system": "github",
 "url": "https://github.com/makecindy/cindy"
 }

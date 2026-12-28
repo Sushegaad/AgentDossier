@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 26.73,
+"adoption": 26.76,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "alchaincyf/nuwa-skill"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,10 +65,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "MIT",
 "name": "nuwa-skill",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-23T11:16:07Z",
+"headline": "nuwa-skill release v2.0.3",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "## v2.0.3\n\n- **多人访谈不再容易张冠李戴。** 没有说话人标签的字幕和转写稿，现在要求先分清每段是谁说的再提炼：主持人的前提和质疑记成当时的处境，分不清的标「说话人待核」，录制时间按内容判断。案例卡同样只把本人的回应写成他的做法。感谢 @5222sunima 在 #114 里报告这个问题。\n- **安装更小。** 安装目录从 43MB 降到 2.7MB，宣传图片移到了 Release；手动安装改用 `git clone --depth 1`。\n- 修正 READ",
+"tag": "product_update",
+"url": "https://github.com/alchaincyf/nuwa-skill/releases/tag/v2.0.3"
+},
 {
 "cluster_size": 1,
 "date": "2026-11-17T06:07:14Z",
@@ -79,33 +90,22 @@
 "summary": "## v2.0.2\n\nFix: `scripts/quality_check.py` no longer flags English-language person skills for missing trigger phrases, research date or first-hand / second-hand source groups when they use common English wording.\n\n- Trigger phrases now also",
 "tag": "product_update",
 "url": "https://github.com/alchaincyf/nuwa-skill/releases/tag/v2.0.2"
-},
-{
-"cluster_size": 1,
-"date": "2026-11-10T00:41:13Z",
-"headline": "nuwa-skill release v2.0.1",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "用 v2 把芒格和乔布斯两个 Skill 实际升级了一遍，把过程中暴露的问题修进了手册。\n\n## 修了什么\n\n- **运行纪律第 2 条拆开**：问到本人亲身经历过、但案例库没收的往事，照模型确实记得的讲全，不再降格成「按思路推的」。乔布斯的封存题因此从 4 分回到 7 分（满分 8）。\n- **案例编号不写进回答**。\n- **验证更严**：被测 Skill 拷到隔离目录再测；升级时把旧版作为第三臂；封存题先让裸答试答，全对的换掉；任务题评分分两步，先不给评分方案例库；盲评",
-"tag": "product_update",
-"url": "https://github.com/alchaincyf/nuwa-skill/releases/tag/v2.0.1"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:57Z",
+"checked_at": "2026-12-28T15:42:13Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:55Z",
+"checked_at": "2026-12-28T15:42:12Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:58Z",
+"checked_at": "2026-12-28T15:42:13Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -115,7 +115,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:35:32Z",
+"checked_at": "2026-12-28T15:56:36Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
@@ -123,19 +123,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-04-05T04:33:04Z",
-"github_forks": 5136,
+"github_forks": 5165,
 "github_language": "Python",
-"github_open_issues": 8,
-"github_pushed_at": "2026-12-21T09:04:39Z",
-"github_stars": 40943,
+"github_open_issues": 2,
+"github_pushed_at": "2026-12-28T09:14:10Z",
+"github_stars": 41482,
 "github_topic": "ai-agents",
 "homepage": "https://www.huasheng.ai/skills/nuwa-skill/"
 },
 "slug": "alchaincyf-nuwa-skill",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/alchaincyf/nuwa-skill"
 }

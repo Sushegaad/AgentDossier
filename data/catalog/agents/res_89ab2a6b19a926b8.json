@@ -18,7 +18,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 29.92,
+"adoption": 29.93,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 1.5,
@@ -43,7 +43,7 @@
 "external_ids": {
 "github": "garrytan/gstack"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -65,31 +65,31 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "MIT",
 "name": "gstack",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-18T21:24:00Z",
-"headline": "gstack v1.113.1.0",
+"date": "2026-12-27T23:26:55Z",
+"headline": "gstack v1.116.0.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## gstack v1.113.1.0 (regression release)\n\n**Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carr",
+"summary": "## gstack 1.116.0.0\n\n**Includes a security fix. Please update.** Run `/gstack-upgrade`.\n\n### Before you update\n\n- **New installs now count how gstack is used, without your name or an ID for you or your computer.** If you already have gstack",
 "tag": "product_update",
-"url": "https://github.com/garrytan/gstack/releases/tag/v1.113.1.0"
+"url": "https://github.com/garrytan/gstack/releases/tag/v1.116.0.0"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-18T02:03:50Z",
-"headline": "gstack v1.113.0.0",
+"date": "2026-12-26T05:49:17Z",
+"headline": "gstack v1.115.0.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## gstack v1.113.0.0\n\n### What's new\n\n- Retired the one-off `measure-journal-read.yml` workflow and redundant `pr-title-sync.yml` workflow while keeping `bin/gstack-pr-title-rewrite.sh` and `crew/scripts/measure-journal-read.ts` intact. ([#",
+"summary": "## gstack 1.115.0.0\n\n**Includes a security fix. Please update.** Run `/gstack-upgrade`.\n\n### Before you update\n\n- **`/qa`, `/qa-only` and `/design-review` are gone.** Upgrading removes them from Claude Code, Codex and every other tool. In o",
 "tag": "product_update",
-"url": "https://github.com/garrytan/gstack/releases/tag/v1.113.0.0"
+"url": "https://github.com/garrytan/gstack/releases/tag/v1.115.0.0"
 }
 ],
 "news_checked": true,
@@ -113,19 +113,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-11T21:22:45Z",
-"github_forks": 21488,
+"github_forks": 21563,
 "github_language": "TypeScript",
-"github_open_issues": 71,
-"github_pushed_at": "2026-12-21T13:59:21Z",
-"github_stars": 145223,
+"github_open_issues": 76,
+"github_pushed_at": "2026-12-28T12:35:44Z",
+"github_stars": 146172,
 "github_topic": "ai-agents",
 "homepage": null
 },
 "slug": "garrytan-gstack",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/garrytan/gstack"
 }

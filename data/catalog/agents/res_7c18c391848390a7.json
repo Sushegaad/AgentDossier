@@ -4,9 +4,6 @@
 "category": "MCP server",
 "classification": {
 "matched": {
-"data": [
-"data"
-],
 "technology": [
 "mcp"
 ]
@@ -16,33 +13,9 @@
 "commercial": null,
 "compliance": [],
 "deployment": null,
-"description": "US AC, heat pump (BTU/SEER2/5F), space heater, purifier & dehumidifier live prices & open data.",
+"description": "43 HVAC tools: quote check, 2027 rebates, match quiz, heat pumps, diesel heaters & live AC prices.",
 "disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
 "domains": {
-"data": {
-"components": {
-"adoption": null,
-"docs": 7.0,
-"domain_fit": 34.0,
-"ecosystem": 9.6,
-"governance": null,
-"health": 20.0,
-"trust": 21.0
-},
-"components_version": "components-from-signals-1.0",
-"confidence": 0.34,
-"evidence_coverage": 0.75,
-"governance_credited": {},
-"profile": "data",
-"rank": null,
-"score": 55.0,
-"score_version": "sar-score-2.0",
-"source": "classifier",
-"unknown": [
-"adoption",
-"governance"
-]
-},
 "technology": {
 "components": {
 "adoption": null,
@@ -71,7 +44,7 @@
 "external_ids": {
 "mcp_registry": "ac.compare/air-conditioners"
 },
-"first_seen": "2026-12-21T14:08:22Z",
+"first_seen": "2026-12-28T15:30:04Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -93,15 +66,15 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:08:22Z",
+"last_seen": "2026-12-28T15:30:04Z",
 "license": null,
-"name": "compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset",
+"name": "compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
 "card_url": "https://compare.ac/.well-known/agent-card.json",
-"checked_at": "2026-12-21T14:20:17Z",
+"checked_at": "2026-12-28T15:41:31Z",
 "parser_version": "a2a-0.3+1.0",
 "signed": false,
 "skills": [
@@ -110,15 +83,28 @@
 "Verify 2026/2027 state and utility heat pump rebates and Section 25C status",
 "Interactive BTU & Mini-Split Sizing Calculator",
 "Match replacement HEPA and MERV filters",
-"Find live winter clearance deals, gift-card picks, and verified store promo codes"
+"Find live winter clearance deals, gift-card picks, and verified store promo codes",
+"Match top 3 ACs, heat pumps, or air-quality units with live prices and 2027 rebates",
+"Compare 22 whole-house central heat pumps by line set, backup heat, and 5F output",
+"Compare 38 VEVOR diesel air heaters by DOE real heat output, safety, and live price",
+"Compare 12 portable air conditioners sold in Australia by kW, room size, and cost per hour",
+"Check whether an HVAC contractor installation or repair quote is fair",
+"Compare US HVAC contractor field-service software pricing by crew size"
 ],
 "status": "verified",
-"version": "1.2.0"
+"version": "1.3.0"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:16Z",
+"checked_at": "2026-12-28T15:41:30Z",
+"entries": 1,
+"errors": [
+"entries[0]: missing required term 'displayName'"
+],
 "parser_version": "ard-0.91",
-"status": "not_found"
+"sources": [
+"https://compare.ac/.well-known/ai-catalog.json"
+],
+"status": "invalid"
 },
 "mcp": {
 "parser_version": "mcp-2025-06-18",
@@ -130,7 +116,7 @@
 ],
 "server_name": "ac.compare/air-conditioners",
 "status": "claimed",
-"version": "1.2.0",
+"version": "1.14.0",
 "via": "mcp_registry"
 }
 },
@@ -139,25 +125,25 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:30:11Z",
+"checked_at": "2026-12-28T15:52:23Z",
 "cves": 0,
 "source": "nvd",
 "tier": 1
 },
 "signals": {
 "mcp_packages": 0,
-"mcp_registry_published_at": "2026-12-13T05:34:20.064657Z",
+"mcp_registry_published_at": "2026-12-26T16:26:22.018494Z",
 "mcp_registry_status": "active",
-"mcp_registry_updated_at": "2026-12-13T05:34:20.064657Z",
+"mcp_registry_updated_at": "2026-12-26T16:26:22.018494Z",
 "mcp_transports": [
 "streamable-http"
 ]
 },
-"slug": "compare-ac-compare-ac-us-air-conditioner-heat-pump-heater-air-quality-prices-and",
+"slug": "compare-ac-compare-ac-hvac-quote-check-2027-rebates-central-diesel-heaters-ac-pr",
 "sources": [
 {
-"payload_hash": "1f80be507e1364bb79587b23d1812d2a9c6518f273ed7e225fbc3a0696122af8",
-"retrieved_at": "2026-12-21T14:08:22Z",
+"payload_hash": "b09a45480337f26c164ef5f6564e04c5aefbeab8f5a4bd9793cdddde502ee3a1",
+"retrieved_at": "2026-12-28T15:30:04Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.compare/air-conditioners"
 }
@@ -225,6 +211,38 @@
 "tier": 1,
 "title": "Registry probe of compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset's discovery endpoints",
 "url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_7c18c391848390a7_b3dcc806/",
+"vendor_response": null
+},
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_7c18c391848390a7_fd963a67",
+"checked_on": null,
+"date": "2026-12-28",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_7c18c391848390a7_fd963a67",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agent2Agent (A2A) document",
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "A2A verified (unsigned); ARD invalid (1 validation error)",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:186256ec6a4ea9bca3e4bd27db8303e1cc5f51f4f747a8ca0d4fb2a0a028ce6d",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_7c18c391848390a7_fd963a67/",
 "vendor_response": null
 }
 ],

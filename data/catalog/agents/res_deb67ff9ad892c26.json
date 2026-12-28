@@ -14,7 +14,7 @@
 "external_ids": {
 "github": "nesquena/hermes-webui"
 },
-"first_seen": "2026-12-21T14:09:25Z",
+"first_seen": "2026-12-28T15:31:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -49,47 +49,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:25Z",
+"last_seen": "2026-12-28T15:31:31Z",
 "license": "MIT",
 "name": "hermes-webui",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-14T01:49:30Z",
-"headline": "hermes-webui release exp-v0.52.801",
+"date": "2026-12-27T08:24:53Z",
+"headline": "hermes-webui release exp-v0.52.804",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* release(exp): v0.52.801 — #9161 non-string base_url context-length lookup fix by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9677\n* fix: a non-string base_url must not carry a custom provider key in",
+"summary": "## What's Changed\n* Stage #9727: model-discovery probe robustness by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9761\n* fix(models): don't follow redirects on model-discovery probes by @nesquena-hermes in https://githu",
 "tag": "product_update",
-"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.801"
+"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.804"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-13T21:34:52Z",
-"headline": "hermes-webui release exp-v0.52.800",
+"date": "2026-12-25T17:24:14Z",
+"headline": "hermes-webui release exp-v0.52.803",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* docs(changelog): stamp v0.52.786 by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9633\n* Release exp-v0.52.798: Composer: close the slash suggestion list when focus leaves the composer (#9467) by @nes",
+"summary": "## What's Changed\n* test: integrate cron and approval test repairs (#9730, #9722) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9748\n* test(approvals): accept the Agent's permanent-only Always grant by @nesquena-herme",
 "tag": "product_update",
-"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.800"
+"url": "https://github.com/nesquena/hermes-webui/releases/tag/exp-v0.52.803"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:46Z",
+"checked_at": "2026-12-28T15:42:00Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:45Z",
+"checked_at": "2026-12-28T15:41:59Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:46Z",
+"checked_at": "2026-12-28T15:42:00Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -99,7 +99,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:36:23Z",
+"checked_at": "2026-12-28T15:57:38Z",
 "cves": 2,
 "source": "nvd",
 "tier": 1
@@ -109,17 +109,17 @@
 "github_created_at": "2026-03-30T21:50:12Z",
 "github_forks": 2900,
 "github_language": "Python",
-"github_open_issues": 1211,
-"github_pushed_at": "2026-12-21T06:00:29Z",
-"github_stars": 19878,
+"github_open_issues": 1235,
+"github_pushed_at": "2026-12-28T12:56:15Z",
+"github_stars": 19927,
 "github_topic": "ai-agents",
 "homepage": "https://get-hermes.ai/setup"
 },
 "slug": "nesquena-hermes-webui",
 "sources": [
 {
-"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
-"retrieved_at": "2026-12-21T14:09:25Z",
+"payload_hash": "76848bbe2db00eb05c326e9b0ed6498b123a43cf70971471e22d5e5d7c6c7029",
+"retrieved_at": "2026-12-28T15:31:31Z",
 "system": "github",
 "url": "https://github.com/nesquena/hermes-webui"
 }

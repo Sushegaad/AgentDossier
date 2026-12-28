@@ -11,16 +11,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "Vendor-claimed (vendor page, 2026-12-21)",
+"display": "Vendor-claimed (vendor page, 2026-12-28)",
 "evidence_url": "https://docs.composio.dev/docs/security/vendor-security-review",
 "framework": "fedramp",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-28",
-"payload_hash": "b59dfd74d4c5e4e93bb872e7e73fe3567fa0cb3c3fc3d4dba6a9c92e533214a7",
+"next_check": "2027-01-04",
+"payload_hash": "4ebd40af1a838ce466ee2b1e5a1509deb22b912a04f1e5dd488551569e150472",
 "period_end": null,
-"retrieved_at": "2026-12-21T14:25:43Z",
+"retrieved_at": "2026-12-28T15:47:31Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -37,16 +37,16 @@
 "detail": {
 "pages_visited": 5
 },
-"display": "DPA available: Vendor-claimed (vendor page, 2026-12-21)",
+"display": "DPA available: Vendor-claimed (vendor page, 2026-12-28)",
 "evidence_url": "https://docs.composio.dev/docs/security/overview",
 "framework": "gdpr",
 "issued": null,
 "issuer": null,
 "match_confidence": 1.0,
-"next_check": "2026-12-28",
-"payload_hash": "54be083e63f0dddfc47f21b3387761c86c09dcb18caca93808fc9b755b921301",
+"next_check": "2027-01-04",
+"payload_hash": "d603f82aa072a8b76f101c267fa68177d9ba9f394ffeaeb1b72dcee683e954ea",
 "period_end": null,
-"retrieved_at": "2026-12-21T14:25:43Z",
+"retrieved_at": "2026-12-28T15:47:31Z",
 "review_reason": "framework named on the vendor's own page",
 "reviewer": null,
 "scope": "entity",
@@ -113,7 +113,7 @@
 "external_ids": {
 "github": "ComposioHQ/composio"
 },
-"first_seen": "2026-12-21T14:08:22Z",
+"first_seen": "2026-12-28T15:30:04Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -196,7 +196,7 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "Apache-2.0",
 "merged_ids": [
 "res_46affc1a027cd9da"
@@ -205,36 +205,36 @@
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-21T11:09:15Z",
-"headline": "composio: CLI Beta @composio/cli@0.6.10-beta.655",
+"date": "2026-12-28T14:40:33Z",
+"headline": "composio: CLI Beta @composio/cli@0.6.10-beta.659",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* docs: document managed app rate limits by @shashwatsnghcomposio in https://github.com/ComposioHQ/composio/pull/5767\n* docs: add rate limits section to Instant Tools by @shashwatsnghcomposio in https://github.com/Composio",
+"summary": "## What's Changed\n* docs: use specific SharePoint scopes instead of .default by @composio-zen[bot] in https://github.com/ComposioHQ/composio/pull/5955\n* fix(ci): run the CLI release upgrade check apart from the build by @jkomyno in https://",
 "tag": "product_update",
-"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/cli%400.6.10-beta.655"
+"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/cli%400.6.10-beta.659"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-20T23:50:21Z",
-"headline": "composio: CLI @composio/cli@0.6.9",
+"date": "2026-12-23T15:53:58Z",
+"headline": "composio: CLI Beta @composio/cli@0.6.10-beta.658",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## What's Changed\n* docs: update toolkits, API spec, and meta tools data by @sdkrelease[bot] in https://github.com/ComposioHQ/composio/pull/5859\n* docs: update guides for SDK changes by @sdkrelease[bot] in https://github.com/ComposioHQ/comp",
+"summary": "## What's Changed\n* docs: add Organization and account page (DEVREL-389) by @olearycrew in https://github.com/ComposioHQ/composio/pull/5918\n* docs: explain multiple accounts in Composio Connect by @claude[bot] in https://github.com/Composio",
 "tag": "product_update",
-"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/cli%400.6.9"
+"url": "https://github.com/ComposioHQ/composio/releases/tag/%40composio/cli%400.6.10-beta.658"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:32Z",
+"checked_at": "2026-12-28T15:41:48Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:31Z",
+"checked_at": "2026-12-28T15:41:46Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -242,7 +242,7 @@
 "evidence_url": "https://github.com/ComposioHQ/composio",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:20:33Z",
+"checked_at": "2026-12-28T15:41:48Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -254,7 +254,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:29:51Z",
+"checked_at": "2026-12-28T15:52:02Z",
 "cves": 13,
 "source": "nvd",
 "tier": 1
@@ -275,11 +275,11 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2024-02-23T13:58:27Z",
-"github_forks": 5053,
+"github_forks": 5062,
 "github_language": "TypeScript",
-"github_open_issues": 155,
-"github_pushed_at": "2026-12-21T13:14:36Z",
-"github_stars": 31697,
+"github_open_issues": 165,
+"github_pushed_at": "2026-12-28T15:06:35Z",
+"github_stars": 31789,
 "github_topic": "ai-agents",
 "homepage": "https://docs.composio.dev",
 "observed_popularity": "Not captured",
@@ -295,13 +295,13 @@
 "sources": [
 {
 "payload_hash": "437a4f7602ed2d97d35fbf01e0d776a176d1df76e8b63ac0c3134989f55866ef",
-"retrieved_at": "2026-12-21T14:08:22Z",
+"retrieved_at": "2026-12-28T15:30:04Z",
 "system": "seed_xlsx",
 "url": "https://github.com/ComposioHQ/composio"
 },
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/ComposioHQ/composio"
 }
@@ -311,10 +311,10 @@
 "agents",
 "ai",
 "ai-agents",
+"ai-governance",
+"ai-tools",
 "aiagents",
 "developer-tools",
-"function-calling",
-"gpt-4",
 "javascript",
 "js",
 "llm",
@@ -322,7 +322,7 @@
 "mcp",
 "python",
 "remote-mcp-server",
-"sse",
+"tool-calling",
 "typescript"
 ],
 "tenant": null,

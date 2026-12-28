@@ -17,7 +17,7 @@
 "domains": {
 "technology": {
 "components": {
-"adoption": 25.31,
+"adoption": 25.32,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 2.4,
@@ -42,7 +42,7 @@
 "external_ids": {
 "github": "NVIDIA/NemoClaw"
 },
-"first_seen": "2026-12-21T14:09:25Z",
+"first_seen": "2026-12-28T15:31:31Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -125,10 +125,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:25Z",
+"last_seen": "2026-12-28T15:31:31Z",
 "license": "Apache-2.0",
 "name": "NemoClaw",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-23T11:08:16Z",
+"headline": "NemoClaw v0.1.2",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "Staged from `a2e1c279ee18dd364b4a387e8a2737eb1950e87b` with the images tested in `v0.1.2-rc.4`.\n\n## Support matrix\n\n**Release artifacts** lists what v0.1.2 ships for each configuration. **Tested** identifies results from earlier releases an",
+"tag": "product_update",
+"url": "https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.2"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-17T06:38:37Z",
@@ -139,33 +150,22 @@
 "summary": "Staged from `eb327ae232821f3ab7502021c2c8eab9d9657d75`. The agent and proxy images are the ones CI checked at `eb327ae232821f3ab7502021c2c8eab9d9657d75`.\n\n## Support matrix\n\n**Release artifacts** lists what v0.1.0 ships for each configurati",
 "tag": "product_update",
 "url": "https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.1"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-04T05:08:59Z",
-"headline": "NemoClaw v0.1.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "Staged from `7b93b56dfe019213106c6a9d231055b8dec0a718`. The agent and proxy images are the ones CI checked at `7b93b56dfe019213106c6a9d231055b8dec0a718`.\n\n## CLI\n\nEach archive holds one platform's `nemoclaw` CLI with OpenTofu and the provid",
-"tag": "product_update",
-"url": "https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:35Z",
+"checked_at": "2026-12-28T15:41:50Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:34Z",
+"checked_at": "2026-12-28T15:41:48Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:36Z",
+"checked_at": "2026-12-28T15:41:50Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -175,7 +175,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:36:13Z",
+"checked_at": "2026-12-28T15:57:26Z",
 "cves": 30,
 "source": "nvd",
 "tier": 1
@@ -183,19 +183,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-15T17:04:09Z",
-"github_forks": 3267,
+"github_forks": 3276,
 "github_language": "Rust",
-"github_open_issues": 310,
-"github_pushed_at": "2026-12-21T12:25:28Z",
-"github_stars": 23253,
+"github_open_issues": 304,
+"github_pushed_at": "2026-12-28T15:22:46Z",
+"github_stars": 23331,
 "github_topic": "ai-agents",
 "homepage": "https://docs.nvidia.com/nemoclaw/latest/"
 },
 "slug": "nvidia-nemoclaw",
 "sources": [
 {
-"payload_hash": "2c3dd43e9715092a2ae6033b323891c76bc7dada3f2dd07711ada0b687950a20",
-"retrieved_at": "2026-12-21T14:09:25Z",
+"payload_hash": "76848bbe2db00eb05c326e9b0ed6498b123a43cf70971471e22d5e5d7c6c7029",
+"retrieved_at": "2026-12-28T15:31:31Z",
 "system": "github",
 "url": "https://github.com/NVIDIA/NemoClaw"
 }

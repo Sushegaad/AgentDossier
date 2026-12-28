@@ -27,7 +27,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 29.51,
+"adoption": 29.54,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 6.6,
@@ -41,7 +41,7 @@
 "governance_credited": {},
 "profile": "general",
 "rank": null,
-"score": 74.1,
+"score": 74.2,
 "score_version": "sar-score-2.0",
 "source": "classifier",
 "unknown": [
@@ -50,7 +50,7 @@
 },
 "regulatory": {
 "components": {
-"adoption": 29.51,
+"adoption": 29.54,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 6.6,
@@ -73,7 +73,7 @@
 },
 "technology": {
 "components": {
-"adoption": 29.51,
+"adoption": 29.54,
 "docs": 7.0,
 "domain_fit": 81.0,
 "ecosystem": 6.6,
@@ -98,7 +98,7 @@
 "external_ids": {
 "github": "paperclipai/paperclip"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -157,10 +157,21 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "MIT",
 "name": "paperclip",
 "news": [
+{
+"cluster_size": 1,
+"date": "2026-12-22T17:37:02Z",
+"headline": "paperclip release v2026.1221.0",
+"kind": "vendor",
+"link_confidence": 1.0,
+"outlet": "GitHub releases",
+"summary": "# Paperclip v2026.1221.0\n\n> Released: 2026-12-21\n\nPaperclip v2026.1221.0 carries 292 commits on top of v2026.1214.0. Companies get hard execution guardrails: a cap on attempted runs, an Emergency STOP that verifies everything actually stopp",
+"tag": "product_update",
+"url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0"
+},
 {
 "cluster_size": 1,
 "date": "2026-12-14T21:50:31Z",
@@ -171,28 +182,17 @@
 "summary": "# Paperclip v2026.1214.0\n\n> Released: 2026-12-14\n\nPaperclip v2026.1214.0 carries 376 commits, promoted from `2026.1209.0-beta.0`. This is a quality release on top of v2026.1207.0: the board gets noticeably faster on large companies, task li",
 "tag": "product_update",
 "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0"
-},
-{
-"cluster_size": 1,
-"date": "2026-12-08T00:27:34Z",
-"headline": "paperclip release v2026.1207.0",
-"kind": "vendor",
-"link_confidence": 1.0,
-"outlet": "GitHub releases",
-"summary": "# Paperclip v2026.1207.0\n\n> Released: 2026-12-07\n\nPaperclip v2026.1207.0 carries 465 commits, promoted from `2026.1203.0-beta.0`. The headline is a headless way to run a board: the `paperclipai` package now also installs a `pc` command and",
-"tag": "product_update",
-"url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:21:37Z",
+"checked_at": "2026-12-28T15:42:49Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:21:36Z",
+"checked_at": "2026-12-28T15:42:48Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
@@ -200,7 +200,7 @@
 "evidence_url": "https://paperclip.ing",
 "note": "named in the resource's own tags",
 "probe": {
-"checked_at": "2026-12-21T14:21:38Z",
+"checked_at": "2026-12-28T15:42:49Z",
 "status": "not_found"
 },
 "source": "self_description",
@@ -212,7 +212,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:34:13Z",
+"checked_at": "2026-12-28T15:55:58Z",
 "cves": 6,
 "source": "nvd",
 "tier": 1
@@ -220,19 +220,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2026-03-02T15:01:51Z",
-"github_forks": 20614,
+"github_forks": 20841,
 "github_language": "TypeScript",
-"github_open_issues": 6977,
-"github_pushed_at": "2026-12-21T14:04:42Z",
-"github_stars": 123463,
+"github_open_issues": 7003,
+"github_pushed_at": "2026-12-28T15:29:48Z",
+"github_stars": 124949,
 "github_topic": "ai-agents",
 "homepage": "https://paperclip.ing"
 },
 "slug": "paperclipai-paperclip",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/paperclipai/paperclip"
 }

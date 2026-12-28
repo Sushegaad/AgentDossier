@@ -44,7 +44,7 @@
 "external_ids": {
 "mcp_registry": "ai.agentmesh/mesh"
 },
-"first_seen": "2026-12-21T14:08:23Z",
+"first_seen": "2026-12-28T15:30:05Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -60,25 +60,32 @@
 },
 "issues": {
 "advisories": 0,
-"cves": 0,
+"cves": 1,
 "incidents": 0,
-"links": [],
+"links": [
+{
+"date": "2026-12-23",
+"kind": "cve",
+"title": "CVE-2026-158228",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158228"
+}
+],
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:08:23Z",
+"last_seen": "2026-12-28T15:30:05Z",
 "license": null,
 "name": "AgentMesh",
 "news": [],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:19:22Z",
+"checked_at": "2026-12-28T15:40:46Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:19:21Z",
+"checked_at": "2026-12-28T15:40:45Z",
 "entries": 2,
 "parser_version": "ard-0.91",
 "sources": [
@@ -105,8 +112,8 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:33:09Z",
-"cves": 0,
+"checked_at": "2026-12-28T15:55:16Z",
+"cves": 1,
 "source": "nvd",
 "tier": 1
 },
@@ -122,8 +129,8 @@
 "slug": "agentmesh-ai-agentmesh",
 "sources": [
 {
-"payload_hash": "0c121c4f71fd6667f545c21d4d446c5e60bae9924f21fdf0b8136db5d1a79113",
-"retrieved_at": "2026-12-21T14:08:23Z",
+"payload_hash": "49a1eecaef35c54a0db574ad7515766b5be2fab01e4a148c5e90de858e6397f0",
+"retrieved_at": "2026-12-28T15:30:05Z",
 "system": "mcp_registry",
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentmesh/mesh"
 }
@@ -166,7 +173,7 @@
 "trust": {
 "compliance": 5,
 "identity": 2,
-"issues": 1,
+"issues": 3,
 "protocols": 1,
 "security": 1,
 "traces": 5,

@@ -24,7 +24,7 @@
 "domains": {
 "business": {
 "components": {
-"adoption": 29.51,
+"adoption": 29.53,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -47,7 +47,7 @@
 },
 "data": {
 "components": {
-"adoption": 29.51,
+"adoption": 29.53,
 "docs": 7.0,
 "domain_fit": 34.0,
 "ecosystem": 3.0,
@@ -70,7 +70,7 @@
 },
 "technology": {
 "components": {
-"adoption": 29.51,
+"adoption": 29.53,
 "docs": 7.0,
 "domain_fit": 56.4,
 "ecosystem": 3.0,
@@ -95,7 +95,7 @@
 "external_ids": {
 "github": "thedotmack/claude-mem"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -124,47 +124,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "Apache-2.0",
 "name": "claude-mem",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-21T09:50:32Z",
-"headline": "claude-mem release v17.18.0",
+"date": "2026-12-28T05:49:04Z",
+"headline": "claude-mem release v18.0.1",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Follow a question back to the evidence\n\n- **MemSearch can reuse what it learns from a follow-up.** Start with search, timeline and selected observations as usual. If a deployment note says a rollout succeeded but leaves out which servic",
+"summary": "### Memory comes back by itself on macOS\n\nA worker that has been running for a long time on a Mac can lose its connection to the keychain. From then on it can't read your Claude login, and nothing is saved, even though you are still signed",
 "tag": "product_update",
-"url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0"
+"url": "https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-20T23:10:51Z",
-"headline": "claude-mem release v17.17.0",
+"date": "2026-12-28T04:24:36Z",
+"headline": "claude-mem release v18.0.0",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "### Your year in review, at your pace\n\n- **Come back to Wrapped when you are ready.** The native invitation in supported Claude and Codex windows stays open without a countdown. Switch windows to hide it and return to the same window to bri",
+"summary": "### Personal AI: type `/me`\n\nClaude-Mem has always remembered your work. Now it can know you: your stories, the people who matter to you, and what you like and how that changed. It lives in a folder of plain files on your own computer, and",
 "tag": "product_update",
-"url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.17.0"
+"url": "https://github.com/thedotmack/claude-mem/releases/tag/v18.0.0"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:11Z",
+"checked_at": "2026-12-28T15:41:25Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:09Z",
+"checked_at": "2026-12-28T15:41:23Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:12Z",
+"checked_at": "2026-12-28T15:41:26Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -174,7 +174,7 @@
 "scope": "public",
 "security": {
 "advisories": 0,
-"checked_at": "2026-12-21T14:34:12Z",
+"checked_at": "2026-12-28T15:55:59Z",
 "cves": 1,
 "source": "nvd",
 "tier": 1
@@ -182,19 +182,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2025-08-31T20:50:03Z",
-"github_forks": 10900,
+"github_forks": 11024,
 "github_language": "TypeScript",
-"github_open_issues": 119,
-"github_pushed_at": "2026-12-21T14:09:00Z",
-"github_stars": 123688,
+"github_open_issues": 136,
+"github_pushed_at": "2026-12-28T15:24:19Z",
+"github_stars": 124403,
 "github_topic": "ai-agents",
 "homepage": "https://claude-mem.ai"
 },
 "slug": "thedotmack-claude-mem",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/thedotmack/claude-mem"
 }

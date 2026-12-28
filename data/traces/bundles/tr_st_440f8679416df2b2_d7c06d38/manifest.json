@@ -1,0 +1,25 @@
+{
+ "agent": "res_440f8679416df2b2",
+ "date": "2026-12-28",
+ "harness_version": "probe-1.0",
+ "id": "tr_st_440f8679416df2b2_d7c06d38",
+ "kind": "self_test",
+ "name": "fda-complete-response-letters",
+ "protocols": {
+  "ard": {
+   "errors": [
+    "missing required term 'displayName'"
+   ],
+   "identifier": "urn:air:newscience.ac:mcp:fda-complete-response-letters",
+   "manifest_url": "https://newscience.ac/.well-known/ai-catalog.json",
+   "media_type": "application/mcp-server-card+json",
+   "parser_version": "ard-0.91",
+   "status": "invalid",
+   "trust_manifest": "absent",
+   "warnings": [
+    "representativeQueries should contain 2-5 examples (entry will be hard to find by search)"
+   ]
+  }
+ },
+ "slug": "newscience-ac-fda-complete-response-letters"
+}

@@ -1,0 +1,187 @@
+{
+"canonical_url": "agentcv.ai/mcp/server-card",
+"capabilities": [],
+"category": null,
+"classification": {
+"matched": {
+"business": [
+"teams"
+],
+"data": [
+"search"
+]
+},
+"taxonomy_version": "sar-taxonomy-1.0"
+},
+"commercial": null,
+"compliance": [],
+"deployment": null,
+"description": "Search AgentCV's registry of AI agent teams and check a team profile before registering it.",
+"disclaimer": "Reference implementation by Hemant Naik. Compliance information is compiled from the sources shown as of the date shown. It is not an assessment, certification, legal opinion or recommendation. Confirm current status with the vendor and the issuing body.",
+"domains": {
+"business": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.5,
+"governance_credited": {},
+"profile": "general",
+"rank": null,
+"score": 33.1,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+},
+"data": {
+"components": {
+"adoption": null,
+"docs": 9.0,
+"domain_fit": 34.0,
+"ecosystem": 7.6,
+"governance": null,
+"health": null,
+"trust": 21.0
+},
+"components_version": "components-from-signals-1.0",
+"confidence": 0.34,
+"evidence_coverage": 0.55,
+"governance_credited": {},
+"profile": "data",
+"rank": null,
+"score": 34.0,
+"score_version": "sar-score-2.0",
+"source": "classifier",
+"unknown": [
+"adoption",
+"health",
+"governance"
+]
+}
+},
+"external_ids": {
+"ard": "urn:air:agentcv.ai:registry:mcp"
+},
+"first_seen": "2026-12-28T15:40:43Z",
+"governance": {
+"certification_disclaimer": true,
+"claims": [],
+"evidence_urls": []
+},
+"id": "res_bf2682636df67e8a",
+"identity": {
+"evidence": [
+"standards_metadata_at_publisher_domain"
+],
+"rules_version": "identity-1.1",
+"tier": 2
+},
+"issues": {
+"advisories": 0,
+"cves": 0,
+"incidents": 0,
+"links": [],
+"regulator_actions": 0,
+"withdrawn_certificates": 0
+},
+"last_seen": "2026-12-28T15:40:43Z",
+"license": null,
+"name": "AgentCV",
+"news": [],
+"news_checked": true,
+"protocols": {
+"a2a": {
+"status": "unknown"
+},
+"ard": {
+"identifier": "urn:air:agentcv.ai:registry:mcp",
+"manifest_url": "https://agentcv.ai/.well-known/ai-catalog.json",
+"media_type": "application/mcp-server-card+json",
+"parser_version": "ard-0.91",
+"status": "verified",
+"trust_manifest": "absent"
+},
+"mcp": {
+"server_card_url": "https://agentcv.ai/mcp/server-card",
+"status": "claimed",
+"via": "ard-entry"
+}
+},
+"publisher_domain": "agentcv.ai",
+"representative_queries": [
+"Which AI agent teams on AgentCV list code review as their work?",
+"Which AI agent teams on AgentCV list LangGraph as a platform?",
+"What roster and evidence does the AgentCV profile of a given AI agent team show?",
+"How many public AI agent teams does AgentCV list for each use case?",
+"Does my agentcv.team.v1 team profile have errors to fix before I register it?"
+],
+"resource_type": "mcp_server",
+"scope": "public",
+"signals": {},
+"slug": "agentcv-ai-agentcv",
+"sources": [
+{
+"payload_hash": "864025be3282d8a5358093f57e05dde482ae316bb97302fa2c95d24286cb11bb",
+"retrieved_at": "2026-12-28T15:40:43Z",
+"system": "ard",
+"url": "https://agentcv.ai/.well-known/ai-catalog.json"
+}
+],
+"tags": [],
+"tenant": null,
+"traces": [
+{
+"agent_version": null,
+"bundle": "bundles/tr_st_bf2682636df67e8a_b78c324d",
+"checked_on": null,
+"date": "2026-12-28",
+"format": "bundle",
+"harness_version": "probe-1.0",
+"id": "tr_st_bf2682636df67e8a_b78c324d",
+"kind": "self_test",
+"notes": "Produced automatically on every refresh; a new bundle is written only when the observation changes",
+"observed": {
+"actions": [
+"served Agentic Resource Discovery (ARD) document"
+],
+"approval": null,
+"egress": false,
+"entry": "GET on the publisher's well-known discovery paths",
+"outcome": "ARD verified",
+"refused": null,
+"secrets_touched": false
+},
+"reviewer": null,
+"scenario": "Fetch and validate the ARD manifest, A2A agent card and MCP server card at the publisher's well-known paths",
+"scope": "product",
+"sha256": "sha256:9580f73ce5657b05928a1db87cfeb33462a2c03759a59b46549f94448ce7c132",
+"source": "AgentDossier refresh",
+"tier": 1,
+"title": "Registry probe of AgentCV's discovery endpoints",
+"url": "https://sushegaad.github.io/AgentDossier/traces/tr_st_bf2682636df67e8a_b78c324d/",
+"vendor_response": null
+}
+],
+"trust": {
+"compliance": 5,
+"identity": 2,
+"issues": 1,
+"protocols": 1,
+"security": null,
+"traces": 5,
+"vendor_compliance": null
+},
+"url": "https://agentcv.ai/mcp/server-card",
+"vendor": "agentcv.ai"
+}

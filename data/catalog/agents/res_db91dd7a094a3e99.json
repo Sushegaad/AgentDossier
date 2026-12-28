@@ -101,7 +101,7 @@
 "external_ids": {
 "github": "kestra-io/kestra"
 },
-"first_seen": "2026-12-21T14:09:20Z",
+"first_seen": "2026-12-28T15:31:26Z",
 "governance": {
 "certification_disclaimer": true,
 "claims": [],
@@ -123,47 +123,47 @@
 "regulator_actions": 0,
 "withdrawn_certificates": 0
 },
-"last_seen": "2026-12-21T14:09:20Z",
+"last_seen": "2026-12-28T15:31:26Z",
 "license": "Apache-2.0",
 "name": "kestra",
 "news": [
 {
 "cluster_size": 1,
-"date": "2026-12-15T17:49:30Z",
-"headline": "kestra release v2.1.1",
+"date": "2026-12-28T15:14:12Z",
+"headline": "kestra release v0.23.34",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Kestra Open-Source Edition Changes\n\n## Changelog\n\n### 📢 Breaking Changes\n**executions**\n- 7b758e4 🚨 interrupting a task should bind to the KILL permission and not the UPDATE\n\n### 🚀 Features\n**core**\n- 59d3c7f add per-metric tag exclusion",
+"summary": "## Changelog\n\n### 📘 Subtasks\n**version**\n- 9b389c9 update to version '0.23.34'\n- 8ed4e0e revert to version '0.23.33' to release 0.23.34 through Start release (#24222), closes #24222\n- 5bc528a update to version '0.23.34' (#24221), closes #24",
 "tag": "product_update",
-"url": "https://github.com/kestra-io/kestra/releases/tag/v2.1.1"
+"url": "https://github.com/kestra-io/kestra/releases/tag/v0.23.34"
 },
 {
 "cluster_size": 1,
-"date": "2026-12-15T16:50:44Z",
-"headline": "kestra release v2.0.16",
+"date": "2026-12-22T14:34:51Z",
+"headline": "kestra release v2.1.2",
 "kind": "vendor",
 "link_confidence": 1.0,
 "outlet": "GitHub releases",
-"summary": "## Changelog\n\n### 🚀 Features\n**core**\n- 7040588 add per-metric tag exclusion and inclusion configuration (#22799), closes #22799\n\n**executor**\n- 5229225 add execution command latency and processing metrics\n\n**iam**\n- 4a61b24 re-authenticati",
+"summary": "## Changelog\n\n### 🚀 Features\n**core**\n- 7250bfc allow isLastDayOfMonth() and loopOutputs() in display expressions\n\n**tasks**\n- ea001f9 allow expressions for Approval assignment users and groups\n\n**webserver**\n- 9219606 list only verified co",
 "tag": "product_update",
-"url": "https://github.com/kestra-io/kestra/releases/tag/v2.0.16"
+"url": "https://github.com/kestra-io/kestra/releases/tag/v2.1.2"
 }
 ],
 "news_checked": true,
 "protocols": {
 "a2a": {
-"checked_at": "2026-12-21T14:20:48Z",
+"checked_at": "2026-12-28T15:42:04Z",
 "parser_version": "a2a-0.3+1.0",
 "status": "not_found"
 },
 "ard": {
-"checked_at": "2026-12-21T14:20:47Z",
+"checked_at": "2026-12-28T15:42:03Z",
 "parser_version": "ard-0.91",
 "status": "not_found"
 },
 "mcp": {
-"checked_at": "2026-12-21T14:20:49Z",
+"checked_at": "2026-12-28T15:42:05Z",
 "parser_version": "mcp-2025-06-18",
 "status": "not_found"
 }
@@ -174,19 +174,19 @@
 "signals": {
 "github_archived": false,
 "github_created_at": "2019-08-24T13:56:15Z",
-"github_forks": 3560,
+"github_forks": 3550,
 "github_language": "Java",
-"github_open_issues": 632,
-"github_pushed_at": "2026-12-21T13:35:48Z",
-"github_stars": 30557,
+"github_open_issues": 628,
+"github_pushed_at": "2026-12-28T15:18:29Z",
+"github_stars": 30625,
 "github_topic": "ai-agents",
 "homepage": "https://go.kestra.io/home"
 },
 "slug": "kestra-io-kestra",
 "sources": [
 {
-"payload_hash": "6155fbb8afe34fe49f80bffb75089c0c34f3bb380c28941ec59f0fef99b84767",
-"retrieved_at": "2026-12-21T14:09:20Z",
+"payload_hash": "dd12a63a0e5711a2ae85159276bdaf03a0c2b5cb00d7dfc480b5773a18cc3bbf",
+"retrieved_at": "2026-12-28T15:31:26Z",
 "system": "github",
 "url": "https://github.com/kestra-io/kestra"
 }
